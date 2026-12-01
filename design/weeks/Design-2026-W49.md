@@ -5,6 +5,7 @@
 
 ## [2026-12-01](Design-2026-12-01)
 
+- [refactor(dotio): hold an enemy's AI state in kinetra::StateMachine](2026-12-01-kinetra-lab-279-refactor-dotio-hold-an-enemy-s-ai-state-in-kinet) · [#279](https://github.com/SMB-M87/Kinetra-Lab/pull/279)
 - [refactor(dotio): keep the debug layers in kinetra::LayerSet](2026-12-01-kinetra-lab-278-refactor-dotio-keep-the-debug-layers-in-kinetra) · [#278](https://github.com/SMB-M87/Kinetra-Lab/pull/278)
 - [refactor(dotio): record the passing events in kinetra::EventLog](2026-12-01-kinetra-lab-277-refactor-dotio-record-the-passing-events-in-kine) · [#277](https://github.com/SMB-M87/Kinetra-Lab/pull/277)
 - [test(demo): one helper header and a recorded characterization of the scene](2026-12-01-kinetra-lab-274-test-demo-one-helper-header-and-a-recorded-chara) · [#274](https://github.com/SMB-M87/Kinetra-Lab/pull/274)
