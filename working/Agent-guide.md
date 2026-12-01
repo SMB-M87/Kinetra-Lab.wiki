@@ -32,6 +32,7 @@ Kinetra's pages live in the `external/Kinetra` submodule; if it is empty, run `g
 
 - Lab owns the applications (Demo, Dotio, i4sim), the bundled launcher executable `kinetra`, the developer tools in `tools/`, and their tests and media.
 - The engine stays in Kinetra, by Kinetra's [boundary rule](https://github.com/SMB-M87/Kinetra/wiki/Agent-guide#architecture-boundaries): a mechanism without a game rule moves there with a design document, even with one user. What is no engine topic and is shared by applications lives in `labs/shared`.
+- **No mathematics in Lab.** Geometry, interpolation, random draws and raster functions exist once, in Kinetra; an application calls them, and a function Kinetra lacks is added there first. `python3 tools/math_check/check_math.py` ([mathematics check](Tools-math_check)) fails CI on a new case in `labs/*/src` or `labs/*/include`. Its allowlist holds the cases from before the check and only shrinks; a case that has to stay in Lab is an `exception` line with its reason, which the review judges.
 
 ## Lab boundaries
 
@@ -58,7 +59,8 @@ Each application follows the [layer rule](https://github.com/SMB-M87/Kinetra/wik
 | Full | The targeted builds and tests of every changed area, then the pull request's CI on Ubuntu and on Windows with GCC and Clang. Run `ci`, `headless`, `graphics` or `windows` locally only to reproduce a CI failure |
 
 - The targets and regex of every area are in [Lab's table](Tools-verify-impact); `python3 tools/verify/verify_impact.py` reads the changed paths and prints the level and commands, or runs them with `--run`. A path no row covers is Full. Add a row in the commit that adds a suite, an executable or an area.
-- Targeted: an application's logic, `labs/shared/`, the launcher's registrations, `tools/capture/` and `tools/verify/`. Full: any `presentation/`, the launcher loop, every `main.cpp`, the Windows build (`cmake/toolchains/`, Windows presets, `#ifdef _WIN32`) and the `external/Kinetra` pointer. Only a change to the WSL cross build also needs `cmake --workflow --preset windows` ([Windows](Windows)).
+- Targeted: an application's logic, `labs/shared/`, the launcher's registrations, `tools/capture/`, `tools/verify/` and `tools/math_check/`. Full: any `presentation/`, the launcher loop, every `main.cpp`, the Windows build (`cmake/toolchains/`, Windows presets, `#ifdef _WIN32`) and the `external/Kinetra` pointer. Only a change to the WSL cross build also needs `cmake --workflow --preset windows` ([Windows](Windows)).
+- A change to `labs/*/src` or `labs/*/include` also runs `python3 tools/math_check/check_math.py --base origin/main`, at every level; it reads only and takes a second.
 - `tools/release/` and `release.yml` are Docs, plus the local cross build and `package_windows.sh` ([release tool](Tools-release#build-the-zip-locally)).
 - Suites register cases as `<suite>:<case>`: select one with `-R '^<suite>:'`, skip the long ones with `-LE soak`. For a quick targeted run of i4sim's large factories, use the `release` preset.
 - **Docs-only pull requests** in Lab also cover a pointer whose Kinetra range holds only Markdown, `docs/`, `.agents/`, `.claude/`, `.codex/config.toml`, `.github/` or `tools/`. CI's `changes` job (`tools/release/needs_build.sh`) then runs only the docs check, except when the change touches `README.md`, `docs/media/` or `labs/i4sim/blueprints/`, or the range changes Kinetra's `README.md` or `docs/media/`: tests read those, so they build in full.
@@ -92,3 +94,4 @@ Kinetra's [rules across Kinetra and Lab](https://github.com/SMB-M87/Kinetra/wiki
 | Windows release zip | [tools/release](Tools-release), [release.yml](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.github/workflows/release.yml) | the workflow's DLL import check | [release tool](Tools-release) |
 | Media capture | [tools/capture](Tools-capture) | [capture tests](https://github.com/SMB-M87/Kinetra-Lab/tree/main/tools/capture/tests) | [capture tool](Tools-capture), [media guide](Media) |
 | Verification by impact | [tools/verify](Tools-verify), [table](Tools-verify-impact) | [tool tests](https://github.com/SMB-M87/Kinetra-Lab/tree/main/tools/verify/tests) | [verification tool](Tools-verify) |
+| Mathematics check | [tools/math_check](Tools-math_check), [allowlist](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/math_check/allowlist.txt) | [tool tests](https://github.com/SMB-M87/Kinetra-Lab/tree/main/tools/math_check/tests) | [mathematics check](Tools-math_check) |

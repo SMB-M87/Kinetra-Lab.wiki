@@ -9,7 +9,7 @@
 </details>
 
 <details open>
-<summary><b>Modules and tools</b> (12)</summary>
+<summary><b>Modules and tools</b> (13)</summary>
 
 - [External dependencies](External)
 - [Labs](Labs)
@@ -20,6 +20,7 @@
 - [i4sim tests](I4sim-tests)
 - [Bundled launcher](Launcher)
 - [Media capture](Tools-capture)
+- [Mathematics check](Tools-math_check)
 - [Windows release](Tools-release)
 - [Verification by impact](Tools-verify)
 - [Verification by impact: Lab's table](Tools-verify-impact)
@@ -46,10 +47,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (119)</summary>
+<summary><b>Design documents</b> (120)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (2)
+- [December 2026](Design-2026-12) (3)
 - [November 2026](Design-2026-11) (117)
 
 </details>

@@ -5,6 +5,7 @@
 
 ## [2026-12-01](Design-2026-12-01)
 
+- [ci: fail a pull request on new mathematics in the applications](2026-12-01-kinetra-lab-272-ci-fail-a-pull-request-on-new-mathematics-in-the) · [#272](https://github.com/SMB-M87/Kinetra-Lab/pull/272)
 - [docs: follow Kinetra's ADRs into the wiki](2026-12-01-kinetra-lab-269-docs-follow-kinetra-s-adrs-into-the-wiki) · [#269](https://github.com/SMB-M87/Kinetra-Lab/pull/269)
 - [docs: the backlog in issues, the plan in the pull request](2026-12-01-kinetra-lab-266-docs-the-backlog-in-issues-the-plan-in-the-pull) · [#266](https://github.com/SMB-M87/Kinetra-Lab/pull/266)
 
