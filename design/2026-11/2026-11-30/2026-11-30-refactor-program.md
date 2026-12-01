@@ -1,9 +1,8 @@
-<!-- wiki_publish: docs/design/2026-11-30-refactor-program.md -->
 # Refactor program: shared engine mechanisms and class splits in every lab
 
-*Published from [`docs/design/2026-11-30-refactor-program.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/docs/design/2026-11-30-refactor-program.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Moved from [`docs/wiki/2026-11-30-refactor-program.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/892549b94226596c7bce8ae731045df49a9f38f0/docs/wiki/2026-11-30-refactor-program.md) at commit 892549b.*
 
-Status: accepted · Branch: `ccr-b22d8d99-63fme5` (Lab and Kinetra, docs only) · Related: [Code structure](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-11-29-code-structure), [Split Dotio's classes](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-11-30-dotio-classes), [ADR 0019](https://github.com/SMB-M87/Kinetra/wiki/Decisions-0019-mechanisms-without-game-rules)
+Status: accepted · Branch: `ccr-b22d8d99-63fme5` (Lab and Kinetra, docs only) · Related: [Code structure](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-11-29-code-structure), [Split Dotio's classes](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-11-30-dotio-classes), [ADR 0019](https://github.com/SMB-M87/Kinetra/blob/9322f56cf517801e9024b060056ae0ef8a450c47/docs/decisions/0019-mechanisms-without-game-rules.md)
 
 The user wants every roadmap item about class splits and refactoring picked up at once, before the code base grows further: every mathematical algorithm and every mechanism without game rules lives in Kinetra, and the labs use them, keeping only their own rules. One session cannot build five phases of stacked pull requests, so this document fixes the priority and every load-bearing choice of the remaining phases in one grilling round of 2026-11-30, so each phase starts without a decision round of its own. It replaces the strict phase order of the [code structure](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-11-29-code-structure#phases) with parallel lanes.
 
@@ -20,7 +19,7 @@ The user wants every roadmap item about class splits and refactoring picked up a
 - [Pull request](#pull-request)
 - [Open points](#open-points)
 
-[Directory guide](Design-guide) · [Project overview](Project-overview) · [Documentation index](Home)
+[Issues](https://github.com/SMB-M87/Kinetra-Lab/issues) · [Project overview](https://github.com/SMB-M87/Kinetra-Lab/blob/892549b94226596c7bce8ae731045df49a9f38f0/README.md) · [Documentation index](https://github.com/SMB-M87/Kinetra-Lab/blob/892549b94226596c7bce8ae731045df49a9f38f0/docs/README.md)
 
 ## Problem
 
@@ -123,7 +122,7 @@ Dotio's split (#217 to #221) merged before this document. The user asked whether
 
 | Decision | Choice | Why |
 | --- | --- | --- |
-| One launcher frame | `kinetra::launcher_frame()`, called by `run_launcher` and by `Tour`; `Stage` uses `SessionHost`; every picture of a tour's session moves one frame, and Kinetra's five ui GIFs and Lab's tour thumbnail are rendered again in the same pull request | As recommended. Ends the copy of the frame order and the breach of `Session::render`'s contract. Chosen over the tour keeping its own order. **Dropped** later on 2026-11-30: the tour stays as it is and only has to compile, so `launcher_frame()`, which existed for it, goes ([roadmap](Roadmap#next), *Lean process and documentation reset*) |
+| One launcher frame | `kinetra::launcher_frame()`, called by `run_launcher` and by `Tour`; `Stage` uses `SessionHost`; every picture of a tour's session moves one frame, and Kinetra's five ui GIFs and Lab's tour thumbnail are rendered again in the same pull request | As recommended. Ends the copy of the frame order and the breach of `Session::render`'s contract. Chosen over the tour keeping its own order. **Dropped** later on 2026-11-30: the tour stays as it is and only has to compile, so `launcher_frame()`, which existed for it, goes ([issue](https://github.com/SMB-M87/Kinetra-Lab/issues/240), *Lean process and documentation reset*) |
 | Synthetic input | `kinetra::SyntheticInput`, a device that turns key, button and wheel state into one `Input` per frame with each edge once; the capture tool and every test in both repositories move to it, and the local helpers go | As recommended. One way to write input. Chosen over the tool and new tests only |
 | Checking the tour | A check per chapter (launcher, Demo, Dotio, i4sim) of an end state, in a `--tour-check` over the whole tour in the graphics CI, before `Tour` is split | As recommended. Chosen over the first 480 frames only. **Dropped** later on 2026-11-30 with the tour's other tests, the 480-frame check included |
 
@@ -228,7 +227,7 @@ For the program, every lane:
 | No copy stays behind | `check_copies.py`, `git grep --recurse-submodules` per removed name, and the new CI check with an allowlist that only shrinks |
 | A replacement's new recording | Results before and after in its pull request, approved by the user |
 
-Each code step ends at Full (Lab's [table](Tools-verify-impact)), then the pull request's CI.
+Each code step ends at Full (Lab's [table](https://github.com/SMB-M87/Kinetra-Lab/blob/892549b94226596c7bce8ae731045df49a9f38f0/tools/verify/impact.md)), then the pull request's CI.
 
 ## Review
 

@@ -13,7 +13,7 @@ Design explanations live here; controls, gameplay and provenance live with the a
 
 [Parent guide](Project-overview) · [Agent rules](Agent-guide)
 
-Directory guides: [design](Design-guide), [media](Media).
+Directory guides: [media](Media).
 
 ## Visual overview
 
@@ -43,10 +43,10 @@ flowchart TD
 | How do registration, session transitions and overlay capture work? | [Launcher and overlays](Launcher-overlays) |
 | How do I build and run the applications on Windows? | [Windows](Windows): MinGW-w64 cross build from WSL, native MSYS2 build, tests through interop, CI job |
 | Why are the boundaries the way they are? | [Kinetra architecture decisions](https://github.com/SMB-M87/Kinetra/wiki/Decisions): 0002 to 0007 record the Demo and Dotio decisions from before the applications moved to Lab, and [0009](https://github.com/SMB-M87/Kinetra/wiki/Decisions-0009-core-and-lab) sets the boundary between Kinetra and Lab. Lab has no ADRs yet: a decision that only concerns Lab gets one in `docs/decisions/`, created with the first ([rule](Agent-guide#documentation-in-lab)) |
-| What is changing now, and why? | The *Now* section of the [roadmap](Roadmap), and the design document its item links; the [design index](Design-guide) is for a search by topic |
+| What is changing now, and why? | The open pull requests, and issues labelled `now`; earlier changes under [Design documents](https://github.com/SMB-M87/Kinetra-Lab/wiki/Design-documents) in the wiki |
 | Where do the applications spend their time, and how do I measure a change? | [Performance](Performance): the baseline of 2026-11-23, the hotspots and the profiling commands |
 | Which mistakes did reviews find before? | The [review checklist](https://github.com/SMB-M87/Kinetra/wiki/Skill-pr-review-checklist), for both repositories; its history in the [review lessons](https://github.com/SMB-M87/Kinetra-Lab/wiki/Review-lessons) and [Kinetra's](https://github.com/SMB-M87/Kinetra/wiki/Review-lessons) |
-| What is planned next, in which order, and which ideas are waiting? | [Roadmap](Roadmap), the only plan; engine work in the [Kinetra roadmap](https://github.com/SMB-M87/Kinetra/wiki/Roadmap) |
+| What is planned next, and which ideas are waiting? | The [issues](https://github.com/SMB-M87/Kinetra-Lab/issues) by label `next`, `later` and `idea`; engine work in [Kinetra's](https://github.com/SMB-M87/Kinetra/issues), work in both in one issue labelled `with-kinetra` or `with-lab` |
 | How do I change Kinetra from Lab, update the submodule pointer, or get the submodule off its detached HEAD? | [External dependencies](External) |
 | How do we work (cycle, conventions, tests, docs)? | [Agent rules](Agent-guide), and in Kinetra: [workflow](https://github.com/SMB-M87/Kinetra/wiki/Workflow), [conventions](https://github.com/SMB-M87/Kinetra/wiki/Conventions), [testing](https://github.com/SMB-M87/Kinetra/wiki/Testing), [documentation guide](https://github.com/SMB-M87/Kinetra/wiki/Documentation) |
 

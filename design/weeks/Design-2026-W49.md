@@ -1,0 +1,21 @@
+<!-- wiki_publish: design index -->
+# Design documents of week 49 of 2026 (2026-11-30 to 2026-12-06)
+
+[December 2026](Design-2026-12) · [November 2026](Design-2026-11) · [All design documents](Design-documents)
+
+## [2026-12-01](Design-2026-12-01)
+
+- [docs: the backlog in issues, the plan in the pull request](2026-12-01-kinetra-lab-266-docs-the-backlog-in-issues-the-plan-in-the-pull) · [#266](https://github.com/SMB-M87/Kinetra-Lab/pull/266)
+
+## [2026-11-30](Design-2026-11-30)
+
+- [The tour's tests out, ccache kept between CI runs](2026-11-30-tour-tests-and-ccache) · implemented
+- [Reproducible Dotio captures: neighbors in pool order, and two runs compared](2026-11-30-reproducible-dotio-captures) · implemented
+- [Reproducible captures: every due tick in the capture tool](2026-11-30-reproducible-captures) · implemented
+- [Refactor program: shared engine mechanisms and class splits in every lab](2026-11-30-refactor-program) · accepted
+- [i4sim step independence: positions that keep small moves, and the last values that counted in steps](2026-11-30-i4sim-step-independence) · implemented
+- [i4sim MAKE WAY standstills](2026-11-30-i4sim-make-way-standstills) · implemented
+- [i4sim convergence checks: the pressure scenarios at four steps, and why waiting grows](2026-11-30-i4sim-convergence-checks) · implemented
+- [Golden tests on Windows](2026-11-30-golden-tests-on-windows) · implemented
+- [Split Dotio's classes](2026-11-30-dotio-classes) · implemented
+- [Debug arrows that read as a share of the limit, and aids that explain motion](2026-11-30-debug-arrows-and-motion-aids) · implemented

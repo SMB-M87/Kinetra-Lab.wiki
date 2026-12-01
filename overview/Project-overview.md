@@ -107,7 +107,7 @@ Repository layout (every module follows the [directory layout](https://github.co
 
 ```text
 Kinetra-Lab/
-├── docs/                # architecture pages, design documents, media
+├── docs/                # architecture pages, guides, media
 ├── launcher/            # bundled launcher executable kinetra
 ├── labs/
 │   ├── demo/            # each module: include/<name>/, src/, tests/
@@ -138,7 +138,7 @@ While the directory is empty, `git -C external/Kinetra ...` acts on the Lab repo
 
 If an earlier configure failed, remove `build/` before rebuilding. No separate Kinetra installation or build is needed.
 
-A Claude Code cloud session does this setup itself: when it starts, [.claude/settings.json](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.claude/settings.json) runs [tools/cloud_setup.sh](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/cloud_setup.sh), which loads the submodule when it is empty and installs the Debian and Ubuntu packages above and CI's clang-format version ([Kinetra's tools](https://github.com/SMB-M87/Kinetra/wiki/Tools#cloud_setupsh)). Its permission rules let a session attach Kinetra with push access and post an agent review without a prompt, so a review of a change across both repositories reaches both ([review access](https://github.com/SMB-M87/Kinetra/wiki/Workflow#review-access)).
+A Claude Code cloud session does this setup itself: when it starts, [.claude/settings.json](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.claude/settings.json) runs [tools/cloud_setup.sh](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/cloud_setup.sh), which loads the submodule when it is empty and installs the Debian and Ubuntu packages above and CI's clang-format version ([Kinetra's tools](https://github.com/SMB-M87/Kinetra/wiki/Tools#cloud_setupsh)). Its permission rules let a session attach Kinetra with push access and post an agent review without a prompt, so a review of a change across both repositories reaches both ([review access](https://github.com/SMB-M87/Kinetra/wiki/Workflow#review)).
 
 Run from Kinetra-Lab:
 
@@ -228,7 +228,7 @@ i4sim blueprints are copied next to each executable that opens them; see [i4sim 
 
 The [documentation index](Home) links system dependencies, application ownership and session/overlay interactions. Usage and controls live alongside each lab.
 
-Changes follow the shared [development workflow](https://github.com/SMB-M87/Kinetra/wiki/Workflow): the implementing session plans the affected scenarios, adds and runs regression tests, and reviews the final diff before pushing. Code changes have a [design document](Design-guide). Each change is verified at the level its impact requires. All documentation can be read in the [wiki](https://github.com/SMB-M87/Kinetra-Lab/wiki), published from this repository after each merge to `main`. The [agent guide](Agent-guide) holds the Lab-specific rules; the [roadmap](Roadmap) lists the planned work in order of priority.
+Changes follow the shared [development workflow](https://github.com/SMB-M87/Kinetra/wiki/Workflow): the implementing session plans the affected scenarios, adds and runs regression tests, and reviews the final diff before pushing. A change with a design choice starts with a plan in its pull request ([template](https://github.com/SMB-M87/Kinetra/wiki/Workflow#the-pull-request-description)). Each change is verified at the level its impact requires. All documentation can be read in the [wiki](https://github.com/SMB-M87/Kinetra-Lab/wiki), published from this repository after each merge to `main`. The [agent guide](Agent-guide) holds the Lab-specific rules; the [issues](https://github.com/SMB-M87/Kinetra-Lab/issues) hold the planned work, by label `now`, `next`, `later` and `idea`.
 
 ## License
 

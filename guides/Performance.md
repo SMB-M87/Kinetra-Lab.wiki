@@ -16,7 +16,7 @@ Where Lab's applications spend their time, measured on 2026-11-23, and how to me
 - [Measured changes](#measured-changes)
 - [Open points](#open-points)
 
-[Documentation index](Home) · [Project overview](Project-overview) · [Roadmap](Roadmap)
+[Documentation index](Home) · [Project overview](Project-overview) · [Issues](https://github.com/SMB-M87/Kinetra-Lab/issues)
 
 ## Summary
 

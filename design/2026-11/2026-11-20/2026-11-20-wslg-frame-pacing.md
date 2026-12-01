@@ -1,9 +1,8 @@
-<!-- wiki_publish: docs/design/2026-11-20-wslg-frame-pacing.md -->
 # Frame pacing in WSLg
 
-*Published from [`docs/design/2026-11-20-wslg-frame-pacing.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/docs/design/2026-11-20-wslg-frame-pacing.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Moved from [`docs/wiki/2026-11-20-wslg-frame-pacing.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/892549b94226596c7bce8ae731045df49a9f38f0/docs/wiki/2026-11-20-wslg-frame-pacing.md) at commit 892549b.*
 
-Status: draft, decision open · Branch: `docs/wslg-frame-pacing` · Related: [smooth rendering](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-11-19-smooth-rendering), [debug workbench](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-11-19-debug-workbench), [Kinetra debug workbench, open points](https://github.com/SMB-M87/Kinetra/wiki/2026-11-19-debug-workbench#open-points), [Windows limits](Windows#limits)
+Status: draft, decision open · Branch: `docs/wslg-frame-pacing` · Related: [smooth rendering](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-11-19-smooth-rendering), [debug workbench](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-11-19-debug-workbench), [Kinetra debug workbench, open points](https://github.com/SMB-M87/Kinetra/wiki/2026-11-19-debug-workbench#open-points), [Windows limits](https://github.com/SMB-M87/Kinetra-Lab/blob/892549b94226596c7bce8ae731045df49a9f38f0/docs/windows.md#limits)
 
 The Linux build stutters on screen when it runs in WSLg; the Windows build of the same commit runs smoothly on the same machine. This document records what was measured on 2026-11-20, why it happens, and three ways forward, so the decision can be taken later. Nothing is implemented yet.
 
@@ -19,7 +18,7 @@ The Linux build stutters on screen when it runs in WSLg; the Windows build of th
 - [Measurement probes](#measurement-probes)
 - [Open points](#open-points)
 
-[Directory guide](Design-guide) · [Project overview](Project-overview) · [Documentation index](Home)
+[Issues](https://github.com/SMB-M87/Kinetra-Lab/issues) · [Project overview](https://github.com/SMB-M87/Kinetra-Lab/blob/892549b94226596c7bce8ae731045df49a9f38f0/README.md) · [Documentation index](https://github.com/SMB-M87/Kinetra-Lab/blob/892549b94226596c7bce8ae731045df49a9f38f0/docs/README.md)
 
 ## Problem
 
@@ -65,7 +64,7 @@ A native Linux desktop has real VSync through Mesa's own drivers; this document 
 | --- | --- | --- | --- | --- |
 | 1 | **Wayland with frame callbacks** | Install `libxkbcommon` (`pacman -S libxkbcommon`); make the Kinetra runtime prefer the Wayland driver under WSLg | A swap then waits for Weston's frame callback, so frames follow Weston's repaint and one clock disappears. RDP keeps its own timing | Needs a system package. SDL avoids Wayland without the FIFO protocol because a hidden window can block its swap; that has to be checked in WSLg. Whether it helps enough is unknown until measured |
 | 2 | **Render faster than the display** | FRAME LIMIT off (possible today), or a limiter at a multiple of the refresh rate | Weston always takes the newest frame, which is a few milliseconds old instead of a whole frame repeated, so the jumps get smaller | Keeps one CPU core and the GPU busy; the stutter becomes smaller, not gone |
-| 3 | **Document as a WSLg limit** | A line in the [Windows guide](Windows#limits); recommend the Windows executable for smooth viewing | None on screen | No code; the Linux build in WSLg keeps stuttering |
+| 3 | **Document as a WSLg limit** | A line in the [Windows guide](https://github.com/SMB-M87/Kinetra-Lab/blob/892549b94226596c7bce8ae731045df49a9f38f0/docs/windows.md#limits); recommend the Windows executable for smooth viewing | None on screen | No code; the Linux build in WSLg keeps stuttering |
 
 ## Recommendation
 
