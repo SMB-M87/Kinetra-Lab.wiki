@@ -1,0 +1,235 @@
+<!-- wiki_publish: README.md -->
+*Published from [`README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SMB-M87/Kinetra/main/resources/kinetra-icon.png" alt="Kinetra icon" width="128" height="128">
+</p>
+
+# Kinetra-Lab
+
+Three labs built on the reusable [Kinetra](https://github.com/SMB-M87/Kinetra) core library: Demo, a reference for its physics, navigation and steering; Dotio, a survival game with an AI experiment; and i4sim, a factory simulation. The bundled launcher `kinetra` starts each of them. Engine implementation stays in Kinetra.
+
+## Table of contents
+
+- [The labs](#the-labs)
+  - [Demo](#demo)
+  - [Dotio](#dotio)
+  - [i4sim](#i4sim)
+- [Quick start](#quick-start)
+- [Applications](#applications)
+- [Visual overview](#visual-overview)
+- [Kinetra development workflow](#kinetra-development-workflow)
+- [Tests and resources](#tests-and-resources)
+- [Architecture documentation](#architecture-documentation)
+- [License](#license)
+
+[Documentation index](Home) · [Agent rules](Agent-guide)
+
+Directory guides: [docs](Home), [external](External), [labs](Labs), [launcher](Launcher).
+
+## The labs
+
+[![Kinetra-Lab tour on YouTube: the launcher, Demo, Dotio and i4sim](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/kinetra-lab-tour-thumbnail.png)](https://youtu.be/jkPwx831MOU)
+
+The video can be older than the code; the clips below are refreshed whenever what they show changes ([media guide](Media)). The launcher's menu and the overlays every lab shares, the settings panel, the debug menu and the agent inspector, are shown in [Kinetra's README](https://github.com/SMB-M87/Kinetra#shared-ui).
+
+Demo and i4sim start in Debug Mode with their default layers on: VELOCITY and PATHS in Demo, every layer but HEATMAP and CONTACT SHAPES in i4sim; Dotio keeps debug opt-in. Shift+Ctrl opens the debug menu in every lab and switches Debug Mode on: layers, zoom, pause, single tick and speed, and the values each simulation runs with change while it runs. The settings panel returns to the lab's own choice, in Debug Mode or not: SCENARIOS in Demo and DIFFICULTY in Dotio go back to the launcher's page for them, BLUEPRINTS in i4sim to its loadscreen, and each of those pages has a LAUNCHER button.
+
+### Demo
+
+The reference for Kinetra's mechanisms: physics and contacts, A* navigation, steering and reciprocal avoidance, in eleven scenarios that the launcher offers when DEMO is chosen. In Terrain a player walks a streamed, seeded world among a crowd of agents that wander around their homes, by steering or by planned routes, and a click sends the player along a planned route. The debug menu tunes the agents' motion and wander while they run. [Demo guide](Demo)
+
+| Normal view | Debug view |
+| --- | --- |
+| ![Demo: the player walks among physics agents](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/demo-clip.gif) | ![Demo with velocity arrows and paths: agents wander by steering around their homes](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/demo-debug-clip.gif) |
+
+The other scenarios each show one mechanism, from its start, in Debug Mode. From Maze on they are showcases: their agents repeat their motion on their own, as i4sim's showcase scenes do, and a click still commands a selected agent.
+
+| Scenario | Clip |
+| --- | --- |
+| **Gravity**: dynamic shapes fall onto two ramps; some slide off, and all come to rest | ![Demo Gravity: circles and boxes fall onto two ramps and come to rest](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/demo-gravity-clip.gif) |
+| **Maze**: six agents shuttle between far cells of a labyrinth and meet in its corridors; a click across the maze sends the player along a planned route | ![Demo Maze: agents and the player follow planned routes through a labyrinth](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/demo-maze-clip.gif) |
+| **Doorway**: two groups shuttle through one opening, pass each other by reciprocal avoidance and turn together after two seconds | ![Demo Doorway: two groups of three agents cross through one opening](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/demo-doorway-clip.gif) |
+| **Corridor**: two groups of six swap ends through a long corridor and form lanes | ![Demo Corridor: two groups pass each other in a corridor](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/demo-corridor-clip.gif) |
+| **Crossing**: two streams cross at right angles between four blocks | ![Demo Crossing: a horizontal and a vertical stream cross at an intersection](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/demo-crossing-clip.gif) |
+| **Circle**: sixteen agents on a circle each head for the opposite point, meet in the middle and turn around one another | ![Demo Circle: sixteen agents swap places across a circle](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/demo-circle-clip.gif) |
+| **Bottleneck**: sixteen agents leave a room through one narrow exit | ![Demo Bottleneck: a group squeezes through one exit](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/demo-bottleneck-clip.gif) |
+| **Chaos**: forty agents travel to random points between five pillars | ![Demo Chaos: forty agents cross the field in every direction](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/demo-chaos-clip.gif) |
+| **Fleet**: two arrow formations travel one oval in opposite directions, meet head-on and pass the pillars on their way | ![Demo Fleet: two formations meet head-on](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/demo-fleet-clip.gif) |
+| **Swarm**: thirty agents follow one lure along a figure eight and flow around the pillar where it crosses | ![Demo Swarm: a swarm flows around a pillar](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/demo-swarm-clip.gif) |
+
+### Dotio
+
+A survival game and AI experiment: the player walks a seeded, endless maze and shoots at enemies that wander, pursue, attack, run for shelter to reload and turn kamikaze, decided by a small state machine with fuzzy rules. The launcher asks for Easy, Medium or Hard; the debug menu tunes the enemies' balance and spawning while the game runs. [Dotio guide](Dotio)
+
+| Normal view | Debug view |
+| --- | --- |
+| ![Dotio: the player runs through the corridors and shoots at the enemies in sight](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/dotio-clip.gif) | ![Dotio zoomed out with AI states, paths and steering forces: enemies wander by steering, attack, run for shelter to reload, and come back](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/dotio-debug-clip.gif) |
+
+### i4sim
+
+A local factory simulation: movers carry products between the stations of a floor read from a JSON blueprint, under motion profiles, path planners and traffic policies that can be switched while the factory runs. Its loadscreen lists the floors and a SHOWCASE page of small scenes that each show one policy at work. [i4sim guide](I4sim), [architecture](Factory-simulation-architecture)
+
+The `4320x2400` floor, 29 movers and 18 producers, under the Reciprocal profile:
+
+| Normal view | Debug view |
+| --- | --- |
+| ![i4sim: 29 movers drive between the stations of the 4320x2400 floor under the Reciprocal profile](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/i4sim-clip.gif) | ![i4sim with the debug layers: routes, velocity arrows, forces, borders and detection ranges](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/i4sim-debug-clip.gif) |
+
+The [showcase scenes](I4sim-blueprints#showcase-scenes), each one full cycle in Debug Mode at 200 ticks per second:
+
+| Showcase scene | Clip |
+| --- | --- |
+| **Junction crossing**: one mover waits until the other has crossed | ![i4sim junction crossing: two movers reach one crossing, one waits](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/i4sim-showcase-junction-crossing-clip.gif) |
+| **Corridor passing**: opposing movers take turns through a one-lane corridor | ![i4sim corridor passing: movers take turns through a one-lane corridor](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/i4sim-showcase-corridor-passing-clip.gif) |
+| **Corridor recovery**: movers meet head-on inside the corridor and one backs out; the scene then restarts | ![i4sim corridor recovery: one mover backs out of the corridor](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/i4sim-showcase-corridor-recovery-clip.gif) |
+| **Predictive passing**: movers on a head-on course agree on sides | ![i4sim predictive passing: two movers agree on sides and pass](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/i4sim-showcase-predictive-passing-clip.gif) |
+| **H crossing**: four movers swap diagonal corners without path planning, straight through the middle bar | ![i4sim H crossing: four movers swap diagonal corners without path planning](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/i4sim-showcase-h-crossing-clip.gif) |
+| **Make way**: a parked mover yields into a side bay to clear the lane, then parks again | ![i4sim make way: a parked mover yields into a side bay and parks again](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/i4sim-showcase-make-way-clip.gif) |
+
+The [capture tool](Tools-capture) renders every clip and screenshot, the tour and its thumbnail, and the GIFs of the launcher and the overlays in Kinetra's README.
+
+## Quick start
+
+**Try it on Windows without building:** download [Kinetra-Lab-windows-x64.zip](https://github.com/SMB-M87/Kinetra-Lab/releases/download/main-build/Kinetra-Lab-windows-x64.zip) (built from the latest `main`), unzip it and start `kinetra.exe`. It needs Windows 10 or later with an OpenGL 3.3 driver and nothing else; the i4sim blueprints are included. Fixed versions are on the [releases page](https://github.com/SMB-M87/Kinetra-Lab/releases); how the zip is made is in the [release tool](Tools-release).
+
+**Build from source.** Requires a C++20 compiler, CMake 3.16+ and a build tool, SDL2 and OpenGL development files with an OpenGL 3.3 context, and the header-only nlohmann JSON package 3.11+ (i4sim needs it in every build, headless included). The [CMake presets](https://github.com/SMB-M87/Kinetra-Lab/blob/main/CMakePresets.json) also need CMake 3.25+, Ninja and ccache. Linux users build from source. Windows builds use a MinGW-w64 cross compiler from WSL or Linux, or a native MSYS2 shell ([Windows](Windows)). Install the dependencies for your distribution. Ubuntu 24.04 LTS is the Linux CI environment.
+
+| Family | Command | Notes |
+| --- | --- | --- |
+| Arch, Artix | `sudo pacman -S --needed base-devel cmake ninja ccache clang sdl2-compat libglvnd mesa nlohmann-json` | Local installation example with SDL2 provided by `sdl2-compat` |
+| Debian, Ubuntu | `sudo apt update && sudo apt install build-essential cmake ninja-build ccache libsdl2-dev libgl-dev libegl-dev libgl1-mesa-dri libegl-mesa0 nlohmann-json3-dev` | The CI environment uses Ubuntu 24.04 LTS with GCC 13, glibc 2.39 and CMake 3.28 |
+| Fedora | `sudo dnf install gcc-c++ cmake ninja-build ccache SDL2-devel mesa-libGL-devel mesa-libEGL-devel mesa-dri-drivers json-devel` | Package names may vary by Fedora release |
+
+Every test, the golden fingerprints included, passes with the same recorded values on each tested Linux and in both of CI's Windows entries, GCC with libstdc++ and Clang with libc++ ([Windows tests](Windows#tests)).
+
+Repository layout (every module follows the [directory layout](https://github.com/SMB-M87/Kinetra/wiki/Conventions#directory-layout)):
+
+```text
+Kinetra-Lab/
+├── docs/                # architecture pages, design documents, media
+├── launcher/            # bundled launcher executable kinetra
+├── labs/
+│   ├── demo/            # each module: include/<name>/, src/, tests/
+│   ├── dotio/
+│   ├── i4sim/
+│   └── shared/          # shared Lab policy and test helpers (kinetra_lab/)
+├── tools/capture/       # media capture tool
+├── tools/verify/        # verification by impact: the table and its script
+└── external/
+    └── Kinetra/         # engine submodule
+```
+
+The build uses the Git submodule at `external/Kinetra`. Clone with its sources:
+
+```sh
+git clone --recurse-submodules https://github.com/SMB-M87/Kinetra-Lab.git
+cd Kinetra-Lab
+```
+
+If you cloned without `--recurse-submodules`, `external/Kinetra` is an empty directory. Load the submodule from Kinetra-Lab before configuring:
+
+```sh
+git submodule update --init --recursive
+ls external/Kinetra/CMakeLists.txt   # must exist
+```
+
+While the directory is empty, `git -C external/Kinetra ...` acts on the Lab repository itself, not the engine; initialize the submodule first. The submodule URL is HTTPS, so no SSH key is needed. A clone made while `.gitmodules` still had an SSH URL picks up the HTTPS URL with `git submodule sync --recursive`.
+
+If an earlier configure failed, remove `build/` before rebuilding. No separate Kinetra installation or build is needed.
+
+A Claude Code cloud session does this setup itself: when it starts, [.claude/settings.json](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.claude/settings.json) runs [tools/cloud_setup.sh](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/cloud_setup.sh), which loads the submodule when it is empty and installs the Debian and Ubuntu packages above and CI's clang-format version ([Kinetra's tools](https://github.com/SMB-M87/Kinetra/wiki/Tools#cloud_setupsh)). Its permission rules let a session attach Kinetra with push access and post an agent review without a prompt, so a review of a change across both repositories reaches both ([review access](https://github.com/SMB-M87/Kinetra/wiki/Workflow#review-access)).
+
+Run from Kinetra-Lab:
+
+```sh
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build --parallel
+ctest --test-dir build --output-on-failure
+./build/kinetra
+./build/kinetra --variant demo --agents 12 --frames 120
+./build/kinetra --scenario maze
+./build/kinetra --variant dotio --difficulty medium --frames 120
+./build/kinetra_demo --frames 120
+./build/kinetra_dotio --difficulty medium --frames 120
+./build/kinetra_i4sim
+```
+
+Run `cmake --workflow --preset dev` for a local Debug build and test run. For pull requests, the `linux` CI job uses Ubuntu 24.04 LTS to check formatting and docs and run the `headless` and `ci` presets. The `ci` preset includes graphics and smoke tests with software OpenGL and treats engine and warning-free Lab module warnings as errors. A `windows` job builds and runs the same tests on Windows in MSYS2, once with GCC and once with Clang, the graphics and smoke tests on Mesa's software OpenGL. The required `checks` status follows the Linux and Windows builds, or the lighter documentation check when `changes` can prove that build inputs are unaffected. [CI](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.github/workflows/ci.yml) · [Verification in Lab](Agent-guide#verification-in-lab) · [Windows CI](Windows#continuous-integration) · [Presets](https://github.com/SMB-M87/Kinetra/wiki/Development#presets)
+
+`tools/build.sh` builds and tests both Kinetra and Lab. When the MinGW-w64 cross compiler, Ninja and ccache are installed, it also builds the Windows executables in `build-windows/` without running their tests ([Windows](Windows#quick-start-from-wsl)); otherwise it says it skipped them. It can be invoked from any working directory and refreshes generated CMake configuration when the checkout has moved. Build outputs are local artifacts; do not copy them between machines.
+
+In every application, Ctrl or the SETTINGS button opens the shared settings panel (statistics, Debug Mode, frame times and limit, controls, the lab's Scenarios, Difficulty or Blueprints, and Exit) and pauses the run. The full controls are in the [Demo](Demo#controls), [Dotio](Dotio#launch-and-controls) and [i4sim](I4sim#controls) guides.
+
+## Applications
+
+See the [Labs overview](Labs) for application sources and headless test commands.
+
+| Directory | Targets | Purpose |
+| --- | --- | --- |
+| [launcher](Launcher) | `kinetra` | Menu, registration and application switching |
+| [labs/demo](Demo) | `kinetra_demo`, `kinetra_demo_presentation`, `kinetra_demo_logic` | Terrain, navigation and physics reference |
+| [labs/i4sim](I4sim) | `kinetra_i4sim`, `kinetra_i4sim_logic`, `kinetra_i4sim_presentation` | Local factory simulation and original JSON blueprints |
+| [labs/dotio](Dotio) | `kinetra_dotio`, `kinetra_dotio_presentation`, `kinetra_dotio_logic` | Survival game and AI experiment |
+
+## Visual overview
+
+Arrows show which layer consumes another; application rules stay in Lab. The i4sim presentation also uses `Kinetra::Launcher` directly, for its blueprint screen.
+
+```mermaid
+flowchart TD
+    Launcher["Bundled launcher"] --> Demo["Demo presentation"]
+    Launcher --> Dotio["Dotio presentation"]
+    Launcher --> Factory["i4sim presentation"]
+    Launcher --> Host["Kinetra::Launcher"]
+    Factory --> Host
+    Demo --> DemoLogic["Demo application"]
+    Dotio --> DotioLogic["Dotio logic"]
+    Factory --> FactoryLogic["i4sim simulation"]
+    DemoLogic --> Simulation["Kinetra::Simulation"]
+    DotioLogic --> Simulation
+    FactoryLogic --> Simulation
+    Demo --> Runtime["Kinetra::Runtime"]
+    Dotio --> Runtime
+    Factory --> Runtime
+    Host --> Runtime
+```
+
+## Kinetra development workflow
+
+Lab records one exact Kinetra commit in the `external/Kinetra` submodule. An engine change is committed and pushed in Kinetra on its own branch first, then Lab commits the new pointer; [External dependencies](External) has the steps and commands.
+
+## Tests and resources
+
+`BUILD_TESTING` defaults to ON. `KINETRA_TEST_GRAPHICS=ON` adds presentation and launcher integration tests requiring a real OpenGL context, and a smoke run of every graphical executable: `kinetra_smoke:<name>` starts it with `--frames 120` and passes when it exits with 0 (`launcher`, `launcher-demo`, `launcher-dotio`, `launcher-i4sim`, `launcher-seed`, `demo`, `dotio`, `i4sim`, `i4sim-run`). CTest labels them `graphics`. The `graphics` and `ci` presets turn it on and run CTest with SDL offscreen and software Mesa, so CI runs them on every pull request:
+
+```sh
+cmake --workflow --preset graphics      # build-graphics/: everything, including graphics tests and smoke runs
+cmake --workflow --preset headless      # build-headless/: logic and its tests, no SDL2/OpenGL
+ctest --preset graphics -R '^kinetra_smoke:'   # only the smoke runs
+```
+
+Offscreen support depends on SDL/Mesa; alternatively use a desktop or Xvfb. Software rendering does not establish desktop feel or performance.
+
+The `headless` preset builds with `KINETRA_LAB_BUILD_RUNTIME=OFF`, which omits the launcher and graphical executables. The `dev` and `release` test presets skip the `graphics` label.
+
+CTest names [doctest](https://github.com/SMB-M87/Kinetra/wiki/Testing#writing-a-doctest-suite) cases `<suite>:<case>`. Use `-R` to select a suite or a single case and `-LE soak` to skip the Demo crowd, long Dotio behavior and i4sim contact runs.
+
+```sh
+ctest --preset release -R '^kinetra_dotio:'
+ctest --preset release -LE soak
+```
+
+The test sections of [Demo](Demo#tests) and [Dotio](Dotio#tests) and the [i4sim test guide](I4sim-tests) list each suite; the launcher's are in its [module guide](Launcher#tests).
+
+i4sim blueprints are copied next to each executable that opens them; see [i4sim usage](I4sim#build-and-run). Shaders, bitmap text, terrain and drawing data are embedded or generated in code.
+
+## Architecture documentation
+
+The [documentation index](Home) links system dependencies, application ownership and session/overlay interactions. Usage and controls live alongside each lab.
+
+Changes follow the shared [development workflow](https://github.com/SMB-M87/Kinetra/wiki/Workflow): the implementing session plans the affected scenarios, adds and runs regression tests, and reviews the final diff before pushing. Code changes have a [design document](Design-guide). Each change is verified at the level its impact requires. All documentation can be read in the [wiki](https://github.com/SMB-M87/Kinetra-Lab/wiki), published from this repository after each merge to `main`. The [agent guide](Agent-guide) holds the Lab-specific rules; the [roadmap](Roadmap) lists the planned work in order of priority.
+
+## License
+
+MIT; see [LICENSE](https://github.com/SMB-M87/Kinetra-Lab/blob/main/LICENSE). Dotio attribution and port limits are documented in its [provenance](Dotio#provenance).

@@ -1,3 +1,61 @@
-Welcome to the Kinetra-Lab wiki!
+<!-- wiki_publish: docs/README.md -->
+# Documentation index
 
-- [Design documents](Design-documents): the finished design documents, newest first.
+*Published from [`docs/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/docs/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+
+Design explanations live here; controls, gameplay and provenance live with the application sources. All of it can be read in Lab's [wiki](https://github.com/SMB-M87/Kinetra-Lab/wiki), where this page is the home page; it is written here and published after each merge to `main` ([how](https://github.com/SMB-M87/Kinetra/wiki/Documentation#the-wiki)).
+
+## Table of contents
+
+- [Visual overview](#visual-overview)
+- [Architecture guides](#architecture-guides)
+- [Source and usage guides](#source-and-usage-guides)
+
+[Parent guide](Project-overview) · [Agent rules](Agent-guide)
+
+Directory guides: [design](Design-guide), [media](Media).
+
+## Visual overview
+
+Follow the system guide first, then the application or interaction contract you need.
+
+```mermaid
+flowchart TD
+    System["System architecture"] --> Demo["Demo README"]
+    System --> Dotio["Dotio module guide"]
+    System --> Factory["Factory simulation architecture"]
+    System --> Launcher["Launcher and overlays"]
+    Demo --> Sources["Lab source and test guides"]
+    Dotio --> Sources
+    Factory --> Sources
+    Launcher --> Sources
+    System --> Core["Kinetra core architecture"]
+```
+
+## Architecture guides
+
+| Question | Guide |
+| --- | --- |
+| How do Lab, the engine and build targets fit together? | [System architecture](Architecture) |
+| Who owns Demo state, simulation and streamed terrain? | [Demo](Demo#how-it-works) |
+| How does the Dotio port isolate legacy coordinates and game rules, and how do its enemies use navigation? | [Dotio](Dotio#structure) |
+| How does the local C++ factory simulation divide engine and application responsibilities? | [Factory simulation architecture](Factory-simulation-architecture) |
+| How do registration, session transitions and overlay capture work? | [Launcher and overlays](Launcher-overlays) |
+| How do I build and run the applications on Windows? | [Windows](Windows): MinGW-w64 cross build from WSL, native MSYS2 build, tests through interop, CI job |
+| Why are the boundaries the way they are? | [Kinetra architecture decisions](https://github.com/SMB-M87/Kinetra/wiki/Decisions): 0002 to 0007 record the Demo and Dotio decisions from before the applications moved to Lab, and [0009](https://github.com/SMB-M87/Kinetra/wiki/Decisions-0009-core-and-lab) sets the boundary between Kinetra and Lab. Lab has no ADRs yet: a decision that only concerns Lab gets one in `docs/decisions/`, created with the first ([rule](Agent-guide#documentation-in-lab)) |
+| What is changing now, and why? | The *Now* section of the [roadmap](Roadmap), and the design document its item links; the [design index](Design-guide) is for a search by topic |
+| Where do the applications spend their time, and how do I measure a change? | [Performance](Performance): the baseline of 2026-11-23, the hotspots and the profiling commands |
+| Which mistakes did reviews find before? | The [review checklist](https://github.com/SMB-M87/Kinetra/wiki/Skill-pr-review-checklist), for both repositories; its history in the [review lessons](https://github.com/SMB-M87/Kinetra-Lab/wiki/Review-lessons) and [Kinetra's](https://github.com/SMB-M87/Kinetra/wiki/Review-lessons) |
+| What is planned next, in which order, and which ideas are waiting? | [Roadmap](Roadmap), the only plan; engine work in the [Kinetra roadmap](https://github.com/SMB-M87/Kinetra/wiki/Roadmap) |
+| How do I change Kinetra from Lab, update the submodule pointer, or get the submodule off its detached HEAD? | [External dependencies](External) |
+| How do we work (cycle, conventions, tests, docs)? | [Agent rules](Agent-guide), and in Kinetra: [workflow](https://github.com/SMB-M87/Kinetra/wiki/Workflow), [conventions](https://github.com/SMB-M87/Kinetra/wiki/Conventions), [testing](https://github.com/SMB-M87/Kinetra/wiki/Testing), [documentation guide](https://github.com/SMB-M87/Kinetra/wiki/Documentation) |
+
+## Source and usage guides
+
+- [Labs](Labs), [Demo](Demo), [Dotio](Dotio) and [i4sim](I4sim).
+- [Launcher](Launcher).
+- [Build and verification](Project-overview#tests-and-resources).
+- [Screenshots, clips and demo video](Media) used by the project overview, and the [capture tool](Tools-capture) that generates them.
+- [Windows release](Tools-release): the ready-to-run zip and how CI publishes it.
+- [Verification by impact](Tools-verify): the script that shows or runs the checks a branch's changed paths call for, and [its table](Tools-verify-impact).
+- [Core architecture](https://github.com/SMB-M87/Kinetra/wiki/Architecture) for reusable engine contracts.

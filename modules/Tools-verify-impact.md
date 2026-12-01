@@ -1,0 +1,55 @@
+<!-- wiki_publish: tools/verify/impact.md -->
+# Verification by impact: Lab's table
+
+*Published from [`tools/verify/impact.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/verify/impact.md). Edit it there: this page is rewritten after every merge to `main`.*
+
+Which build targets and CTest cases a changed path calls for, by area. [verify_impact.py](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/verify/verify_impact.py) reads this table, and [Verification in Lab](Agent-guide#verification-in-lab) holds the levels and rules that it fills in. Run `python3 tools/verify/verify_impact.py` to see the selection for the current branch ([tool](Tools-verify)).
+
+## Table of contents
+
+- [Table](#table)
+- [Reading the table](#reading-the-table)
+- [Changing the table](#changing-the-table)
+
+[Tool](Tools-verify) · [Agent rules](Agent-guide#verification-in-lab) · [Kinetra testing](https://github.com/SMB-M87/Kinetra/wiki/Testing#verification-levels)
+
+## Table
+
+| Area | Paths | Level | Preset | Targets | CTest regex | Note |
+| --- | --- | --- | --- | --- | --- | --- |
+| i4sim | `labs/i4sim/**` `!labs/i4sim/**/presentation/**` `!labs/i4sim/src/main.cpp` `!labs/i4sim/tests/presentation_tests.cpp` | Targeted | dev | `kinetra_i4sim_tests kinetra_i4sim_golden_tests kinetra_i4sim_pressure_tests kinetra_i4sim_contact_tests kinetra_i4sim_controller_tests kinetra_i4sim kinetra_i4sim_motion_benchmark kinetra_i4sim_sweep kinetra_i4sim_sweep_tests` | `^kinetra_i4sim` | Logic: `simulation/`, `blueprint/`, `controller`, and the blueprints, which the build copies |
+| i4sim | `labs/i4sim/**/presentation/**` `labs/i4sim/src/main.cpp` `labs/i4sim/tests/presentation_tests.cpp` | Full | graphics | `kinetra_i4sim_presentation_tests kinetra_i4sim` | `kinetra_i4sim_graphics\|kinetra_smoke:i4sim` | Presentation and `main.cpp` |
+| i4sim | `labs/i4sim/src/main.cpp` | Full | dev | `kinetra_i4sim` | `^kinetra_i4sim_arguments:` | The command-line checks of `main.cpp`, which need no window |
+| demo | `labs/demo/**` `!labs/demo/**/presentation/**` `!labs/demo/src/main.cpp` `!labs/demo/tests/presentation_tests.cpp` | Targeted | dev | `kinetra_demo_tests kinetra_demo_terrain_tests kinetra_demo_crowd_tests kinetra_demo_crowd_characterization_tests kinetra_demo_passing_tests kinetra_demo` | `^kinetra_demo(:\|_terrain\|_crowd\|_passing\|_inspector_trace)` | Logic: `application`, `debug_panel`, `world/`, `input/`; the inspector traces run `kinetra_demo` against the logic's snapshots |
+| demo | `labs/demo/**/presentation/**` `labs/demo/src/main.cpp` `labs/demo/tests/presentation_tests.cpp` | Full | graphics | `kinetra_demo_presentation_tests kinetra_demo` | `kinetra_demo_graphics\|kinetra_smoke:demo` | Presentation and `main.cpp` |
+| demo | `labs/demo/src/main.cpp` | Full | dev | `kinetra_demo` | `^kinetra_demo_arguments:` | The command-line checks of `main.cpp`, which need no window |
+| dotio | `labs/dotio/**` `!labs/dotio/**/presentation/**` `!labs/dotio/src/main.cpp` `!labs/dotio/tests/presentation_tests.cpp` | Targeted | dev | `kinetra_dotio_tests kinetra_dotio_behavior_benchmark kinetra_dotio` | `^kinetra_dotio(:\|_behavior_smoke$\|_inspector_trace)` | Logic: everything outside `presentation/`; the behavior smoke run, and the inspector traces, which run `kinetra_dotio` against the logic's snapshots. The soak run (label `soak`) is left out |
+| dotio | `labs/dotio/**/presentation/**` `labs/dotio/src/main.cpp` `labs/dotio/tests/presentation_tests.cpp` | Full | graphics | `kinetra_dotio_presentation_tests kinetra_dotio` | `kinetra_dotio_graphics\|kinetra_smoke:dotio` | Presentation and `main.cpp` |
+| dotio | `labs/dotio/src/main.cpp` | Full | dev | `kinetra_dotio` | `^kinetra_dotio_arguments:` | The command-line checks of `main.cpp`, which need no window |
+| shared | `labs/shared/**` `labs/CMakeLists.txt` | Targeted | dev | `kinetra_lab_tests` | `^kinetra_lab:` | |
+| shared | `labs/shared/tests/inspector_trace.cmake` `labs/shared/include/kinetra_lab/inspector*.h` | Targeted | dev | `kinetra_demo kinetra_demo_tests kinetra_dotio kinetra_dotio_tests kinetra_i4sim kinetra_i4sim_tests` | `_inspector_trace` | The inspector trace check and format, which every lab's trace uses |
+| launcher | `launcher/include/launcher/applications.h` `launcher/src/applications.cpp` | Targeted | dev | `kinetra_menu_tests` | `^kinetra_menu:` | The registrations |
+| launcher | `launcher/**` `!launcher/include/launcher/applications.h` `!launcher/src/applications.cpp` | Full | graphics | `kinetra_runtime_tests kinetra` | `kinetra_graphics\|kinetra_smoke:launcher` | The launcher loop, its previews and `main.cpp` |
+| launcher | `launcher/**` `!launcher/include/launcher/applications.h` `!launcher/src/applications.cpp` | Full | dev | `kinetra` | `^kinetra_launcher:` | The command-line checks of `main.cpp` (`--seed`), which need no window |
+| capture | `tools/capture/**` | Targeted | dev | `kinetra_capture_tests kinetra_capture` | `^kinetra_capture` | |
+| capture | `tools/capture/**` | Targeted | graphics | `kinetra_capture` | `kinetra_capture_smoke` | The smoke test, as quick feedback; CI also runs it |
+| capture | `README.md` `docs/media/**` `external/Kinetra/README.md` `external/Kinetra/docs/media/**` | Full | dev | `kinetra_capture_tests` | `^kinetra_capture:` | `kinetra_capture_tests` reads them, Kinetra's through a pointer move, so CI builds in full |
+| verify | `tools/verify/**` `tools/verify/impact.md` `tools/release/needs_build.sh` | Targeted | dev | | `^kinetra_verify_impact$` | This tool, its table and the patterns it reads |
+| build | `CMakeLists.txt` `**/CMakeLists.txt` `**/*.cmake` `CMakePresets.json` `tools/build.sh` | Full | dev | | | CMake: also the targets of the area whose CMake changed; CI builds everything |
+| kinetra | `external/Kinetra` | Full | dev | | | Plus Kinetra's own checks; a range of only build-free paths is Docs |
+| release | `tools/release/**` `.github/workflows/release.yml` | Docs | dev | | | Plus the local cross build and `package_windows.sh` from the [release tool](Tools-release#build-the-zip-locally); the workflow itself runs only after a merge on `main` or a tag |
+| windows | `cmake/toolchains/**` `cmake/WindowsDependencies.cmake` | Full | dev | | | CI's `windows` job builds and tests natively with GCC and Clang; a change to the WSL cross build also needs `cmake --workflow --preset windows` from WSL ([Windows](Windows)) |
+| ci | `.github/**` `!.github/workflows/release.yml` | Full | dev | | | Kinetra's [continuous integration](https://github.com/SMB-M87/Kinetra/wiki/Testing#continuous-integration) |
+
+## Reading the table
+
+- **Paths** are globs in backticks, relative to the repository root. `*` matches within one directory, `**` across directories, and a glob that starts with `!` excludes. A row applies to a path when one of its plain globs matches and none of its exclusions does. Every row that applies counts: its level, and its targets and regex in its preset.
+- **Before the rows**, a path that [needs_build.sh](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/release/needs_build.sh) counts as build-free (Markdown, `docs/`, `.agents/`, except `README.md`, `docs/media/` and `labs/i4sim/blueprints/`) is the Docs level and takes no row, unless a row names that exact path, as the `verify` row does for this page. A path that neither is build-free nor has a row is Full, and the tool names it.
+- **The level** of the change is the highest of its paths. Rows of more than one area, at the Targeted level or above, make it Full, as Kinetra's rule for more than one module says ([verify skill](https://github.com/SMB-M87/Kinetra/wiki/Skill-verify-steps)).
+- **Preset** `dev` rows build and test in `dev` (or the preset given with `--preset`, such as `release` for a quick run); `graphics` rows build in `graphics`, and their tests run only with `--graphics`, as optional quick feedback.
+- **The `external/Kinetra` pointer** is Docs when every path of its Kinetra range is build-free by `needs_build.sh`'s Kinetra patterns. Otherwise it is Full, and each Kinetra path takes the rows of Kinetra's table at `external/Kinetra/tools/verify/impact.md`, in this format with paths relative to Kinetra's root; those run in the Kinetra checkout with its own presets. While Kinetra has no such table, the tool points to [Kinetra's targeted tests](https://github.com/SMB-M87/Kinetra/wiki/Testing#choosing-targeted-tests).
+- **Not by path:** `#ifdef _WIN32` code in any file is the Windows row's case, and a change to the Windows presets in `CMakePresets.json` is too; the tool cannot see either, so judge them by hand.
+
+## Changing the table
+
+Add a row when a new suite, executable or area appears, in the same commit. The `kinetra_verify_impact` CTest case checks that every target is declared in CMake, that every Lab executable and suite is named by a row, that every regex selects a test of a built suite, that every test a built tree registers is selected by a row (except the `soak` label), and that this page parses. This page is Markdown, so a pull request that changes only it skips CI's build and that check: run `ctest --preset dev -R '^kinetra_verify_impact$'` before pushing, which the tool's own `verify` row selects.

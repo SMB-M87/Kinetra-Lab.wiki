@@ -1,0 +1,67 @@
+<!-- wiki_publish: labs/README.md -->
+# Labs
+
+*Published from [`labs/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+
+Applications and experiments built on the public Kinetra APIs. Each lab owns its application logic, presentation and tests; reusable engine functionality belongs in Kinetra. The [applications table](Project-overview#applications) lists their targets.
+
+## Table of contents
+
+- [Visual overview](#visual-overview)
+- [Shared Lab code](#shared-lab-code)
+- [Build and run](#build-and-run)
+- [Verification](#verification)
+
+[Parent guide](Project-overview) · [Documentation index](Home)
+
+Directory guides: [demo](Demo), [dotio](Dotio), [i4sim](I4sim).
+
+## Visual overview
+
+Each application owns its policy and tests while consuming shared engine mechanisms.
+
+```mermaid
+flowchart TD
+    Launcher["Bundled launcher"] --> Demo["Demo: terrain and agents"]
+    Launcher --> Dotio["Dotio: survival and AI"]
+    Launcher --> Factory["i4sim: factory simulation"]
+    Demo --> Engine["Public Kinetra APIs"]
+    Dotio --> Engine
+    Factory --> Engine
+    Demo -.-> Common["labs/shared: Lab policy"]
+    Dotio -.-> Common
+    Factory -.-> Common
+```
+
+## Shared Lab code
+
+Code shared between applications stays application-neutral ([Lab boundaries](Agent-guide#lab-boundaries)):
+
+- [shared/include/kinetra_lab](https://github.com/SMB-M87/Kinetra-Lab/tree/main/labs/shared/include/kinetra_lab) (target `kinetra_lab`, header-only; include as `"kinetra_lab/input.h"`) holds the policy every application shares: `kinetra_lab::Session` (Escape never closes a Lab window, and `frame_tick_limit` bounds a frame's ticks by its `kinetra::TickBudget` unless a tool called `run_every_due_tick()`), `kinetra_lab::settings_rows` (the settings panel's rows), `kinetra_lab::direction` (WASD and arrows), `kinetra_lab::zoom_entry` and `kinetra_lab::ups_entry` (the ZOOM and UPS rows of every debug menu, with Lab's label, rule and UPS limits of 1 to 1,000,000, and `tick_share`, the share of a frame its ticks may use), `kinetra_lab::add_run_rows` (a menu's RUNNING and SINGLE TICK rows over the application's own pause), `kinetra_lab::statistics_space` (the strip at the bottom of the window that the inspector leaves free) and `kinetra_lab::draw_route` with `route_line_pixels` (a route of a PATHS layer at the one route width, in `kinetra_lab/route.h`). The mechanisms behind them are Kinetra's since 2026-11-30 ([ADR 0019](https://github.com/SMB-M87/Kinetra/wiki/Decisions-0019-mechanisms-without-game-rules)): `without_keys`, `ModalPause`, `ZoomControl`, `debug_layer`, `DebugFolds::sections` and `DebugFolds::choices`, `entries_while_visible`, `timed_ticks`, `ScopedCameraShift`, `polyline_within`, `draw_debug_arrow_within`, `draw_debug_line_within` and the inspector's layout (`inspector_area`, `draw_inspector`). Each application's FPS row is Kinetra's `FrameRateSetting`. `kinetra_lab::number_argument` in `kinetra_lab/arguments.h` reads a number from the command line for every executable: the whole text or nothing, with the program's own message. Input and pause are in `kinetra_lab/input.h` and the debug rows in `kinetra_lab/debug.h`; both need no window, so an application's logic library may use them. The route helper and the argument reader need no window. The others need the runtime. The mechanisms behind them are Kinetra's; see [launcher and overlays](Launcher-overlays#settings-policy).
+- [kinetra_lab/testing/test_support.h](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/shared/tests/include/kinetra_lab/testing/test_support.h) holds header-only helpers for the test programs (target `kinetra_lab_testing`, built only with `BUILD_TESTING`): the `Fingerprint` of a seeded run and the `PassingTally` of a passing coordinator's events. An application's own test helpers sit in its `tests/include/<name>/testing/`, as Demo's arena bodies and i4sim's recorder do.
+
+## Build and run
+
+Build from the repository root; this directory is included by the top-level CMake project. See the [quick start](Project-overview#quick-start) for dependencies and Kinetra setup.
+
+```sh
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build --parallel
+./build/kinetra_demo --frames 120
+./build/kinetra_dotio --difficulty medium --frames 120
+./build/kinetra_i4sim --frames 120
+```
+
+The [launcher](Launcher) also provides a shared menu for all applications.
+
+## Verification
+
+For logic tests without graphical applications, run from the repository root:
+
+```sh
+cmake --workflow --preset headless
+```
+
+It configures, builds and tests in `build-headless/` with `KINETRA_LAB_BUILD_RUNTIME=OFF`. See [tests and resources](Project-overview#tests-and-resources) for graphics checks. Application-specific behavior and verification are documented in the guides above.
+
+Use at least 100,000 ticks per run for sustained headless comparisons. The i4sim motion benchmark defaults to 1,000,000 ticks. A fixed simulation tick keeps its duration at every requested UPS. The headless workloads execute without waiting on wall-clock time. Measured UPS depends on the workload and machine. [Performance measurement commands](Performance#how-to-measure)
