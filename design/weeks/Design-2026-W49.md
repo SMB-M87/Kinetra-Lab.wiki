@@ -5,6 +5,7 @@
 
 ## [2026-12-01](Design-2026-12-01)
 
+- [refactor(dotio): record the passing events in kinetra::EventLog](2026-12-01-kinetra-lab-277-refactor-dotio-record-the-passing-events-in-kine) · [#277](https://github.com/SMB-M87/Kinetra-Lab/pull/277)
 - [test(demo): one helper header and a recorded characterization of the scene](2026-12-01-kinetra-lab-274-test-demo-one-helper-header-and-a-recorded-chara) · [#274](https://github.com/SMB-M87/Kinetra-Lab/pull/274)
 - [ci: fail a pull request on new mathematics in the applications](2026-12-01-kinetra-lab-272-ci-fail-a-pull-request-on-new-mathematics-in-the) · [#272](https://github.com/SMB-M87/Kinetra-Lab/pull/272)
 - [docs: follow Kinetra's ADRs into the wiki](2026-12-01-kinetra-lab-269-docs-follow-kinetra-s-adrs-into-the-wiki) · [#269](https://github.com/SMB-M87/Kinetra-Lab/pull/269)
