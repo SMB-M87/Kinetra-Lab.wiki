@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [November 2026](Design-2026-11) · [All design documents](Design-documents)
 
+## [2026-12-02](Design-2026-12-02)
+
+- [fix(dotio): an enemy's body shows its state's color in Debug Mode](2026-12-02-kinetra-lab-284-fix-dotio-an-enemy-s-body-shows-its-state-s-colo) · [#284](https://github.com/SMB-M87/Kinetra-Lab/pull/284)
+
 ## [2026-12-01](Design-2026-12-01)
 
 - [test(i4sim): golden scenarios without SAFETY STOP and under the relief policies, and the recorded standard sweep](2026-12-01-kinetra-lab-283-test-i4sim-golden-scenarios-without-safety-stop) · [#283](https://github.com/SMB-M87/Kinetra-Lab/pull/283)
