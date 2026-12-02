@@ -5,6 +5,7 @@
 
 ## [2026-12-02](Design-2026-12-02)
 
+- [refactor(dotio): shuffle the maze's directions through kinetra::uniform_index](2026-12-02-kinetra-lab-289-refactor-dotio-shuffle-the-maze-s-directions-thr) · [#289](https://github.com/SMB-M87/Kinetra-Lab/pull/289)
 - [refactor(dotio): entities hold their kinetra::Body](2026-12-02-kinetra-lab-288-refactor-dotio-entities-hold-their-kinetra-body) · [#288](https://github.com/SMB-M87/Kinetra-Lab/pull/288)
 - [refactor(dotio): separate enemies through kinetra::SpatialGrid](2026-12-02-kinetra-lab-287-refactor-dotio-separate-enemies-through-kinetra) · [#287](https://github.com/SMB-M87/Kinetra-Lab/pull/287)
 - [refactor(i4sim): model.h and the component views, SimulationCore gone](2026-12-02-kinetra-lab-286-refactor-i4sim-model-h-and-the-component-views-s) · [#286](https://github.com/SMB-M87/Kinetra-Lab/pull/286)
