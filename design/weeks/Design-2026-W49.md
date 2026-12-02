@@ -5,6 +5,7 @@
 
 ## [2026-12-02](Design-2026-12-02)
 
+- [refactor(demo): steering record on kinetra::DiagnosticRecord and RefillDiagnostics](2026-12-02-kinetra-lab-332-refactor-demo-steering-record-on-kinetra-diagnos) · [#332](https://github.com/SMB-M87/Kinetra-Lab/pull/332)
 - [test(i4sim): i4sim's tests on SyntheticInput and the panels' row points](2026-12-02-kinetra-lab-330-test-i4sim-i4sim-s-tests-on-syntheticinput-and-t) · [#330](https://github.com/SMB-M87/Kinetra-Lab/pull/330)
 - [refactor(demo): reciprocal avoidance seeks with kinetra::reciprocal_steer](2026-12-02-kinetra-lab-329-refactor-demo-reciprocal-avoidance-seeks-with-ki) · [#329](https://github.com/SMB-M87/Kinetra-Lab/pull/329)
 - [feat(demo): terrain boxes as turned rectangles in reciprocal avoidance (recording change)](2026-12-02-kinetra-lab-327-feat-demo-terrain-boxes-as-turned-rectangles-in) · [#327](https://github.com/SMB-M87/Kinetra-Lab/pull/327)
