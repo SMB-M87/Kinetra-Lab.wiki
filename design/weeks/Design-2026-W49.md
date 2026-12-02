@@ -5,6 +5,7 @@
 
 ## [2026-12-02](Design-2026-12-02)
 
+- [refactor(i4sim): adopt Kinetra's box moves and box routes](2026-12-02-kinetra-lab-314-refactor-i4sim-adopt-kinetra-s-box-moves-and-box) · [#314](https://github.com/SMB-M87/Kinetra-Lab/pull/314)
 - [refactor(demo): BodyStore on kinetra::World's stable handles with swap-remove (recording change)](2026-12-02-kinetra-lab-312-refactor-demo-bodystore-on-kinetra-world-s-stabl) · [#312](https://github.com/SMB-M87/Kinetra-Lab/pull/312)
 - [refactor(i4sim): adopt Kinetra's broad phase in the motion tick](2026-12-02-kinetra-lab-308-refactor-i4sim-adopt-kinetra-s-broad-phase-in-th) · [#308](https://github.com/SMB-M87/Kinetra-Lab/pull/308)
 - [refactor(demo): Application orders a frame; TickSnapshots and AidTrails apart (Demo's split, last slice)](2026-12-02-kinetra-lab-305-refactor-demo-application-orders-a-frame-ticksna) · [#305](https://github.com/SMB-M87/Kinetra-Lab/pull/305)
