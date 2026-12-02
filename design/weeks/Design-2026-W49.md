@@ -5,6 +5,7 @@
 
 ## [2026-12-02](Design-2026-12-02)
 
+- [refactor(i4sim): run the motion tick as systems on kinetra::Pipeline](2026-12-02-kinetra-lab-301-refactor-i4sim-run-the-motion-tick-as-systems-on) · [#301](https://github.com/SMB-M87/Kinetra-Lab/pull/301)
 - [refactor(demo): Agent's activity as one state on kinetra::StateMachine; drop the replan time outside a trip](2026-12-02-kinetra-lab-300-refactor-demo-agent-s-activity-as-one-state-on-k) · [#300](https://github.com/SMB-M87/Kinetra-Lab/pull/300)
 - [refactor(demo): Showcase's three scripts in a std::variant, with the legs they share](2026-12-02-kinetra-lab-299-refactor-demo-showcase-s-three-scripts-in-a-std) · [#299](https://github.com/SMB-M87/Kinetra-Lab/pull/299)
 - [refactor(demo): Scene becomes demo::Simulation, read through its parts' views](2026-12-02-kinetra-lab-298-refactor-demo-scene-becomes-demo-simulation-read) · [#298](https://github.com/SMB-M87/Kinetra-Lab/pull/298)
