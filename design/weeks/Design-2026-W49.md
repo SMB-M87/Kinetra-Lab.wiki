@@ -5,6 +5,7 @@
 
 ## [2026-12-02](Design-2026-12-02)
 
+- [refactor(demo): keep the agents and their spawning in a Population](2026-12-02-kinetra-lab-297-refactor-demo-keep-the-agents-and-their-spawning) · [#297](https://github.com/SMB-M87/Kinetra-Lab/pull/297)
 - [refactor(demo): run the showcase as a ShowcaseRunner system at the tick pipeline's front](2026-12-02-kinetra-lab-296-refactor-demo-run-the-showcase-as-a-showcaserunn) · [#296](https://github.com/SMB-M87/Kinetra-Lab/pull/296)
 - [refactor(demo): run passing as a PassingAdapter system of the tick pipeline](2026-12-02-kinetra-lab-295-refactor-demo-run-passing-as-a-passingadapter-sy) · [#295](https://github.com/SMB-M87/Kinetra-Lab/pull/295)
 - [refactor(demo): steer a scene tick through systems on kinetra::Pipeline](2026-12-02-kinetra-lab-294-refactor-demo-steer-a-scene-tick-through-systems) · [#294](https://github.com/SMB-M87/Kinetra-Lab/pull/294)
