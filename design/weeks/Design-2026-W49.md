@@ -5,6 +5,7 @@
 
 ## [2026-12-02](Design-2026-12-02)
 
+- [refactor(demo): hold Demo's debug layers in one kinetra::LayerSet and gravity in one store](2026-12-02-kinetra-lab-292-refactor-demo-hold-demo-s-debug-layers-in-one-ki) · [#292](https://github.com/SMB-M87/Kinetra-Lab/pull/292)
 - [refactor(demo): follow the player's walk and the agents' trips through kinetra::RouteFollower](2026-12-02-kinetra-lab-291-refactor-demo-follow-the-player-s-walk-and-the-a) · [#291](https://github.com/SMB-M87/Kinetra-Lab/pull/291)
 - [refactor(dotio): follow routes through kinetra::RouteFollower](2026-12-02-kinetra-lab-290-refactor-dotio-follow-routes-through-kinetra-rou) · [#290](https://github.com/SMB-M87/Kinetra-Lab/pull/290)
 - [refactor(dotio): shuffle the maze's directions through kinetra::uniform_index](2026-12-02-kinetra-lab-289-refactor-dotio-shuffle-the-maze-s-directions-thr) · [#289](https://github.com/SMB-M87/Kinetra-Lab/pull/289)
