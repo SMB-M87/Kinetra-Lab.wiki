@@ -5,6 +5,7 @@
 
 ## [2026-12-02](Design-2026-12-02)
 
+- [refactor(i4sim): model.h and the component views, SimulationCore gone](2026-12-02-kinetra-lab-286-refactor-i4sim-model-h-and-the-component-views-s) · [#286](https://github.com/SMB-M87/Kinetra-Lab/pull/286)
 - [fix(dotio): an enemy's body shows its state's color in Debug Mode](2026-12-02-kinetra-lab-284-fix-dotio-an-enemy-s-body-shows-its-state-s-colo) · [#284](https://github.com/SMB-M87/Kinetra-Lab/pull/284)
 
 ## [2026-12-01](Design-2026-12-01)
