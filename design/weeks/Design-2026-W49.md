@@ -5,6 +5,7 @@
 
 ## [2026-12-02](Design-2026-12-02)
 
+- [refactor(i4sim): adopt Kinetra's broad phase in the motion tick](2026-12-02-kinetra-lab-308-refactor-i4sim-adopt-kinetra-s-broad-phase-in-th) · [#308](https://github.com/SMB-M87/Kinetra-Lab/pull/308)
 - [refactor(demo): Application orders a frame; TickSnapshots and AidTrails apart (Demo's split, last slice)](2026-12-02-kinetra-lab-305-refactor-demo-application-orders-a-frame-ticksna) · [#305](https://github.com/SMB-M87/Kinetra-Lab/pull/305)
 - [refactor(demo): DebugPanel as the debug layers, DebugChoices and debug_menu](2026-12-02-kinetra-lab-304-refactor-demo-debugpanel-as-the-debug-layers-deb) · [#304](https://github.com/SMB-M87/Kinetra-Lab/pull/304)
 - [refactor(i4sim): run the motion tick as systems on kinetra::Pipeline](2026-12-02-kinetra-lab-301-refactor-i4sim-run-the-motion-tick-as-systems-on) · [#301](https://github.com/SMB-M87/Kinetra-Lab/pull/301)
