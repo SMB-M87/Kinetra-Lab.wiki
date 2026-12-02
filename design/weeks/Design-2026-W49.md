@@ -5,6 +5,7 @@
 
 ## [2026-12-02](Design-2026-12-02)
 
+- [refactor(demo): Application orders a frame; TickSnapshots and AidTrails apart (Demo's split, last slice)](2026-12-02-kinetra-lab-305-refactor-demo-application-orders-a-frame-ticksna) · [#305](https://github.com/SMB-M87/Kinetra-Lab/pull/305)
 - [refactor(demo): DebugPanel as the debug layers, DebugChoices and debug_menu](2026-12-02-kinetra-lab-304-refactor-demo-debugpanel-as-the-debug-layers-deb) · [#304](https://github.com/SMB-M87/Kinetra-Lab/pull/304)
 - [refactor(i4sim): run the motion tick as systems on kinetra::Pipeline](2026-12-02-kinetra-lab-301-refactor-i4sim-run-the-motion-tick-as-systems-on) · [#301](https://github.com/SMB-M87/Kinetra-Lab/pull/301)
 - [refactor(demo): Agent's activity as one state on kinetra::StateMachine; drop the replan time outside a trip](2026-12-02-kinetra-lab-300-refactor-demo-agent-s-activity-as-one-state-on-k) · [#300](https://github.com/SMB-M87/Kinetra-Lab/pull/300)
