@@ -5,6 +5,7 @@
 
 ## [2026-12-02](Design-2026-12-02)
 
+- [test: Lab's tests on SyntheticInput and the panels' row points, checked in CI](2026-12-02-kinetra-lab-324-test-lab-s-tests-on-syntheticinput-and-the-panel) · [#324](https://github.com/SMB-M87/Kinetra-Lab/pull/324)
 - [refactor(capture): the capture tool on SyntheticInput and the panels' row points](2026-12-02-kinetra-lab-323-refactor-capture-the-capture-tool-on-syntheticin) · [#323](https://github.com/SMB-M87/Kinetra-Lab/pull/323)
 - [fix(labs): debug layers follow a selection or layer change made while paused](2026-12-02-kinetra-lab-320-fix-labs-debug-layers-follow-a-selection-or-laye) · [#320](https://github.com/SMB-M87/Kinetra-Lab/pull/320)
 - [refactor(capture): lead_offset on kinetra::intercept_time](2026-12-02-kinetra-lab-318-refactor-capture-lead-offset-on-kinetra-intercep) · [#318](https://github.com/SMB-M87/Kinetra-Lab/pull/318)
