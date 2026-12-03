@@ -5,9 +5,11 @@
 
 ## [2026-12-03](Design-2026-12-03)
 
+- [Optimization 1: a test foundation that measures better, not different](2026-12-03-optimization-test-foundation) · accepted
 - [feat(dotio): switch the game tick's systems off in a SYSTEMS debug section](2026-12-03-kinetra-lab-361-feat-dotio-switch-the-game-tick-s-systems-off-in) · [#361](https://github.com/SMB-M87/Kinetra-Lab/pull/361)
 - [test(i4sim): pin RIGHT OF WAY before route preparation in the motion tick](2026-12-03-kinetra-lab-360-test-i4sim-pin-right-of-way-before-route-prepara) · [#360](https://github.com/SMB-M87/Kinetra-Lab/pull/360)
 - [refactor(dotio): run PASSING as a PassEnemies system of the game tick](2026-12-03-kinetra-lab-359-refactor-dotio-run-passing-as-a-passenemies-syst) · [#359](https://github.com/SMB-M87/Kinetra-Lab/pull/359)
+- [docs: the test foundation of the optimization track (design, #243)](2026-12-03-kinetra-lab-358-docs-the-test-foundation-of-the-optimization-tra) · [#358](https://github.com/SMB-M87/Kinetra-Lab/pull/358)
 - [feat(i4sim): route recovery plans in millimeters](2026-12-03-kinetra-lab-356-feat-i4sim-route-recovery-plans-in-millimeters) · [#356](https://github.com/SMB-M87/Kinetra-Lab/pull/356)
 - [docs(capture): trim the tool's README to its core](2026-12-03-kinetra-lab-354-docs-capture-trim-the-tool-s-readme-to-its-core) · [#354](https://github.com/SMB-M87/Kinetra-Lab/pull/354)
 - [docs(demo): trim the module README to its core](2026-12-03-kinetra-lab-353-docs-demo-trim-the-module-readme-to-its-core) · [#353](https://github.com/SMB-M87/Kinetra-Lab/pull/353)
