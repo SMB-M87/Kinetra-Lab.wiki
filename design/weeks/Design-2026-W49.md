@@ -6,7 +6,9 @@
 ## [2026-12-03](Design-2026-12-03)
 
 - [Optimization 1: a test foundation that measures better, not different](2026-12-03-optimization-test-foundation) · accepted
+- [Optimization 2: the numerical foundation, results that converge as the step shrinks](2026-12-03-optimization-numerical-foundation) · accepted
 - [feat(demo): compare legs per minute per scenario by log ratio](2026-12-03-kinetra-lab-387-feat-demo-compare-legs-per-minute-per-scenario-b) · [#387](https://github.com/SMB-M87/Kinetra-Lab/pull/387)
+- [docs: the numerical foundation of the optimization track (design, #244)](2026-12-03-kinetra-lab-386-docs-the-numerical-foundation-of-the-optimizatio) · [#386](https://github.com/SMB-M87/Kinetra-Lab/pull/386)
 - [feat: power-of-two scaling in i4sim and Demo (#243, step 10, Lab)](2026-12-03-kinetra-lab-385-feat-power-of-two-scaling-in-i4sim-and-demo-243) · [#385](https://github.com/SMB-M87/Kinetra-Lab/pull/385)
 - [feat(bench): Demo's metrics type, so kinetra_bench compare judges Demo's experiments](2026-12-03-kinetra-lab-384-feat-bench-demo-s-metrics-type-so-kinetra-bench) · [#384](https://github.com/SMB-M87/Kinetra-Lab/pull/384)
 - [feat(bench): better only past the margin, and a throughput gate for long metamorphic runs](2026-12-03-kinetra-lab-382-feat-bench-better-only-past-the-margin-and-a-thr) · [#382](https://github.com/SMB-M87/Kinetra-Lab/pull/382)
