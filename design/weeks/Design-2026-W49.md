@@ -7,6 +7,7 @@
 
 - [Optimization 1: a test foundation that measures better, not different](2026-12-03-optimization-test-foundation) · accepted
 - [feat(shared): RESET PARAMETERS switches the tick's systems back on](2026-12-03-kinetra-lab-366-feat-shared-reset-parameters-switches-the-tick-s) · [#366](https://github.com/SMB-M87/Kinetra-Lab/pull/366)
+- [feat(demo): switch the tick's systems off in a SYSTEMS debug section](2026-12-03-kinetra-lab-365-feat-demo-switch-the-tick-s-systems-off-in-a-sys) · [#365](https://github.com/SMB-M87/Kinetra-Lab/pull/365)
 - [feat(i4sim): switch motion systems off in a SYSTEMS debug section](2026-12-03-kinetra-lab-362-feat-i4sim-switch-motion-systems-off-in-a-system) · [#362](https://github.com/SMB-M87/Kinetra-Lab/pull/362)
 - [feat(dotio): switch the game tick's systems off in a SYSTEMS debug section](2026-12-03-kinetra-lab-361-feat-dotio-switch-the-game-tick-s-systems-off-in) · [#361](https://github.com/SMB-M87/Kinetra-Lab/pull/361)
 - [test(i4sim): pin RIGHT OF WAY before route preparation in the motion tick](2026-12-03-kinetra-lab-360-test-i4sim-pin-right-of-way-before-route-prepara) · [#360](https://github.com/SMB-M87/Kinetra-Lab/pull/360)
