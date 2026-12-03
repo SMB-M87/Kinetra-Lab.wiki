@@ -6,6 +6,7 @@
 ## [2026-12-03](Design-2026-12-03)
 
 - [Optimization 1: a test foundation that measures better, not different](2026-12-03-optimization-test-foundation) · accepted
+- [feat(bench): i4sim's tier 1 without negligible cuts; standard recording with every column](2026-12-03-kinetra-lab-379-feat-bench-i4sim-s-tier-1-without-negligible-cut) · [#379](https://github.com/SMB-M87/Kinetra-Lab/pull/379)
 - [test: metamorphic relations per lab (#243, step 11)](2026-12-03-kinetra-lab-378-test-metamorphic-relations-per-lab-243-step-11) · [#378](https://github.com/SMB-M87/Kinetra-Lab/pull/378)
 - [feat(bench): i4sim's new metrics and invariants per tick (#243, step 7)](2026-12-03-kinetra-lab-375-feat-bench-i4sim-s-new-metrics-and-invariants-pe) · [#375](https://github.com/SMB-M87/Kinetra-Lab/pull/375)
 - [feat(bench): Demo's adapter for kinetra_bench and Demo's first benchmark](2026-12-03-kinetra-lab-373-feat-bench-demo-s-adapter-for-kinetra-bench-and) · [#373](https://github.com/SMB-M87/Kinetra-Lab/pull/373)
