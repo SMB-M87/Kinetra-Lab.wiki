@@ -7,6 +7,7 @@
 
 - [Optimization 1: a test foundation that measures better, not different](2026-12-03-optimization-test-foundation) · accepted
 - [Optimization 2: the numerical foundation, results that converge as the step shrinks](2026-12-03-optimization-numerical-foundation) · accepted
+- [docs(verify): Kinetra has its impact table now](2026-12-03-kinetra-lab-398-docs-verify-kinetra-has-its-impact-table-now) · [#398](https://github.com/SMB-M87/Kinetra-Lab/pull/398)
 - [refactor(i4sim): one frame without panels in FactoryController::run_frame](2026-12-03-kinetra-lab-393-refactor-i4sim-one-frame-without-panels-in-facto) · [#393](https://github.com/SMB-M87/Kinetra-Lab/pull/393)
 - [build: treat launcher and shared Lab warnings as errors](2026-12-03-kinetra-lab-392-build-treat-launcher-and-shared-lab-warnings-as) · [#392](https://github.com/SMB-M87/Kinetra-Lab/pull/392)
 - [test(i4sim): fuzz the blueprint loaders with libFuzzer](2026-12-03-kinetra-lab-391-test-i4sim-fuzz-the-blueprint-loaders-with-libfu) · [#391](https://github.com/SMB-M87/Kinetra-Lab/pull/391)
