@@ -7,6 +7,7 @@
 
 - [Optimization 1: a test foundation that measures better, not different](2026-12-03-optimization-test-foundation) · accepted
 - [Optimization 2: the numerical foundation, results that converge as the step shrinks](2026-12-03-optimization-numerical-foundation) · accepted
+- [build: treat launcher and shared Lab warnings as errors](2026-12-03-kinetra-lab-392-build-treat-launcher-and-shared-lab-warnings-as) · [#392](https://github.com/SMB-M87/Kinetra-Lab/pull/392)
 - [test(i4sim): fuzz the blueprint loaders with libFuzzer](2026-12-03-kinetra-lab-391-test-i4sim-fuzz-the-blueprint-loaders-with-libfu) · [#391](https://github.com/SMB-M87/Kinetra-Lab/pull/391)
 - [feat(demo): compare legs per minute per scenario by log ratio](2026-12-03-kinetra-lab-387-feat-demo-compare-legs-per-minute-per-scenario-b) · [#387](https://github.com/SMB-M87/Kinetra-Lab/pull/387)
 - [docs: the numerical foundation of the optimization track (design, #244)](2026-12-03-kinetra-lab-386-docs-the-numerical-foundation-of-the-optimizatio) · [#386](https://github.com/SMB-M87/Kinetra-Lab/pull/386)
