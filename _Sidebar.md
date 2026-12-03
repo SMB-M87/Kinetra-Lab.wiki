@@ -47,18 +47,19 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (171)</summary>
+<summary><b>Design documents</b> (172)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (54)
+- [December 2026](Design-2026-12) (55)
 - [November 2026](Design-2026-11) (117)
 
 </details>
 
 <details>
-<summary><b>History</b> (2)</summary>
+<summary><b>History</b> (3)</summary>
 
 - [Performance log](Performance-log)
 - [Review lessons](Review-lessons)
+- [i4sim motion benchmark baselines](i4sim-motion-benchmark-baselines)
 
 </details>
