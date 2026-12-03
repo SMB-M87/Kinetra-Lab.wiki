@@ -6,6 +6,7 @@
 ## [2026-12-03](Design-2026-12-03)
 
 - [Optimization 1: a test foundation that measures better, not different](2026-12-03-optimization-test-foundation) · accepted
+- [feat(bench): i4sim's new metrics and invariants per tick (#243, step 7)](2026-12-03-kinetra-lab-375-feat-bench-i4sim-s-new-metrics-and-invariants-pe) · [#375](https://github.com/SMB-M87/Kinetra-Lab/pull/375)
 - [feat(bench): Demo's adapter for kinetra_bench and Demo's first benchmark](2026-12-03-kinetra-lab-373-feat-bench-demo-s-adapter-for-kinetra-bench-and) · [#373](https://github.com/SMB-M87/Kinetra-Lab/pull/373)
 - [feat(bench): paired comparison, report.md and compare_with_main.sh (#243 step 6)](2026-12-03-kinetra-lab-371-feat-bench-paired-comparison-report-md-and-compa) · [#371](https://github.com/SMB-M87/Kinetra-Lab/pull/371)
 - [feat(bench): Dotio's adapter for kinetra_bench (step 8 of #243)](2026-12-03-kinetra-lab-370-feat-bench-dotio-s-adapter-for-kinetra-bench-ste) · [#370](https://github.com/SMB-M87/Kinetra-Lab/pull/370)
