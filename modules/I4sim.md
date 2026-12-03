@@ -25,7 +25,7 @@ A local C++20 factory simulation, ported from the C# Industry 4.0 reference. Mov
 
 i4sim answers one question: how does a fleet of movers behave on a given factory layout under a given steering profile and set of traffic policies? It loads a JSON blueprint, generates a product workload, and reports throughput, contacts and waiting.
 
-The reusable mechanisms (weighted grid, A*, steering, reciprocal avoidance, contacts, the traffic gate, route following, stall detection, the launcher menu and overlays) live in [Kinetra](https://github.com/SMB-M87/Kinetra/wiki/Project-overview); i4sim chooses when and with which values to use them. The exact rules of every policy are in the [factory simulation architecture](Factory-simulation-architecture), the file formats in the [blueprint guide](I4sim-blueprints), the suites, benchmark and sweeps in the [test guide](I4sim-tests).
+The reusable mechanisms (weighted grid, A*, steering, reciprocal avoidance, contacts, the traffic gate, route following, stall detection, the launcher menu and overlays) live in [Kinetra](https://github.com/SMB-M87/Kinetra/wiki/Project-overview); i4sim chooses when and with which values to use them. The exact rules of every policy are in the [factory simulation architecture](Factory-simulation-architecture), the file formats in the [blueprint guide](I4sim-blueprints), the suites, benchmark and experiments in the [test guide](I4sim-tests).
 
 ## Build and run
 
@@ -211,9 +211,9 @@ Each is off by default, in DEBUG → TRAFFIC; the exact rules are in the [archit
 | --- | --- | --- |
 | Add a key or menu row | `FactoryController::handle_keys`, or the section's function in `controller_menu.cpp` (a layer also needs `Layer`, `layer_rows` and drawing in `world_view.cpp`) | `controller_tests.cpp`; the graphics suite clicks rows by number (`menu_row`) |
 | Change simulation behavior | The component that owns it | Golden and pressure lines change: print with `KINETRA_PRINT_GOLDEN=1` and explain why in the commit |
-| Restructure | Anything | Golden and pressure lines stay identical, and the standard sweep equals its recording ([sweeps](I4sim-tests#sweeps)) |
+| Restructure | Anything | Golden and pressure lines stay identical, and the standard experiment equals its recording ([experiments](I4sim-tests#experiments)) |
 | Add a motion-tick step | A type with `run(MotionTick &)` or `run(MoverStep &)` in its type list; hand-offs in the context, state as members | As above, plus a `MotionBench` case |
-| Add a rule with a time | Seconds in `simulation_constants.h`, converted in `per_tick_settings()` | The step cases, then the convergence sweeps |
+| Add a rule with a time | Seconds in `simulation_constants.h`, converted in `per_tick_settings()` | The step cases, then the convergence experiments |
 | Add a setting or policy | `MotionSettings`, its component, `configure_motion`, a row, `scenario.cpp` and the [format](I4sim-blueprints#scenario-section-format) | Simulation cases; a scene that shows it becomes a showcase scene |
 | Add a blueprint field | `blueprint.cpp` and the blueprint guide; the bundled originals stay unchanged | Loader cases |
 
@@ -221,7 +221,7 @@ Pitfalls: convert Y with `flip_y` at the camera, never in the simulation; divide
 
 ## Tests
 
-The headless suites are `kinetra_i4sim` (rules), `kinetra_i4sim_golden` and `kinetra_i4sim_pressure` (pinned runs), `kinetra_i4sim_contact` (label `soak`: 100,000 ticks without contact on every factory), `kinetra_i4sim_controller`, `kinetra_i4sim_relocation`, `kinetra_i4sim_arguments` and the sweep suites; `kinetra_i4sim_graphics` and `kinetra_smoke:i4sim*` need OpenGL. The [test guide](I4sim-tests) describes each.
+The headless suites are `kinetra_i4sim` (rules), `kinetra_i4sim_golden` and `kinetra_i4sim_pressure` (pinned runs), `kinetra_i4sim_contact` (label `soak`: 100,000 ticks without contact on every factory), `kinetra_i4sim_controller`, `kinetra_i4sim_relocation`, `kinetra_i4sim_arguments` and `kinetra_i4sim_bench_adapter`; `kinetra_i4sim_graphics` and `kinetra_smoke:i4sim*` need OpenGL. The [test guide](I4sim-tests) describes each.
 
 ```sh
 cmake --preset release && cmake --build --preset release
