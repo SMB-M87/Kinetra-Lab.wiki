@@ -5,6 +5,7 @@
 
 ## [2026-12-03](Design-2026-12-03)
 
+- [docs(i4sim): trim the module README to its core](2026-12-03-kinetra-lab-346-docs-i4sim-trim-the-module-readme-to-its-core) · [#346](https://github.com/SMB-M87/Kinetra-Lab/pull/346)
 - [refactor: call the Runtime's renderer, pacer and reader, and include the split debug headers](2026-12-03-kinetra-lab-344-refactor-call-the-runtime-s-renderer-pacer-and-r) · [#344](https://github.com/SMB-M87/Kinetra-Lab/pull/344)
 - [refactor(i4sim): follow waypoints through kinetra::RouteFollower](2026-12-03-kinetra-lab-342-refactor-i4sim-follow-waypoints-through-kinetra) · [#342](https://github.com/SMB-M87/Kinetra-Lab/pull/342)
 - [fix(i4sim): a frame whose scene replay fails reads nothing of the closed simulation](2026-12-03-kinetra-lab-341-fix-i4sim-a-frame-whose-scene-replay-fails-reads) · [#341](https://github.com/SMB-M87/Kinetra-Lab/pull/341)
