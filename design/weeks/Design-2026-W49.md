@@ -5,6 +5,7 @@
 
 ## [2026-12-03](Design-2026-12-03)
 
+- [refactor(i4sim): the names of step 4: operator_held, goal_source, acceleration_limit, PerTickSettings and the recoveries](2026-12-03-kinetra-lab-339-refactor-i4sim-the-names-of-step-4-operator-held) · [#339](https://github.com/SMB-M87/Kinetra-Lab/pull/339)
 - [refactor(demo): adopt Kinetra's ChunkCache, box_body, circle_body and body drawing](2026-12-03-kinetra-lab-337-refactor-demo-adopt-kinetra-s-chunkcache-box-bod) · [#337](https://github.com/SMB-M87/Kinetra-Lab/pull/337)
 - [refactor(i4sim): FactoryController over BlueprintSession, ViewControl and ControllerMenu](2026-12-03-kinetra-lab-336-refactor-i4sim-factorycontroller-over-blueprints) · [#336](https://github.com/SMB-M87/Kinetra-Lab/pull/336)
 - [refactor(i4sim): steering's record on kinetra::DiagnosticRecord and RefillDiagnostics](2026-12-03-kinetra-lab-334-refactor-i4sim-steering-s-record-on-kinetra-diag) · [#334](https://github.com/SMB-M87/Kinetra-Lab/pull/334)
