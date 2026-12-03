@@ -6,6 +6,7 @@
 ## [2026-12-03](Design-2026-12-03)
 
 - [Optimization 1: a test foundation that measures better, not different](2026-12-03-optimization-test-foundation) · accepted
+- [feat(bench): Dotio's adapter for kinetra_bench (step 8 of #243)](2026-12-03-kinetra-lab-370-feat-bench-dotio-s-adapter-for-kinetra-bench-ste) · [#370](https://github.com/SMB-M87/Kinetra-Lab/pull/370)
 - [refactor(bench): run i4sim's sweep as kinetra_bench on Kinetra's runner](2026-12-03-kinetra-lab-369-refactor-bench-run-i4sim-s-sweep-as-kinetra-benc) · [#369](https://github.com/SMB-M87/Kinetra-Lab/pull/369)
 - [feat(shared): RESET PARAMETERS switches the tick's systems back on](2026-12-03-kinetra-lab-366-feat-shared-reset-parameters-switches-the-tick-s) · [#366](https://github.com/SMB-M87/Kinetra-Lab/pull/366)
 - [feat(demo): switch the tick's systems off in a SYSTEMS debug section](2026-12-03-kinetra-lab-365-feat-demo-switch-the-tick-s-systems-off-in-a-sys) · [#365](https://github.com/SMB-M87/Kinetra-Lab/pull/365)
