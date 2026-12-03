@@ -5,6 +5,7 @@
 
 ## [2026-12-03](Design-2026-12-03)
 
+- [refactor(i4sim): FactoryController over BlueprintSession, ViewControl and ControllerMenu](2026-12-03-kinetra-lab-336-refactor-i4sim-factorycontroller-over-blueprints) · [#336](https://github.com/SMB-M87/Kinetra-Lab/pull/336)
 - [refactor(i4sim): steering's record on kinetra::DiagnosticRecord and RefillDiagnostics](2026-12-03-kinetra-lab-334-refactor-i4sim-steering-s-record-on-kinetra-diag) · [#334](https://github.com/SMB-M87/Kinetra-Lab/pull/334)
 
 ## [2026-12-02](Design-2026-12-02)
