@@ -60,4 +60,6 @@ flowchart TD
 - [Experiment harness](Tools-bench): `kinetra_bench`, which runs a lab's variants × scenarios × seeds on every thread, compares the results with an earlier output or a recording, and judges a candidate against a baseline on paired seeds, within one build or against `origin/main`.
 - [Verification by impact](Tools-verify): the script that shows or runs the checks a branch's changed paths call for, and [its table](Tools-verify-impact).
 - [Mathematics check](Tools-math_check): the CI script that fails a pull request on new mathematics in an application, and its allowlist.
+- [clang-tidy on changed files](Tools-tidy): the CI script that runs `.clang-tidy`'s checks on the C++ files a pull request changes.
+- [Coverage report](Tools-coverage): the logic suites' line and branch coverage per module, which CI adds to every run's summary.
 - [Core architecture](https://github.com/SMB-M87/Kinetra/wiki/Architecture) for reusable engine contracts.

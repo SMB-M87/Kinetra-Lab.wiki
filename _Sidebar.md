@@ -9,7 +9,7 @@
 </details>
 
 <details open>
-<summary><b>Modules and tools</b> (14)</summary>
+<summary><b>Modules and tools</b> (16)</summary>
 
 - [External dependencies](External)
 - [Labs](Labs)
@@ -21,8 +21,10 @@
 - [Bundled launcher](Launcher)
 - [Experiment harness](Tools-bench)
 - [Media capture](Tools-capture)
+- [Coverage report](Tools-coverage)
 - [Mathematics check](Tools-math_check)
 - [Windows release](Tools-release)
+- [clang-tidy on changed files](Tools-tidy)
 - [Verification by impact](Tools-verify)
 - [Verification by impact: Lab's table](Tools-verify-impact)
 
