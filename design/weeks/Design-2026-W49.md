@@ -5,6 +5,7 @@
 
 ## [2026-12-03](Design-2026-12-03)
 
+- [feat(dotio): switch the game tick's systems off in a SYSTEMS debug section](2026-12-03-kinetra-lab-361-feat-dotio-switch-the-game-tick-s-systems-off-in) · [#361](https://github.com/SMB-M87/Kinetra-Lab/pull/361)
 - [test(i4sim): pin RIGHT OF WAY before route preparation in the motion tick](2026-12-03-kinetra-lab-360-test-i4sim-pin-right-of-way-before-route-prepara) · [#360](https://github.com/SMB-M87/Kinetra-Lab/pull/360)
 - [refactor(dotio): run PASSING as a PassEnemies system of the game tick](2026-12-03-kinetra-lab-359-refactor-dotio-run-passing-as-a-passenemies-syst) · [#359](https://github.com/SMB-M87/Kinetra-Lab/pull/359)
 - [feat(i4sim): route recovery plans in millimeters](2026-12-03-kinetra-lab-356-feat-i4sim-route-recovery-plans-in-millimeters) · [#356](https://github.com/SMB-M87/Kinetra-Lab/pull/356)
