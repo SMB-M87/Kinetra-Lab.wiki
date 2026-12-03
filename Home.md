@@ -57,7 +57,7 @@ flowchart TD
 - [Build and verification](Project-overview#tests-and-resources).
 - [Screenshots, clips and demo video](Media) used by the project overview, and the [capture tool](Tools-capture) that generates them.
 - [Windows release](Tools-release): the ready-to-run zip and how CI publishes it.
-- [Experiment harness](Tools-bench): `kinetra_bench`, which runs a lab's variants × scenarios × seeds on every thread and compares the results with an earlier output or a recording.
+- [Experiment harness](Tools-bench): `kinetra_bench`, which runs a lab's variants × scenarios × seeds on every thread, compares the results with an earlier output or a recording, and judges a candidate against a baseline on paired seeds, within one build or against `origin/main`.
 - [Verification by impact](Tools-verify): the script that shows or runs the checks a branch's changed paths call for, and [its table](Tools-verify-impact).
 - [Mathematics check](Tools-math_check): the CI script that fails a pull request on new mathematics in an application, and its allowlist.
 - [Core architecture](https://github.com/SMB-M87/Kinetra/wiki/Architecture) for reusable engine contracts.
