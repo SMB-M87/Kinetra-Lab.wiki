@@ -5,6 +5,7 @@
 
 ## [2026-12-03](Design-2026-12-03)
 
+- [refactor(i4sim): follow waypoints through kinetra::RouteFollower](2026-12-03-kinetra-lab-342-refactor-i4sim-follow-waypoints-through-kinetra) · [#342](https://github.com/SMB-M87/Kinetra-Lab/pull/342)
 - [fix(i4sim): a frame whose scene replay fails reads nothing of the closed simulation](2026-12-03-kinetra-lab-341-fix-i4sim-a-frame-whose-scene-replay-fails-reads) · [#341](https://github.com/SMB-M87/Kinetra-Lab/pull/341)
 - [refactor(i4sim): the steering profiles as a std::variant that MoverSteering visits](2026-12-03-kinetra-lab-340-refactor-i4sim-the-steering-profiles-as-a-std-va) · [#340](https://github.com/SMB-M87/Kinetra-Lab/pull/340)
 - [refactor(i4sim): the names of step 4: operator_held, goal_source, acceleration_limit, PerTickSettings and the recoveries](2026-12-03-kinetra-lab-339-refactor-i4sim-the-names-of-step-4-operator-held) · [#339](https://github.com/SMB-M87/Kinetra-Lab/pull/339)
