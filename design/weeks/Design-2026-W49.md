@@ -6,6 +6,7 @@
 ## [2026-12-03](Design-2026-12-03)
 
 - [Optimization 1: a test foundation that measures better, not different](2026-12-03-optimization-test-foundation) · accepted
+- [feat(bench): Demo's metrics type, so kinetra_bench compare judges Demo's experiments](2026-12-03-kinetra-lab-384-feat-bench-demo-s-metrics-type-so-kinetra-bench) · [#384](https://github.com/SMB-M87/Kinetra-Lab/pull/384)
 - [feat(bench): better only past the margin, and a throughput gate for long metamorphic runs](2026-12-03-kinetra-lab-382-feat-bench-better-only-past-the-margin-and-a-thr) · [#382](https://github.com/SMB-M87/Kinetra-Lab/pull/382)
 - [feat(bench): i4sim's tier 1 without negligible cuts; standard recording with every column](2026-12-03-kinetra-lab-379-feat-bench-i4sim-s-tier-1-without-negligible-cut) · [#379](https://github.com/SMB-M87/Kinetra-Lab/pull/379)
 - [test: metamorphic relations per lab (#243, step 11)](2026-12-03-kinetra-lab-378-test-metamorphic-relations-per-lab-243-step-11) · [#378](https://github.com/SMB-M87/Kinetra-Lab/pull/378)
