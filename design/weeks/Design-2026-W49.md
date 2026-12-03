@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [November 2026](Design-2026-11) · [All design documents](Design-documents)
 
+## [2026-12-03](Design-2026-12-03)
+
+- [refactor(i4sim): steering's record on kinetra::DiagnosticRecord and RefillDiagnostics](2026-12-03-kinetra-lab-334-refactor-i4sim-steering-s-record-on-kinetra-diag) · [#334](https://github.com/SMB-M87/Kinetra-Lab/pull/334)
+
 ## [2026-12-02](Design-2026-12-02)
 
 - [refactor(demo): steering record on kinetra::DiagnosticRecord and RefillDiagnostics](2026-12-02-kinetra-lab-332-refactor-demo-steering-record-on-kinetra-diagnos) · [#332](https://github.com/SMB-M87/Kinetra-Lab/pull/332)
