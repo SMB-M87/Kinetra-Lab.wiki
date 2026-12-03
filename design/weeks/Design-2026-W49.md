@@ -5,6 +5,7 @@
 
 ## [2026-12-03](Design-2026-12-03)
 
+- [feat(i4sim): route recovery plans in millimeters](2026-12-03-kinetra-lab-356-feat-i4sim-route-recovery-plans-in-millimeters) · [#356](https://github.com/SMB-M87/Kinetra-Lab/pull/356)
 - [docs(capture): trim the tool's README to its core](2026-12-03-kinetra-lab-354-docs-capture-trim-the-tool-s-readme-to-its-core) · [#354](https://github.com/SMB-M87/Kinetra-Lab/pull/354)
 - [docs(demo): trim the module README to its core](2026-12-03-kinetra-lab-353-docs-demo-trim-the-module-readme-to-its-core) · [#353](https://github.com/SMB-M87/Kinetra-Lab/pull/353)
 - [docs(dotio): trim the module README to its core](2026-12-03-kinetra-lab-352-docs-dotio-trim-the-module-readme-to-its-core) · [#352](https://github.com/SMB-M87/Kinetra-Lab/pull/352)
