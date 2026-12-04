@@ -5,6 +5,8 @@
 
 ## [2026-12-04](Design-2026-12-04)
 
+- [Optimization 3: geometry and avoidance with a guarantee](2026-12-04-optimization-geometry-guarantee) · accepted
+- [docs: geometry and avoidance with a guarantee (design, #245)](2026-12-04-kinetra-lab-433-docs-geometry-and-avoidance-with-a-guarantee-des) · [#433](https://github.com/SMB-M87/Kinetra-Lab/pull/433)
 - [feat(i4sim): the bounded escape sees the borders as walls (#244)](2026-12-04-kinetra-lab-432-feat-i4sim-the-bounded-escape-sees-the-borders-a) · [#432](https://github.com/SMB-M87/Kinetra-Lab/pull/432)
 - [Turn Demo's numerical foundation on (#244 step 11)](2026-12-04-kinetra-lab-431-turn-demo-s-numerical-foundation-on-244-step-11) · [#431](https://github.com/SMB-M87/Kinetra-Lab/pull/431)
 - [ci: a fast pull-request gate, the heavy checks on main and by hand](2026-12-04-kinetra-lab-429-ci-a-fast-pull-request-gate-the-heavy-checks-on) · [#429](https://github.com/SMB-M87/Kinetra-Lab/pull/429)
