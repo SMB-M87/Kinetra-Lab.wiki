@@ -5,6 +5,7 @@
 
 ## [2026-12-04](Design-2026-12-04)
 
+- [feat(i4sim): SAFETY STOP's flush exit at touch behind a switch (#244)](2026-12-04-kinetra-lab-423-feat-i4sim-safety-stop-s-flush-exit-at-touch-beh) · [#423](https://github.com/SMB-M87/Kinetra-Lab/pull/423)
 - [feat(i4sim): a receding mover keeps its move under the pair time of impact (#244)](2026-12-04-kinetra-lab-419-feat-i4sim-a-receding-mover-keeps-its-move-under) · [#419](https://github.com/SMB-M87/Kinetra-Lab/pull/419)
 - [feat(demo): Terrain's floating origin behind localOrigin (#244 step 9, #381)](2026-12-04-kinetra-lab-418-feat-demo-terrain-s-floating-origin-behind-local) · [#418](https://github.com/SMB-M87/Kinetra-Lab/pull/418)
 - [fix(i4sim): Reciprocal's seek stays linear under the exact relaxation (#244)](2026-12-04-kinetra-lab-417-fix-i4sim-reciprocal-s-seek-stays-linear-under-t) · [#417](https://github.com/SMB-M87/Kinetra-Lab/pull/417)
