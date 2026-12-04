@@ -5,6 +5,7 @@
 
 ## [2026-12-04](Design-2026-12-04)
 
+- [feat(i4sim): a floor keeps its origin, so a far move is exact (#244, #381)](2026-12-04-kinetra-lab-428-feat-i4sim-a-floor-keeps-its-origin-so-a-far-mov) · [#428](https://github.com/SMB-M87/Kinetra-Lab/pull/428)
 - [ci(coverage): count without atomic updates, so the coverage job fits again](2026-12-04-kinetra-lab-426-ci-coverage-count-without-atomic-updates-so-the) · [#426](https://github.com/SMB-M87/Kinetra-Lab/pull/426)
 - [fix(i4sim): a holding place avoids a passage one cell wide, behind a switch (#244)](2026-12-04-kinetra-lab-424-fix-i4sim-a-holding-place-avoids-a-passage-one-c) · [#424](https://github.com/SMB-M87/Kinetra-Lab/pull/424)
 - [feat(i4sim): SAFETY STOP's flush exit at touch behind a switch (#244)](2026-12-04-kinetra-lab-423-feat-i4sim-safety-stop-s-flush-exit-at-touch-beh) · [#423](https://github.com/SMB-M87/Kinetra-Lab/pull/423)
