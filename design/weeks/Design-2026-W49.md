@@ -5,6 +5,7 @@
 
 ## [2026-12-04](Design-2026-12-04)
 
+- [fix(demo,dotio): poses after a change of UPS start from the current state](2026-12-04-kinetra-lab-405-fix-demo-dotio-poses-after-a-change-of-ups-start) · [#405](https://github.com/SMB-M87/Kinetra-Lab/pull/405)
 - [feat(i4sim): an arrival may end its trip's count without progress, switched off](2026-12-04-kinetra-lab-404-feat-i4sim-an-arrival-may-end-its-trip-s-count-w) · [#404](https://github.com/SMB-M87/Kinetra-Lab/pull/404)
 
 ## [2026-12-03](Design-2026-12-03)
