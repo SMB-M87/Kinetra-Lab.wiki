@@ -5,6 +5,7 @@
 
 ## [2026-12-04](Design-2026-12-04)
 
+- [feat(demo): Terrain's floating origin behind localOrigin (#244 step 9, #381)](2026-12-04-kinetra-lab-418-feat-demo-terrain-s-floating-origin-behind-local) · [#418](https://github.com/SMB-M87/Kinetra-Lab/pull/418)
 - [fix(i4sim): Reciprocal's seek stays linear under the exact relaxation (#244)](2026-12-04-kinetra-lab-417-fix-i4sim-reciprocal-s-seek-stays-linear-under-t) · [#417](https://github.com/SMB-M87/Kinetra-Lab/pull/417)
 - [feat(bench): Demo's tier 2 counts contact episodes (#244)](2026-12-04-kinetra-lab-416-feat-bench-demo-s-tier-2-counts-contact-episodes) · [#416](https://github.com/SMB-M87/Kinetra-Lab/pull/416)
 - [feat(demo): a local origin for arranged layouts (#244 step 9, Demo half of #381)](2026-12-04-kinetra-lab-414-feat-demo-a-local-origin-for-arranged-layouts-24) · [#414](https://github.com/SMB-M87/Kinetra-Lab/pull/414)
