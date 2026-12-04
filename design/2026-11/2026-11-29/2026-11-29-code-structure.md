@@ -1,6 +1,8 @@
 # Code structure: engine moves, class splits and names
 
-*Moved from [`docs/design/2026-11-29-code-structure.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/053389ea082922c5bf76d7cd47861bcb477f57f9/docs/design/2026-11-29-code-structure.md) at commit 053389e.*
+*Moved from [`docs/wiki/2026-11-29-code-structure.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/4fc511a549b5da3be547ddeae1eaa91470dfd4a2/docs/wiki/2026-11-29-code-structure.md) at commit 4fc511a.*
+
+*Moved from [`docs/design/2026-11-29-code-structure.md`](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-11-29-code-structure) at commit 053389e.*
 
 Status: implemented · Branch: `ccr-f145c072-fbwunm` (Lab) and `docs/engine-boundary` (Kinetra) for the plan and the rule; one `refactor/<topic>` branch per step in each repository, listed under [Design](#the-foundation) · Related: [ADR 0019](https://github.com/SMB-M87/Kinetra/blob/a312a547240437d026234d1756538aaa651368ee/docs/decisions/0019-mechanisms-without-game-rules.md), [Shared Lab duplication](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-11-29-shared-lab-duplication)
 
@@ -365,5 +367,5 @@ Merge order per step: Kinetra's pull request with a merge commit, then Lab's wit
 
 - `Tour::step` draws a session in the frame that started it, before the session's first `advance()`, while `Session::render` is "called only when request() is `none` after advance()" (`external/Kinetra/include/kinetra/runtime/session.h`) and `run_launcher` advances first. Read, not run: the tour plays to its end, so the sessions tolerate it. One launcher frame that both call would end the difference and move every picture of a tour's session by one frame. On 2026-11-30 the user moved that to the capture tool's phase (*Decisions*), where it is the first question.
 - Dotio's maze shuffles its directions with `std::shuffle` (`labs/dotio/src/navigation/grid.cpp:91`), whose order the C++ standard leaves to the library, so the terrain of a seed can differ between standard libraries. Linux and the Windows build of CI both use libstdc++. A shuffle from raw bits would change the terrain and the fingerprint, so it belongs with the replacements that need a new recording.
-- After a change of UPS, Demo and Dotio draw their movers one tick back for a frame: the clock starts from the last tick, and the snapshots of the tick before stay. i4sim settles its previous positions on a rate change. The fix is one line per application, `before = after` when the rate changes, and changes what a frame draws.
+- Fixed on 2026-12-04 ([#257](https://github.com/SMB-M87/Kinetra-Lab/issues/257)): after a change of UPS, Demo and Dotio drew their movers one tick back for a frame: the clock starts from the last tick, and the snapshots of the tick before stayed. As i4sim settles its previous positions on a rate change, both now start their snapshots from the current poses when the rate changes (`snapshots_.restart` in Demo, `before_tick_ = after_tick_` in Dotio, next to the restart after a pause), each with a case that failed before it. Only drawing changed: the three standard recordings end with "Every run equals the recording".
 - Demo's maze and terrain and Dotio's grid draw whole numbers as `random() % n`, which is the same on every library but not the recipe of `uniform_index`; replacing them would change every recorded result.
