@@ -56,7 +56,7 @@ Real application captures behind the project's README, what each one shows, and 
 
 The capture script scales `demo-preview`, `dotio-preview` and `i4sim-preview` down to the launcher's stills. If the requested scenes include `launcher` or `ui-launcher`, it rebuilds the capture tool after updating the stills and records those scenes with the new images.
 
-A pull request that changes what a capture shows refreshes it in the same pull request ([rule](https://github.com/SMB-M87/Kinetra/wiki/Agent-guide#repository-documentation)). Refresh the captures of every row the change touches and commit no other: a refresh on another machine can change a few pixels of a GIF without a reason, through another Mesa or ffmpeg. The shared-UI GIFs of Kinetra's README have their own [table](https://github.com/SMB-M87/Kinetra/wiki/Media#which-gifs-a-change-makes-stale).
+Captures are refreshed only when the user asks ([Lab's rule](Agent-guide#documentation-in-lab)), not by every change that alters what they show. Then refresh the captures of every row the change touches and commit no other: a refresh on another machine can change a few pixels of a GIF without a reason, through another Mesa or ffmpeg. The shared-UI GIFs of Kinetra's README have their own [table](https://github.com/SMB-M87/Kinetra/wiki/Media#which-gifs-a-change-makes-stale).
 
 | A change to | Makes stale |
 | --- | --- |
