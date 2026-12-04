@@ -8,6 +8,7 @@
 - [Optimization 4: planning and assignment in i4sim](2026-12-04-optimization-planning-assignment) · accepted
 - [Optimization 5: paths, path smoothing and fields](2026-12-04-optimization-paths-smoothing) · accepted
 - [Optimization 3: geometry and avoidance with a guarantee](2026-12-04-optimization-geometry-guarantee) · accepted
+- [Paths baseline in Demo and Dotio: path columns and #247's gates (step 4)](2026-12-04-kinetra-lab-458-paths-baseline-in-demo-and-dotio-path-columns-an) · [#458](https://github.com/SMB-M87/Kinetra-Lab/pull/458)
 - [docs: paths, path smoothing and fields (design, #247)](2026-12-04-kinetra-lab-452-docs-paths-path-smoothing-and-fields-design-247) · [#452](https://github.com/SMB-M87/Kinetra-Lab/pull/452)
 - [docs: planning and assignment in i4sim (design, #246)](2026-12-04-kinetra-lab-449-docs-planning-and-assignment-in-i4sim-design-246) · [#449](https://github.com/SMB-M87/Kinetra-Lab/pull/449)
 - [Demo: guaranteed avoidance with Kinetra d0a82da (world step, hard-only terrain)](2026-12-04-kinetra-lab-446-demo-guaranteed-avoidance-with-kinetra-d0a82da-w) · [#446](https://github.com/SMB-M87/Kinetra-Lab/pull/446)
