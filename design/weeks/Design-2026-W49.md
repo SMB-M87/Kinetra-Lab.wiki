@@ -6,6 +6,7 @@
 ## [2026-12-04](Design-2026-12-04)
 
 - [Optimization 3: geometry and avoidance with a guarantee](2026-12-04-optimization-geometry-guarantee) · accepted
+- [Demo: geometry switches of #245 and the guarantee gate](2026-12-04-kinetra-lab-442-demo-geometry-switches-of-245-and-the-guarantee) · [#442](https://github.com/SMB-M87/Kinetra-Lab/pull/442)
 - [Count Demo's contact episodes by pair (#245 step 2)](2026-12-04-kinetra-lab-436-count-demo-s-contact-episodes-by-pair-245-step-2) · [#436](https://github.com/SMB-M87/Kinetra-Lab/pull/436)
 - [docs: geometry and avoidance with a guarantee (design, #245)](2026-12-04-kinetra-lab-433-docs-geometry-and-avoidance-with-a-guarantee-des) · [#433](https://github.com/SMB-M87/Kinetra-Lab/pull/433)
 - [feat(i4sim): the bounded escape sees the borders as walls (#244)](2026-12-04-kinetra-lab-432-feat-i4sim-the-bounded-escape-sees-the-borders-a) · [#432](https://github.com/SMB-M87/Kinetra-Lab/pull/432)
