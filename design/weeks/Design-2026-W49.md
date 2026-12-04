@@ -5,6 +5,7 @@
 
 ## [2026-12-04](Design-2026-12-04)
 
+- [feat(bench): Demo's tier 2 counts contact episodes (#244)](2026-12-04-kinetra-lab-416-feat-bench-demo-s-tier-2-counts-contact-episodes) · [#416](https://github.com/SMB-M87/Kinetra-Lab/pull/416)
 - [feat(demo): a local origin for arranged layouts (#244 step 9, Demo half of #381)](2026-12-04-kinetra-lab-414-feat-demo-a-local-origin-for-arranged-layouts-24) · [#414](https://github.com/SMB-M87/Kinetra-Lab/pull/414)
 - [feat(demo): arrival after the move, so that Demo's convergence check passes at 120 ticks per second (#244)](2026-12-04-kinetra-lab-412-feat-demo-arrival-after-the-move-so-that-demo-s) · [#412](https://github.com/SMB-M87/Kinetra-Lab/pull/412)
 - [feat(i4sim): SAFETY STOP at the pair time of impact (#244, step 8)](2026-12-04-kinetra-lab-411-feat-i4sim-safety-stop-at-the-pair-time-of-impac) · [#411](https://github.com/SMB-M87/Kinetra-Lab/pull/411)
