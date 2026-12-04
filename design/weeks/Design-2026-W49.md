@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [November 2026](Design-2026-11) · [All design documents](Design-documents)
 
+## [2026-12-04](Design-2026-12-04)
+
+- [feat(i4sim): an arrival may end its trip's count without progress, switched off](2026-12-04-kinetra-lab-404-feat-i4sim-an-arrival-may-end-its-trip-s-count-w) · [#404](https://github.com/SMB-M87/Kinetra-Lab/pull/404)
+
 ## [2026-12-03](Design-2026-12-03)
 
 - [Optimization 1: a test foundation that measures better, not different](2026-12-03-optimization-test-foundation) · accepted
