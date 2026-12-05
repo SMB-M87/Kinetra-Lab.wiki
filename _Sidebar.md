@@ -9,8 +9,10 @@
 </details>
 
 <details open>
-<summary><b>Modules and tools</b> (17)</summary>
+<summary><b>Modules and tools</b> (19)</summary>
 
+- [Contributing](CONTRIBUTING)
+- [Security policy](SECURITY)
 - [External dependencies](External)
 - [Labs](Labs)
 - [Demo](Demo)
@@ -51,10 +53,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (268)</summary>
+<summary><b>Design documents</b> (269)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (151)
+- [December 2026](Design-2026-12) (152)
 - [November 2026](Design-2026-11) (117)
 
 </details>
