@@ -5,6 +5,7 @@
 
 ## [2026-12-05](Design-2026-12-05)
 
+- [feat(evo): add a maze habitat](2026-12-05-kinetra-lab-512-feat-evo-add-a-maze-habitat) · [#512](https://github.com/SMB-M87/Kinetra-Lab/pull/512)
 - [feat(evo): a school at Dotio and a tribe per school](2026-12-05-kinetra-lab-511-feat-evo-a-school-at-dotio-and-a-tribe-per-schoo) · [#511](https://github.com/SMB-M87/Kinetra-Lab/pull/511)
 - [feat(evo): keep generations and look at one again](2026-12-05-kinetra-lab-510-feat-evo-keep-generations-and-look-at-one-again) · [#510](https://github.com/SMB-M87/Kinetra-Lab/pull/510)
 - [feat(evo): film a run as an animated GIF](2026-12-05-kinetra-lab-509-feat-evo-film-a-run-as-an-animated-gif) · [#509](https://github.com/SMB-M87/Kinetra-Lab/pull/509)
