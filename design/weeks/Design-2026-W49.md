@@ -6,6 +6,7 @@
 ## [2026-12-05](Design-2026-12-05)
 
 - [docs: game theory in Dotio and tuning by search (design, #248)](2026-12-05-kinetra-lab-462-docs-game-theory-in-dotio-and-tuning-by-search-d) · [#462](https://github.com/SMB-M87/Kinetra-Lab/pull/462)
+- [Demo: path smoothing behind pathSmoothing, every method reported (#247 step 5)](2026-12-05-kinetra-lab-459-demo-path-smoothing-behind-pathsmoothing-every-m) · [#459](https://github.com/SMB-M87/Kinetra-Lab/pull/459)
 
 ## [2026-12-04](Design-2026-12-04)
 
