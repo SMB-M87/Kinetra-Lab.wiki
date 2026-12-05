@@ -5,6 +5,7 @@
 
 ## [2026-12-05](Design-2026-12-05)
 
+- [feat(evo): hunters and prey](2026-12-05-kinetra-lab-519-feat-evo-hunters-and-prey) · [#519](https://github.com/SMB-M87/Kinetra-Lab/pull/519)
 - [Demo: tune MotionTuning by CMA-ES, variant tuned (#248 step 12)](2026-12-05-kinetra-lab-516-demo-tune-motiontuning-by-cma-es-variant-tuned-2) · [#516](https://github.com/SMB-M87/Kinetra-Lab/pull/516)
 - [docs(evo): show three compact clips in the main README](2026-12-05-kinetra-lab-515-docs-evo-show-three-compact-clips-in-the-main-re) · [#515](https://github.com/SMB-M87/Kinetra-Lab/pull/515)
 - [feat(evo): learn from i4sim movers](2026-12-05-kinetra-lab-514-feat-evo-learn-from-i4sim-movers) · [#514](https://github.com/SMB-M87/Kinetra-Lab/pull/514)
