@@ -5,6 +5,7 @@
 
 ## [2026-12-05](Design-2026-12-05)
 
+- [feat(evo): food in patches, and deaf and mute lines to measure what calls are worth](2026-12-05-kinetra-lab-561-feat-evo-food-in-patches-and-deaf-and-mute-lines) · [#561](https://github.com/SMB-M87/Kinetra-Lab/pull/561)
 - [docs(releases): v0.1.0 is released](2026-12-05-kinetra-lab-560-docs-releases-v0-1-0-is-released) · [#560](https://github.com/SMB-M87/Kinetra-Lab/pull/560)
 - [ci(release): only a version publishes a zip](2026-12-05-kinetra-lab-558-ci-release-only-a-version-publishes-a-zip) · [#558](https://github.com/SMB-M87/Kinetra-Lab/pull/558)
 - [feat(launcher): offer Rift and Rift with tools](2026-12-05-kinetra-lab-557-feat-launcher-offer-rift-and-rift-with-tools) · [#557](https://github.com/SMB-M87/Kinetra-Lab/pull/557)
