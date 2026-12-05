@@ -8,6 +8,7 @@
 - [feat(bench): kinetra_bench tune by CMA-ES with tuning files and held-out validation (#248 step 7)](2026-12-05-kinetra-lab-474-feat-bench-kinetra-bench-tune-by-cma-es-with-tun) · [#474](https://github.com/SMB-M87/Kinetra-Lab/pull/474)
 - [Demo: Fleet and Swarm by assigned slots and slot velocity (#247 step 12)](2026-12-05-kinetra-lab-473-demo-fleet-and-swarm-by-assigned-slots-and-slot) · [#473](https://github.com/SMB-M87/Kinetra-Lab/pull/473)
 - [Dotio game search baseline: mixed player, capture value, game experiments (#248 step 6)](2026-12-05-kinetra-lab-472-dotio-game-search-baseline-mixed-player-capture) · [#472](https://github.com/SMB-M87/Kinetra-Lab/pull/472)
+- [i4sim: guaranteed avoidance in place of SAFETY STOP (#245, step 6)](2026-12-05-kinetra-lab-470-i4sim-guaranteed-avoidance-in-place-of-safety-st) · [#470](https://github.com/SMB-M87/Kinetra-Lab/pull/470)
 - [Demo: flow fields and the Rally showcase behind flowFields (#247 step 11)](2026-12-05-kinetra-lab-468-demo-flow-fields-and-the-rally-showcase-behind-f) · [#468](https://github.com/SMB-M87/Kinetra-Lab/pull/468)
 - [Fix CI: i4sim right-button check under focus loss on Windows, gcovr threshold for real counts](2026-12-05-kinetra-lab-466-fix-ci-i4sim-right-button-check-under-focus-loss) · [#466](https://github.com/SMB-M87/Kinetra-Lab/pull/466)
 - [i4sim: a variant geometry object with exactPredicates (#245, step 3)](2026-12-05-kinetra-lab-465-i4sim-a-variant-geometry-object-with-exactpredic) · [#465](https://github.com/SMB-M87/Kinetra-Lab/pull/465)
