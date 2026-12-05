@@ -5,6 +5,7 @@
 
 ## [2026-12-05](Design-2026-12-05)
 
+- [Demo: flow fields and the Rally showcase behind flowFields (#247 step 11)](2026-12-05-kinetra-lab-468-demo-flow-fields-and-the-rally-showcase-behind-f) · [#468](https://github.com/SMB-M87/Kinetra-Lab/pull/468)
 - [Fix CI: i4sim right-button check under focus loss on Windows, gcovr threshold for real counts](2026-12-05-kinetra-lab-466-fix-ci-i4sim-right-button-check-under-focus-loss) · [#466](https://github.com/SMB-M87/Kinetra-Lab/pull/466)
 - [i4sim: a variant geometry object with exactPredicates (#245, step 3)](2026-12-05-kinetra-lab-465-i4sim-a-variant-geometry-object-with-exactpredic) · [#465](https://github.com/SMB-M87/Kinetra-Lab/pull/465)
 - [i4sim: tier 1 by cause and the guarantee check (#245, step 2)](2026-12-05-kinetra-lab-464-i4sim-tier-1-by-cause-and-the-guarantee-check-24) · [#464](https://github.com/SMB-M87/Kinetra-Lab/pull/464)
