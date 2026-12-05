@@ -13,7 +13,7 @@ Design explanations live here; controls, gameplay and provenance live with the a
 
 [Parent guide](Project-overview) · [Agent rules](Agent-guide)
 
-Directory guides: [media](Media).
+Directory guides: [media](Media), [releases](Releases).
 
 ## Visual overview
 
@@ -59,7 +59,8 @@ flowchart TD
 - [Launcher](Launcher).
 - [Build and verification](Project-overview#tests-and-resources).
 - [Screenshots, clips and demo video](Media) used by the project overview, and the [capture tool](Tools-capture) that generates them.
-- [Windows release](Tools-release): the ready-to-run zip, how CI publishes it, and [versions](Tools-release#versions): a tag whose release holds the zip and the tour video of that state.
+- [Windows release](Tools-release): the ready-to-run zip, how CI publishes it, and [versions](Tools-release#versions): when a version is made, and what its release holds.
+- [Releases and videos](Releases): every version with the text that says what it adds, and every published video.
 - [Experiment harness](Tools-bench): `kinetra_bench`, which runs a lab's variants × scenarios × seeds on every thread, compares the results with an earlier output or a recording, and judges a candidate against a baseline on paired seeds, within one build or against `origin/main`.
 - [Verification by impact](Tools-verify): the script that shows or runs the checks a branch's changed paths call for, and [its table](Tools-verify-impact).
 - [Mathematics check](Tools-math_check): the CI script that fails a pull request on new mathematics in an application, and its allowlist.
