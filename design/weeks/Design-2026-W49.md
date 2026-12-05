@@ -5,6 +5,7 @@
 
 ## [2026-12-05](Design-2026-12-05)
 
+- [feat(evo): huts, fields and carts: a ladder of crafts after fire](2026-12-05-kinetra-lab-563-feat-evo-huts-fields-and-carts-a-ladder-of-craft) · [#563](https://github.com/SMB-M87/Kinetra-Lab/pull/563)
 - [feat(evo): camps, wood, stone and fire for grazers that settle](2026-12-05-kinetra-lab-562-feat-evo-camps-wood-stone-and-fire-for-grazers-t) · [#562](https://github.com/SMB-M87/Kinetra-Lab/pull/562)
 - [feat(evo): food in patches, and deaf and mute lines to measure what calls are worth](2026-12-05-kinetra-lab-561-feat-evo-food-in-patches-and-deaf-and-mute-lines) · [#561](https://github.com/SMB-M87/Kinetra-Lab/pull/561)
 - [docs(releases): v0.1.0 is released](2026-12-05-kinetra-lab-560-docs-releases-v0-1-0-is-released) · [#560](https://github.com/SMB-M87/Kinetra-Lab/pull/560)
