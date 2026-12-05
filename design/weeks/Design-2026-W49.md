@@ -5,6 +5,7 @@
 
 ## [2026-12-05](Design-2026-12-05)
 
+- [feat(evo): the Evolution lab's first slice: creatures that learn from Demo and evolve](2026-12-05-kinetra-lab-507-feat-evo-the-evolution-lab-s-first-slice-creatur) · [#507](https://github.com/SMB-M87/Kinetra-Lab/pull/507)
 - [feat(dotio): the pursuit search, levels 1 and 2 behind strength (#248 step 8)](2026-12-05-kinetra-lab-506-feat-dotio-the-pursuit-search-levels-1-and-2-beh) · [#506](https://github.com/SMB-M87/Kinetra-Lab/pull/506)
 - [feat(bench): kinetra_bench tune by CMA-ES with tuning files and held-out validation (#248 step 7)](2026-12-05-kinetra-lab-474-feat-bench-kinetra-bench-tune-by-cma-es-with-tun) · [#474](https://github.com/SMB-M87/Kinetra-Lab/pull/474)
 - [Demo: Fleet and Swarm by assigned slots and slot velocity (#247 step 12)](2026-12-05-kinetra-lab-473-demo-fleet-and-swarm-by-assigned-slots-and-slot) · [#473](https://github.com/SMB-M87/Kinetra-Lab/pull/473)

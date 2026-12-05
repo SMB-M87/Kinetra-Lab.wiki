@@ -14,7 +14,7 @@ Applications and experiments built on the public Kinetra APIs. Each lab owns its
 
 [Parent guide](Project-overview) · [Documentation index](Home)
 
-Directory guides: [demo](Demo), [dotio](Dotio), [i4sim](I4sim).
+Directory guides: [demo](Demo), [dotio](Dotio), [i4sim](I4sim), [evo](Evo).
 
 ## Visual overview
 

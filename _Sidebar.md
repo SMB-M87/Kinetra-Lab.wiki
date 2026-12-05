@@ -9,12 +9,13 @@
 </details>
 
 <details open>
-<summary><b>Modules and tools</b> (16)</summary>
+<summary><b>Modules and tools</b> (17)</summary>
 
 - [External dependencies](External)
 - [Labs](Labs)
 - [Demo](Demo)
 - [Dotio](Dotio)
+- [Evo](Evo)
 - [i4sim](I4sim)
 - [Original JSON blueprints](I4sim-blueprints)
 - [i4sim tests](I4sim-tests)
@@ -50,10 +51,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (250)</summary>
+<summary><b>Design documents</b> (251)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (133)
+- [December 2026](Design-2026-12) (134)
 - [November 2026](Design-2026-11) (117)
 
 </details>

@@ -52,7 +52,7 @@ flowchart TD
 
 ## Source and usage guides
 
-- [Labs](Labs), [Demo](Demo), [Dotio](Dotio) and [i4sim](I4sim).
+- [Labs](Labs), [Demo](Demo), [Dotio](Dotio), [i4sim](I4sim) and [Evo](Evo).
 - [Launcher](Launcher).
 - [Build and verification](Project-overview#tests-and-resources).
 - [Screenshots, clips and demo video](Media) used by the project overview, and the [capture tool](Tools-capture) that generates them.
