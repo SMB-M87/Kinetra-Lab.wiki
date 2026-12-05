@@ -5,6 +5,7 @@
 
 ## [2026-12-05](Design-2026-12-05)
 
+- [feat(evo): a school at Dotio and a tribe per school](2026-12-05-kinetra-lab-511-feat-evo-a-school-at-dotio-and-a-tribe-per-schoo) · [#511](https://github.com/SMB-M87/Kinetra-Lab/pull/511)
 - [feat(evo): keep generations and look at one again](2026-12-05-kinetra-lab-510-feat-evo-keep-generations-and-look-at-one-again) · [#510](https://github.com/SMB-M87/Kinetra-Lab/pull/510)
 - [feat(evo): film a run as an animated GIF](2026-12-05-kinetra-lab-509-feat-evo-film-a-run-as-an-animated-gif) · [#509](https://github.com/SMB-M87/Kinetra-Lab/pull/509)
 - [feat(evo): a window on the meadow, with a clicked creature's brain at work](2026-12-05-kinetra-lab-508-feat-evo-a-window-on-the-meadow-with-a-clicked-c) · [#508](https://github.com/SMB-M87/Kinetra-Lab/pull/508)
