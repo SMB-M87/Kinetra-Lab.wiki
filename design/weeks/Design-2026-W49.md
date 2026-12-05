@@ -5,6 +5,7 @@
 
 ## [2026-12-05](Design-2026-12-05)
 
+- [ci(release): only a version publishes a zip](2026-12-05-kinetra-lab-558-ci-release-only-a-version-publishes-a-zip) · [#558](https://github.com/SMB-M87/Kinetra-Lab/pull/558)
 - [feat(launcher): offer Rift and Rift with tools](2026-12-05-kinetra-lab-557-feat-launcher-offer-rift-and-rift-with-tools) · [#557](https://github.com/SMB-M87/Kinetra-Lab/pull/557)
 - [docs: the README and the overview link the tour of v0.1.0](2026-12-05-kinetra-lab-556-docs-the-readme-and-the-overview-link-the-tour-o) · [#556](https://github.com/SMB-M87/Kinetra-Lab/pull/556)
 - [feat(evo): craft and learn to place stone wedges](2026-12-05-kinetra-lab-554-feat-evo-craft-and-learn-to-place-stone-wedges) · [#554](https://github.com/SMB-M87/Kinetra-Lab/pull/554)
