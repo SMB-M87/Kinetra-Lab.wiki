@@ -19,7 +19,7 @@ Kinetra is a small C++ engine for simulations in which many things move and deci
 ## Try it
 
 - **Watch.** `kinetra-lab-tour.mp4` below is the tour, with a voice and chapters. Every part starts in plain language; the chapters marked *for programmers* name the algorithms, the choices and the measurements, and can be skipped.
-- **Run.** `Kinetra-Lab-windows-x64.zip` below needs no installation: unzip it and start `kinetra.exe`. Its launcher starts Demo, Dotio and i4sim. Evo is a program of its own and is not in the zip yet; it builds from source ([run Evo](Evo#run-it)).
+- **Run.** `Kinetra-Lab-windows-x64.zip` below needs no installation: unzip it and start `kinetra.exe`. Its launcher starts Demo, Dotio and i4sim. Evo is a program of its own and is not in the zip yet ([issue 539](https://github.com/SMB-M87/Kinetra-Lab/issues/539)); it builds from source ([run Evo](Evo#run-it)).
 - **Build.** Linux and Windows, with CMake: [quick start](Project-overview#quick-start).
 
 ## Look inside
