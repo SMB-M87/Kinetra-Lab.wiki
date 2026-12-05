@@ -5,6 +5,7 @@
 
 ## [2026-12-05](Design-2026-12-05)
 
+- [feat(evo): a creature as a code to share, and duels between codes](2026-12-05-kinetra-lab-526-feat-evo-a-creature-as-a-code-to-share-and-duels) · [#526](https://github.com/SMB-M87/Kinetra-Lab/pull/526)
 - [docs(i4sim): the mutation check's 30-seed figures (#245, step 9)](2026-12-05-kinetra-lab-525-docs-i4sim-the-mutation-check-s-30-seed-figures) · [#525](https://github.com/SMB-M87/Kinetra-Lab/pull/525)
 - [docs(evo): show hunters and calls in the Lab gallery](2026-12-05-kinetra-lab-524-docs-evo-show-hunters-and-calls-in-the-lab-galle) · [#524](https://github.com/SMB-M87/Kinetra-Lab/pull/524)
 - [feat(dotio): levels 3 and 4 with Monte Carlo tree search (#248 step 9)](2026-12-05-kinetra-lab-523-feat-dotio-levels-3-and-4-with-monte-carlo-tree) · [#523](https://github.com/SMB-M87/Kinetra-Lab/pull/523)
