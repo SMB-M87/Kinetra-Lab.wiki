@@ -3,7 +3,7 @@
 
 *Published from [`tools/capture/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/capture/README.md). Edit it there: this page is rewritten after every merge to `main`.*
 
-`kinetra_capture` renders every screenshot and clip in [docs/media](Media) from the current code: it runs the real Demo, Dotio and i4sim sessions offscreen with a fixed seed and scripted input. It also renders the shared-UI GIFs of Kinetra's README ([Kinetra's media guide](https://github.com/SMB-M87/Kinetra/wiki/Media)), played in Demo with a visible pointer, and the tour video of the launcher and all three applications. A pull request that changes what a capture shows refreshes the captures that a media guide's table names for it ([Lab's](Media#which-captures-a-change-makes-stale), [Kinetra's](https://github.com/SMB-M87/Kinetra/wiki/Media#which-gifs-a-change-makes-stale)); the tour is rendered only when the user asks for a new video.
+`kinetra_capture` renders the Demo, Dotio and i4sim screenshots and clips from real sessions offscreen with a fixed seed and scripted input. It also renders the shared UI GIFs in Kinetra's README and the tour video of the launcher and those three labs. Evo records its own clip. The media guides list which captures to refresh on request. [Lab media guide](Media) · [Kinetra media guide](https://github.com/SMB-M87/Kinetra/wiki/Media)
 
 ## Table of contents
 
