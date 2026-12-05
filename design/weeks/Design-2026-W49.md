@@ -5,6 +5,7 @@
 
 ## [2026-12-05](Design-2026-12-05)
 
+- [fix(release): give a release made on GitHub's page its text too](2026-12-05-kinetra-lab-544-fix-release-give-a-release-made-on-github-s-page) · [#544](https://github.com/SMB-M87/Kinetra-Lab/pull/544)
 - [docs(media): refresh the README captures for v0.1.0](2026-12-05-kinetra-lab-543-docs-media-refresh-the-readme-captures-for-v0-1) · [#543](https://github.com/SMB-M87/Kinetra-Lab/pull/543)
 - [fix(bench): give the mutation check the time it takes with coverage counters](2026-12-05-kinetra-lab-542-fix-bench-give-the-mutation-check-the-time-it-ta) · [#542](https://github.com/SMB-M87/Kinetra-Lab/pull/542)
 - [feat(capture): Evo in the tour video](2026-12-05-kinetra-lab-540-feat-capture-evo-in-the-tour-video) · [#540](https://github.com/SMB-M87/Kinetra-Lab/pull/540)
