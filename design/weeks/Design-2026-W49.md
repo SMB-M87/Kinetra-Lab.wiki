@@ -5,6 +5,7 @@
 
 ## [2026-12-05](Design-2026-12-05)
 
+- [feat(capture): Evo in the tour video](2026-12-05-kinetra-lab-540-feat-capture-evo-in-the-tour-video) · [#540](https://github.com/SMB-M87/Kinetra-Lab/pull/540)
 - [feat(release): when a version is made, a text with each release and an overview of the videos](2026-12-05-kinetra-lab-538-feat-release-when-a-version-is-made-a-text-with) · [#538](https://github.com/SMB-M87/Kinetra-Lab/pull/538)
 - [Tour workflow: the video as a release download, and versions (#259 step 2)](2026-12-05-kinetra-lab-534-tour-workflow-the-video-as-a-release-download-an) · [#534](https://github.com/SMB-M87/Kinetra-Lab/pull/534)
 - [docs(github): issue forms, pull request template and security policy](2026-12-05-kinetra-lab-533-docs-github-issue-forms-pull-request-template-an) · [#533](https://github.com/SMB-M87/Kinetra-Lab/pull/533)
