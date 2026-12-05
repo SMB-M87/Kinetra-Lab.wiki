@@ -7,6 +7,7 @@
 
 - [feat(evo): calls that evolution can give a meaning](2026-12-05-kinetra-lab-521-feat-evo-calls-that-evolution-can-give-a-meaning) · [#521](https://github.com/SMB-M87/Kinetra-Lab/pull/521)
 - [feat(evo): hunters and prey](2026-12-05-kinetra-lab-519-feat-evo-hunters-and-prey) · [#519](https://github.com/SMB-M87/Kinetra-Lab/pull/519)
+- [test(bench): mutation check of the guarantee gates (#245, step 9)](2026-12-05-kinetra-lab-518-test-bench-mutation-check-of-the-guarantee-gates) · [#518](https://github.com/SMB-M87/Kinetra-Lab/pull/518)
 - [Demo: tune MotionTuning by CMA-ES, variant tuned (#248 step 12)](2026-12-05-kinetra-lab-516-demo-tune-motiontuning-by-cma-es-variant-tuned-2) · [#516](https://github.com/SMB-M87/Kinetra-Lab/pull/516)
 - [docs(evo): show three compact clips in the main README](2026-12-05-kinetra-lab-515-docs-evo-show-three-compact-clips-in-the-main-re) · [#515](https://github.com/SMB-M87/Kinetra-Lab/pull/515)
 - [feat(evo): learn from i4sim movers](2026-12-05-kinetra-lab-514-feat-evo-learn-from-i4sim-movers) · [#514](https://github.com/SMB-M87/Kinetra-Lab/pull/514)
