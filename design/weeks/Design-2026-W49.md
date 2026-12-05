@@ -5,6 +5,7 @@
 
 ## [2026-12-05](Design-2026-12-05)
 
+- [feat(capture): a tour chapter on Evo's camps, and the text and clips of v0.2.0](2026-12-05-kinetra-lab-566-feat-capture-a-tour-chapter-on-evo-s-camps-and-t) · [#566](https://github.com/SMB-M87/Kinetra-Lab/pull/566)
 - [feat(launcher): a row for Evo's settling meadow](2026-12-05-kinetra-lab-565-feat-launcher-a-row-for-evo-s-settling-meadow) · [#565](https://github.com/SMB-M87/Kinetra-Lab/pull/565)
 - [feat(evo): diligence, a trait that evolves, and whether work pays](2026-12-05-kinetra-lab-564-feat-evo-diligence-a-trait-that-evolves-and-whet) · [#564](https://github.com/SMB-M87/Kinetra-Lab/pull/564)
 - [feat(evo): huts, fields and carts: a ladder of crafts after fire](2026-12-05-kinetra-lab-563-feat-evo-huts-fields-and-carts-a-ladder-of-craft) · [#563](https://github.com/SMB-M87/Kinetra-Lab/pull/563)

@@ -34,7 +34,7 @@
 </details>
 
 <details open>
-<summary><b>Architecture and guides</b> (8)</summary>
+<summary><b>Architecture and guides</b> (9)</summary>
 
 - [System architecture](Architecture)
 - [Factory simulation architecture](Factory-simulation-architecture)
@@ -44,6 +44,7 @@
 - [Screenshots, clips and demo video](Media)
 - [Releases and videos](Releases)
 - [Kinetra-Lab v0.1.0](Releases-v0.1.0)
+- [Kinetra-Lab v0.2.0](Releases-v0.2.0)
 
 </details>
 
@@ -55,10 +56,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (291)</summary>
+<summary><b>Design documents</b> (292)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (174)
+- [December 2026](Design-2026-12) (175)
 - [November 2026](Design-2026-11) (117)
 
 </details>
