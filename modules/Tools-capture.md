@@ -3,7 +3,7 @@
 
 *Published from [`tools/capture/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/capture/README.md). Edit it there: this page is rewritten after every merge to `main`.*
 
-`kinetra_capture` renders the Demo, Dotio and i4sim screenshots and clips from real sessions offscreen with a fixed seed and scripted input. It also renders the shared UI GIFs in Kinetra's README and the tour video of the launcher and those three labs. Evo records its own clip. The media guides list which captures to refresh on request. [Lab media guide](Media) · [Kinetra media guide](https://github.com/SMB-M87/Kinetra/wiki/Media)
+`kinetra_capture` renders the Demo, Dotio and i4sim screenshots and clips from real sessions offscreen with a fixed seed and scripted input. It also renders the shared UI GIFs in Kinetra's README and the tour video of the launcher and those three labs. Evo records its own clips. The media guides list which captures to refresh on request. [Lab media guide](Media) · [Kinetra media guide](https://github.com/SMB-M87/Kinetra/wiki/Media)
 
 ## Table of contents
 
