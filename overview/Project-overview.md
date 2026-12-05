@@ -173,7 +173,7 @@ See the [Labs overview](Labs) for application sources and headless test commands
 | [labs/demo](Demo) | `kinetra_demo`, `kinetra_demo_presentation`, `kinetra_demo_logic` | Terrain, navigation and physics reference |
 | [labs/i4sim](I4sim) | `kinetra_i4sim`, `kinetra_i4sim_logic`, `kinetra_i4sim_presentation` | Local factory simulation and original JSON blueprints |
 | [labs/dotio](Dotio) | `kinetra_dotio`, `kinetra_dotio_presentation`, `kinetra_dotio_logic` | Survival game and AI experiment |
-| [labs/evo](Evo) | `kinetra_evo`, `kinetra_evo_presentation`, `kinetra_evo_school`, `kinetra_evo_logic` | Evolution lab: creatures with a neural network learn from Demo's agents and then evolve; not in the launcher yet |
+| [labs/evo](Evo) | `kinetra_evo`, `kinetra_evo_presentation`, `kinetra_evo_school`, `kinetra_evo_film`, `kinetra_evo_logic` | Evolution lab: creatures with a neural network learn from Demo's agents and then evolve, in a window or filmed as a GIF; not in the launcher yet |
 
 ## Visual overview
 

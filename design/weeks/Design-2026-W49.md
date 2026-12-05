@@ -5,6 +5,7 @@
 
 ## [2026-12-05](Design-2026-12-05)
 
+- [feat(evo): keep generations and look at one again](2026-12-05-kinetra-lab-510-feat-evo-keep-generations-and-look-at-one-again) · [#510](https://github.com/SMB-M87/Kinetra-Lab/pull/510)
 - [feat(evo): film a run as an animated GIF](2026-12-05-kinetra-lab-509-feat-evo-film-a-run-as-an-animated-gif) · [#509](https://github.com/SMB-M87/Kinetra-Lab/pull/509)
 - [feat(evo): a window on the meadow, with a clicked creature's brain at work](2026-12-05-kinetra-lab-508-feat-evo-a-window-on-the-meadow-with-a-clicked-c) · [#508](https://github.com/SMB-M87/Kinetra-Lab/pull/508)
 - [feat(evo): the Evolution lab's first slice: creatures that learn from Demo and evolve](2026-12-05-kinetra-lab-507-feat-evo-the-evolution-lab-s-first-slice-creatur) · [#507](https://github.com/SMB-M87/Kinetra-Lab/pull/507)
