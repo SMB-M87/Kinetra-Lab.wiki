@@ -5,6 +5,7 @@
 
 ## [2026-12-05](Design-2026-12-05)
 
+- [feat(evo): imitation within a lifetime](2026-12-05-kinetra-lab-527-feat-evo-imitation-within-a-lifetime) · [#527](https://github.com/SMB-M87/Kinetra-Lab/pull/527)
 - [feat(evo): a creature as a code to share, and duels between codes](2026-12-05-kinetra-lab-526-feat-evo-a-creature-as-a-code-to-share-and-duels) · [#526](https://github.com/SMB-M87/Kinetra-Lab/pull/526)
 - [docs(i4sim): the mutation check's 30-seed figures (#245, step 9)](2026-12-05-kinetra-lab-525-docs-i4sim-the-mutation-check-s-30-seed-figures) · [#525](https://github.com/SMB-M87/Kinetra-Lab/pull/525)
 - [docs(evo): show hunters and calls in the Lab gallery](2026-12-05-kinetra-lab-524-docs-evo-show-hunters-and-calls-in-the-lab-galle) · [#524](https://github.com/SMB-M87/Kinetra-Lab/pull/524)
