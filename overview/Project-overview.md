@@ -30,7 +30,7 @@ Directory guides: [docs](Home), [external](External), [labs](Labs), [launcher](L
 
 ## The labs
 
-[![Kinetra-Lab tour on YouTube: the launcher, Demo, Dotio and i4sim](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/kinetra-lab-tour-thumbnail.png)](https://youtu.be/jkPwx831MOU)
+[![The full tour of Kinetra-Lab v0.1.0 on YouTube: Demo, Dotio, i4sim and Evo](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/kinetra-lab-tour-thumbnail.png)](https://youtu.be/ou5pp4i-V_s)
 
 The video is the tour of the newest version; [releases and videos](Releases) lists every version with the text that explains it and every video. The video can be older than the code; the clips below are refreshed with each version and when the user asks ([media guide](Media)). The launcher's menu and the overlays every lab shares, the settings panel, the debug menu and the agent inspector, are shown in [Kinetra's README](https://github.com/SMB-M87/Kinetra#shared-ui).
 

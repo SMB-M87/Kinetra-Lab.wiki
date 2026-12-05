@@ -5,6 +5,7 @@
 
 ## [2026-12-05](Design-2026-12-05)
 
+- [docs: the README and the overview link the tour of v0.1.0](2026-12-05-kinetra-lab-556-docs-the-readme-and-the-overview-link-the-tour-o) · [#556](https://github.com/SMB-M87/Kinetra-Lab/pull/556)
 - [feat(evo): craft and learn to place stone wedges](2026-12-05-kinetra-lab-554-feat-evo-craft-and-learn-to-place-stone-wedges) · [#554](https://github.com/SMB-M87/Kinetra-Lab/pull/554)
 - [feat(evo): open a new biome and learn from exploration](2026-12-05-kinetra-lab-552-feat-evo-open-a-new-biome-and-learn-from-explora) · [#552](https://github.com/SMB-M87/Kinetra-Lab/pull/552)
 - [feat(launcher): Evo is the fourth row, and the tour starts it there](2026-12-05-kinetra-lab-551-feat-launcher-evo-is-the-fourth-row-and-the-tour) · [#551](https://github.com/SMB-M87/Kinetra-Lab/pull/551)
