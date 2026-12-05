@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [November 2026](Design-2026-11) · [All design documents](Design-documents)
 
+## [2026-12-05](Design-2026-12-05)
+
+- [docs: game theory in Dotio and tuning by search (design, #248)](2026-12-05-kinetra-lab-462-docs-game-theory-in-dotio-and-tuning-by-search-d) · [#462](https://github.com/SMB-M87/Kinetra-Lab/pull/462)
+
 ## [2026-12-04](Design-2026-12-04)
 
 - [Optimization 4: planning and assignment in i4sim](2026-12-04-optimization-planning-assignment) · accepted
