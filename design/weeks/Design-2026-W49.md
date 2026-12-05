@@ -5,6 +5,7 @@
 
 ## [2026-12-05](Design-2026-12-05)
 
+- [feat(launcher): a row for Evo's settling meadow](2026-12-05-kinetra-lab-565-feat-launcher-a-row-for-evo-s-settling-meadow) · [#565](https://github.com/SMB-M87/Kinetra-Lab/pull/565)
 - [feat(evo): diligence, a trait that evolves, and whether work pays](2026-12-05-kinetra-lab-564-feat-evo-diligence-a-trait-that-evolves-and-whet) · [#564](https://github.com/SMB-M87/Kinetra-Lab/pull/564)
 - [feat(evo): huts, fields and carts: a ladder of crafts after fire](2026-12-05-kinetra-lab-563-feat-evo-huts-fields-and-carts-a-ladder-of-craft) · [#563](https://github.com/SMB-M87/Kinetra-Lab/pull/563)
 - [feat(evo): camps, wood, stone and fire for grazers that settle](2026-12-05-kinetra-lab-562-feat-evo-camps-wood-stone-and-fire-for-grazers-t) · [#562](https://github.com/SMB-M87/Kinetra-Lab/pull/562)
