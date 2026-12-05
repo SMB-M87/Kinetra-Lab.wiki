@@ -5,6 +5,8 @@
 
 ## [2026-12-05](Design-2026-12-05)
 
+- [feat(evo): film a run as an animated GIF](2026-12-05-kinetra-lab-509-feat-evo-film-a-run-as-an-animated-gif) · [#509](https://github.com/SMB-M87/Kinetra-Lab/pull/509)
+- [feat(evo): a window on the meadow, with a clicked creature's brain at work](2026-12-05-kinetra-lab-508-feat-evo-a-window-on-the-meadow-with-a-clicked-c) · [#508](https://github.com/SMB-M87/Kinetra-Lab/pull/508)
 - [feat(evo): the Evolution lab's first slice: creatures that learn from Demo and evolve](2026-12-05-kinetra-lab-507-feat-evo-the-evolution-lab-s-first-slice-creatur) · [#507](https://github.com/SMB-M87/Kinetra-Lab/pull/507)
 - [feat(dotio): the pursuit search, levels 1 and 2 behind strength (#248 step 8)](2026-12-05-kinetra-lab-506-feat-dotio-the-pursuit-search-levels-1-and-2-beh) · [#506](https://github.com/SMB-M87/Kinetra-Lab/pull/506)
 - [feat(bench): kinetra_bench tune by CMA-ES with tuning files and held-out validation (#248 step 7)](2026-12-05-kinetra-lab-474-feat-bench-kinetra-bench-tune-by-cma-es-with-tun) · [#474](https://github.com/SMB-M87/Kinetra-Lab/pull/474)
