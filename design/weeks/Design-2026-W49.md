@@ -5,6 +5,7 @@
 
 ## [2026-12-06](Design-2026-12-06)
 
+- [ci: the coverage run fits its limit again](2026-12-06-kinetra-lab-569-ci-the-coverage-run-fits-its-limit-again) · [#569](https://github.com/SMB-M87/Kinetra-Lab/pull/569)
 - [feat(evo): a kiln, its smoke and an engine: industry after the wheel](2026-12-06-kinetra-lab-567-feat-evo-a-kiln-its-smoke-and-an-engine-industry) · [#567](https://github.com/SMB-M87/Kinetra-Lab/pull/567)
 
 ## [2026-12-05](Design-2026-12-05)
