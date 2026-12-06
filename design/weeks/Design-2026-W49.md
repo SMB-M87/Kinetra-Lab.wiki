@@ -5,6 +5,7 @@
 
 ## [2026-12-06](Design-2026-12-06)
 
+- [feat(launcher): Evo's HABITATS, SCHOOLS and OPEN WORLD](2026-12-06-kinetra-lab-612-feat-launcher-evo-s-habitats-schools-and-open-wo) · [#612](https://github.com/SMB-M87/Kinetra-Lab/pull/612)
 - [fix(capture): the tour's voice says Kinetra as the user does](2026-12-06-kinetra-lab-611-fix-capture-the-tour-s-voice-says-kinetra-as-the) · [#611](https://github.com/SMB-M87/Kinetra-Lab/pull/611)
 - [A discussion with each version, the discussion workflow, and the release review step](2026-12-06-kinetra-lab-609-a-discussion-with-each-version-the-discussion-wo) · [#609](https://github.com/SMB-M87/Kinetra-Lab/pull/609)
 - [docs(release): a version about a week apart, with a milestone and an issue](2026-12-06-kinetra-lab-607-docs-release-a-version-about-a-week-apart-with-a) · [#607](https://github.com/SMB-M87/Kinetra-Lab/pull/607)
