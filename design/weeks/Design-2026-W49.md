@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [November 2026](Design-2026-11) · [All design documents](Design-documents)
 
+## [2026-12-06](Design-2026-12-06)
+
+- [feat(evo): a kiln, its smoke and an engine: industry after the wheel](2026-12-06-kinetra-lab-567-feat-evo-a-kiln-its-smoke-and-an-engine-industry) · [#567](https://github.com/SMB-M87/Kinetra-Lab/pull/567)
+
 ## [2026-12-05](Design-2026-12-05)
 
 - [feat(capture): a tour chapter on Evo's camps, and the text and clips of v0.2.0](2026-12-05-kinetra-lab-566-feat-capture-a-tour-chapter-on-evo-s-camps-and-t) · [#566](https://github.com/SMB-M87/Kinetra-Lab/pull/566)
