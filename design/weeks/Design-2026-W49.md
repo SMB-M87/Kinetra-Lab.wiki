@@ -5,6 +5,7 @@
 
 ## [2026-12-06](Design-2026-12-06)
 
+- [feat(evo): admit school graduates when advancing the release world](2026-12-06-kinetra-lab-599-feat-evo-admit-school-graduates-when-advancing-t) · [#599](https://github.com/SMB-M87/Kinetra-Lab/pull/599)
 - [feat(evo): a hand that scatters food, and a run that says it was touched](2026-12-06-kinetra-lab-598-feat-evo-a-hand-that-scatters-food-and-a-run-tha) · [#598](https://github.com/SMB-M87/Kinetra-Lab/pull/598)
 - [feat(evo): store the open world of the release and let OPEN WORLD go on from it](2026-12-06-kinetra-lab-597-feat-evo-store-the-open-world-of-the-release-and) · [#597](https://github.com/SMB-M87/Kinetra-Lab/pull/597)
 - [feat(evo): store a world whole and go on with it](2026-12-06-kinetra-lab-596-feat-evo-store-a-world-whole-and-go-on-with-it) · [#596](https://github.com/SMB-M87/Kinetra-Lab/pull/596)
