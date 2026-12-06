@@ -92,7 +92,7 @@ Kinetra's [rules across Kinetra and Lab](https://github.com/SMB-M87/Kinetra/wiki
 | Bundled launcher | [launcher/src](https://github.com/SMB-M87/Kinetra-Lab/tree/main/launcher/src), [registrations](https://github.com/SMB-M87/Kinetra-Lab/blob/main/launcher/include/launcher/applications.h) | [launcher/tests](https://github.com/SMB-M87/Kinetra-Lab/tree/main/launcher/tests) | [launcher](Launcher), [launcher and overlays](Launcher-overlays) |
 | Demo | [labs/demo](Demo) | [labs/demo/tests](https://github.com/SMB-M87/Kinetra-Lab/tree/main/labs/demo/tests) | [Demo](Demo) |
 | Dotio | [labs/dotio](Dotio) | [labs/dotio/tests](https://github.com/SMB-M87/Kinetra-Lab/tree/main/labs/dotio/tests) | [Dotio](Dotio) |
-| Evo | [labs/evo](Evo) | [labs/evo/tests](https://github.com/SMB-M87/Kinetra-Lab/tree/main/labs/evo/tests) | [Evo](Evo) |
+| Evo | [labs/evo](Evo) | [labs/evo/tests](Evo-tests) | [Evo](Evo) |
 | i4sim | [labs/i4sim](I4sim) | [labs/i4sim/tests](I4sim-tests) | [i4sim](I4sim), [architecture](Factory-simulation-architecture) |
 | Shared Lab policy | [labs/shared](https://github.com/SMB-M87/Kinetra-Lab/tree/main/labs/shared/include/kinetra_lab) | [shared tests](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/shared/tests/shared_tests.cpp) | [launcher and overlays](Launcher-overlays) |
 | Build | [CMakeLists.txt](https://github.com/SMB-M87/Kinetra-Lab/blob/main/CMakeLists.txt), [tools/build.sh](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/build.sh) | `ctest --test-dir build` | [README](Project-overview#quick-start) |

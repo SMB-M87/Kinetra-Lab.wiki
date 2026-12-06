@@ -9,7 +9,7 @@
 </details>
 
 <details open>
-<summary><b>Modules and tools</b> (19)</summary>
+<summary><b>Modules and tools</b> (23)</summary>
 
 - [Contributing](CONTRIBUTING)
 - [Security policy](SECURITY)
@@ -18,6 +18,10 @@
 - [Demo](Demo)
 - [Dotio](Dotio)
 - [Evo](Evo)
+- [Evo: decisions](Evo-decisions)
+- [Evo: findings](Evo-findings)
+- [Evo: reference](Evo-reference)
+- [Evo: tests](Evo-tests)
 - [i4sim](I4sim)
 - [Original JSON blueprints](I4sim-blueprints)
 - [i4sim tests](I4sim-tests)
@@ -56,10 +60,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (308)</summary>
+<summary><b>Design documents</b> (309)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (191)
+- [December 2026](Design-2026-12) (192)
 - [November 2026](Design-2026-11) (117)
 
 </details>
