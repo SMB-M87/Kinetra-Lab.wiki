@@ -5,6 +5,7 @@
 
 ## [2026-12-06](Design-2026-12-06)
 
+- [feat(evo): store the open world of the release and let OPEN WORLD go on from it](2026-12-06-kinetra-lab-597-feat-evo-store-the-open-world-of-the-release-and) · [#597](https://github.com/SMB-M87/Kinetra-Lab/pull/597)
 - [feat(evo): store a world whole and go on with it](2026-12-06-kinetra-lab-596-feat-evo-store-a-world-whole-and-go-on-with-it) · [#596](https://github.com/SMB-M87/Kinetra-Lab/pull/596)
 - [feat(evo): the open world of the release is founded by the schools' graduates](2026-12-06-kinetra-lab-595-feat-evo-the-open-world-of-the-release-is-founde) · [#595](https://github.com/SMB-M87/Kinetra-Lab/pull/595)
 - [feat(evo): a school in every habitat, stored and compiled in](2026-12-06-kinetra-lab-593-feat-evo-a-school-in-every-habitat-stored-and-co) · [#593](https://github.com/SMB-M87/Kinetra-Lab/pull/593)
