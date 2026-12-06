@@ -48,7 +48,7 @@
 - [Screenshots, clips and demo video](Media)
 - [Releases and videos](Releases)
 - [Kinetra-Lab v0.1.0](Releases-v0.1.0)
-- [Kinetra-Lab v0.2.0](Releases-v0.2.0)
+- [Kinetra-Lab v0.2.0 — Evo gets a world of its own](Releases-v0.2.0)
 
 </details>
 
@@ -60,10 +60,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (315)</summary>
+<summary><b>Design documents</b> (316)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (198)
+- [December 2026](Design-2026-12) (199)
 - [November 2026](Design-2026-11) (117)
 
 </details>
