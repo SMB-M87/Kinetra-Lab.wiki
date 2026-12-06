@@ -5,6 +5,7 @@
 
 ## [2026-12-06](Design-2026-12-06)
 
+- [A discussion with each version, the discussion workflow, and the release review step](2026-12-06-kinetra-lab-609-a-discussion-with-each-version-the-discussion-wo) · [#609](https://github.com/SMB-M87/Kinetra-Lab/pull/609)
 - [docs(release): a version about a week apart, with a milestone and an issue](2026-12-06-kinetra-lab-607-docs-release-a-version-about-a-week-apart-with-a) · [#607](https://github.com/SMB-M87/Kinetra-Lab/pull/607)
 - [fix(evo): give the overview back when a camera lock from it ends](2026-12-06-kinetra-lab-606-fix-evo-give-the-overview-back-when-a-camera-loc) · [#606](https://github.com/SMB-M87/Kinetra-Lab/pull/606)
 - [ci: skip the build for pull requests that change only issue forms](2026-12-06-kinetra-lab-605-ci-skip-the-build-for-pull-requests-that-change) · [#605](https://github.com/SMB-M87/Kinetra-Lab/pull/605)
