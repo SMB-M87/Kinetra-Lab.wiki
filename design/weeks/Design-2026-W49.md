@@ -5,6 +5,7 @@
 
 ## [2026-12-06](Design-2026-12-06)
 
+- [ci: skip the build for pull requests that change only issue forms](2026-12-06-kinetra-lab-605-ci-skip-the-build-for-pull-requests-that-change) · [#605](https://github.com/SMB-M87/Kinetra-Lab/pull/605)
 - [docs(evo): split the guide into a readable overview and reference pages](2026-12-06-kinetra-lab-604-docs-evo-split-the-guide-into-a-readable-overvie) · [#604](https://github.com/SMB-M87/Kinetra-Lab/pull/604)
 - [fix(tour): move the tour-preview tag to the rendered commit](2026-12-06-kinetra-lab-603-fix-tour-move-the-tour-preview-tag-to-the-render) · [#603](https://github.com/SMB-M87/Kinetra-Lab/pull/603)
 - [feat(evo): name a creature in the brain panel](2026-12-06-kinetra-lab-602-feat-evo-name-a-creature-in-the-brain-panel) · [#602](https://github.com/SMB-M87/Kinetra-Lab/pull/602)
