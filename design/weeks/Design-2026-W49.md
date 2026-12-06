@@ -5,6 +5,7 @@
 
 ## [2026-12-06](Design-2026-12-06)
 
+- [feat(evo): a school in every habitat, stored and compiled in](2026-12-06-kinetra-lab-593-feat-evo-a-school-in-every-habitat-stored-and-co) · [#593](https://github.com/SMB-M87/Kinetra-Lab/pull/593)
 - [feat(evo): the maze is a school: classes, graduates and their exam](2026-12-06-kinetra-lab-590-feat-evo-the-maze-is-a-school-classes-graduates) · [#590](https://github.com/SMB-M87/Kinetra-Lab/pull/590)
 - [Keep a creature's brain on screen while the tour explains it](2026-12-06-kinetra-lab-588-keep-a-creature-s-brain-on-screen-while-the-tour) · [#588](https://github.com/SMB-M87/Kinetra-Lab/pull/588)
 - [Give Evo an open world and a creature-following camera](2026-12-06-kinetra-lab-571-give-evo-an-open-world-and-a-creature-following) · [#571](https://github.com/SMB-M87/Kinetra-Lab/pull/571)
