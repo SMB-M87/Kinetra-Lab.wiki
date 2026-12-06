@@ -5,6 +5,7 @@
 
 ## [2026-12-06](Design-2026-12-06)
 
+- [Keep a creature's brain on screen while the tour explains it](2026-12-06-kinetra-lab-588-keep-a-creature-s-brain-on-screen-while-the-tour) · [#588](https://github.com/SMB-M87/Kinetra-Lab/pull/588)
 - [Give Evo an open world and a creature-following camera](2026-12-06-kinetra-lab-571-give-evo-an-open-world-and-a-creature-following) · [#571](https://github.com/SMB-M87/Kinetra-Lab/pull/571)
 - [feat(evo): open mines after the engine](2026-12-06-kinetra-lab-570-feat-evo-open-mines-after-the-engine) · [#570](https://github.com/SMB-M87/Kinetra-Lab/pull/570)
 - [ci: the coverage run fits its limit again](2026-12-06-kinetra-lab-569-ci-the-coverage-run-fits-its-limit-again) · [#569](https://github.com/SMB-M87/Kinetra-Lab/pull/569)
