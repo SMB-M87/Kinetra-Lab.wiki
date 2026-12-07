@@ -1,0 +1,8 @@
+<!-- wiki_publish: design index -->
+# Design documents of week 50 of 2026 (2026-12-07 to 2026-12-13)
+
+[December 2026](Design-2026-12) · [All design documents](Design-documents)
+
+## [2026-12-07](Design-2026-12-07)
+
+- [feat(capture): the v0.2.0 video, directed and told as one story](2026-12-07-kinetra-lab-618-feat-capture-the-v0-2-0-video-directed-and-told) · [#618](https://github.com/SMB-M87/Kinetra-Lab/pull/618)

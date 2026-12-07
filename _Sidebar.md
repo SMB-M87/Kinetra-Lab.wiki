@@ -9,7 +9,7 @@
 </details>
 
 <details open>
-<summary><b>Modules and tools</b> (23)</summary>
+<summary><b>Modules and tools</b> (24)</summary>
 
 - [Contributing](CONTRIBUTING)
 - [Security policy](SECURITY)
@@ -28,6 +28,7 @@
 - [Bundled launcher](Launcher)
 - [Experiment harness](Tools-bench)
 - [Media capture](Tools-capture)
+- [The v0.2.0 video](Tools-capture-releases-v0_2_0)
 - [Coverage report](Tools-coverage)
 - [Mathematics check](Tools-math_check)
 - [Windows release](Tools-release)
@@ -60,10 +61,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (317)</summary>
+<summary><b>Design documents</b> (318)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (200)
+- [December 2026](Design-2026-12) (201)
 - [November 2026](Design-2026-11) (117)
 
 </details>

@@ -1,0 +1,74 @@
+# feat(capture): the v0.2.0 video, directed and told as one story
+
+*Pull request [SMB-M87/Kinetra-Lab#618](https://github.com/SMB-M87/Kinetra-Lab/pull/618), merged 2026-12-07 from `ccr-fcd8701a-u5y1c9`.*
+
+## Problem
+
+The first preview of v0.2.0 was footage without a camera that followed anything, with no labels and no context. The user's verdict: unclear what happens or what is what, no goal, no next steps, and not catchy enough for YouTube. A second cut had a pitch but no thread: it listed changes. After that, the user asked for the basics a viewer needs: training, memory, simulated time, the open world, the goal, and what a user will be able to do.
+
+## Decisions
+
+| Decision | Choice | Why |
+| --- | --- | --- |
+| How the film is shot | A director patch on Evo's recording loop, applied only while filming (`director.patch`) | The camera follows a subject and every frame writes telemetry, so labels sit on what they name. Evo's code stays as it is |
+| The thread | One question, *can they build something that outlives them?*, in three parts that the chapters answer with one tribe (seed 1), from its first fire to a mine | The user: no thread, a list of changes |
+| Explanations | Woven in where the question comes up, each with its own scene (decided with the user on 2026-12-07, #487) | Keeps the thread; the user asked for depth |
+| Length | No fixed length; about seven minutes (#487) | The user: nobody set two to four minutes |
+| What comes next | Open questions from the story, each with its experiment and version | The ending continues the thread instead of listing a roadmap |
+| Interaction | What a viewer can do now, what is planned, the agent's ideas filed as issues (#616, #617), and a question back to viewers | The user's choice; #615 conflicts with *viewers send nothing in* and is left out |
+| Claims | `edit.py` checks every number the voice says about the footage against the telemetry before it renders | A narrated number that the picture contradicts would cost trust |
+
+## Test plan
+
+| Goal or scenario | Check | Level |
+| --- | --- | --- |
+| The labels follow their subject; the camera follows creatures | Contact sheets of every scene, and previews of changed scenes | Manual |
+| Narrated numbers are true | `check()` in `edit.py`: grazers per tribe at minutes 10 and 20, the fire in the build scene, generation 45 knowing seven crafts, a creature selected and the camera locked, food scattered | Render |
+| The film runs where the release runs it | The *Tour* workflow on this branch with `v0.2.0` | CI |
+| Evo is unchanged | `director.patch` applies and reverses cleanly; `labs/` is clean after a render | Local |
+
+## What and why
+
+The video of v0.2.0, made like a pitch with one storyline, as the user approved it on 2026-12-07 and posted it: https://youtu.be/CdoDxhUaR70.
+
+- `tools/capture/releases/v0_2_0/` contains:
+  - the director patch;
+  - `shoot.sh`, which records twelve shots;
+  - `story.py`, with the scenes, lines and labels;
+  - `speak.py`, which produces the voice;
+  - `edit.py`, which does the timeline, the motion graphics, the checks and the package;
+  - `music.py`, which makes a synthesized score ducked under the voice;
+  - `thumbnail.py`;
+  - its README.
+  The old `render.py`, `package.py` and `evo-recording.patch` are gone.
+- The *Tour* workflow installs the Inter and JetBrains Mono fonts.
+- The overview's v0.2.0 row describes the video.
+
+Refs #487, #578
+
+## Release video
+
+- **Title card** Built to last?
+- **Plain narration** Nobody taught these creatures to build a fire, or a cart, or a mine, and every one of them will die. So what do they leave behind?
+- **Programmer narration** Every label is drawn where the recording's telemetry puts its subject in that frame, and every number the voice says is checked against it before the render.
+
+## Verification
+
+- Full local render: 7:00 at 1920 × 1080 and 30 fps, 11 chapters, -14.1 LUFS. `check()` passes. Contact sheets of the whole video were inspected.
+- The *Tour* workflow on this branch with `v0.2.0` succeeded: [run 47760125299](https://github.com/SMB-M87/Kinetra-Lab/actions/runs/47760125299). It refreshed `tour-preview` from `308edd3`. The user watched that preview and approved it.
+- Local checks:
+  - `python3 external/Kinetra/tools/check_docs.py`: all links resolve;
+  - `pyflakes` on the scripts: clean;
+  - `ctest --preset dev -R '(^kinetra_capture)|(^kinetra_verify_impact$)'`: 49 of 49 passed;
+  - `check_copies.py --base origin/main`: clean.
+- Not run: the music was measured but not listened to by the agent; the user watched the video.
+
+## Review notes
+
+- Evo's sources are not changed: the director lives in `director.patch`, which `film.sh` applies for the render and reverses afterwards.
+- The version is tagged on `308edd3`, the preview's commit, so the release takes the approved video without a new render.
+
+Sessions: https://claude.ai/code/session_01X7aQDEUR9pD6o6tLcHZERB
+
+---
+_Generated by [Claude Code](https://claude.ai/code)_
