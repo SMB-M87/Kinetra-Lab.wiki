@@ -5,5 +5,6 @@
 
 ## [2026-12-07](Design-2026-12-07)
 
+- [Refresh the Evo brain and camp clips for v0.2.0](2026-12-07-kinetra-lab-621-refresh-the-evo-brain-and-camp-clips-for-v0-2-0) · [#621](https://github.com/SMB-M87/Kinetra-Lab/pull/621)
 - [docs: the README and the overview link the video of v0.2.0](2026-12-07-kinetra-lab-619-docs-the-readme-and-the-overview-link-the-video) · [#619](https://github.com/SMB-M87/Kinetra-Lab/pull/619)
 - [feat(capture): the v0.2.0 video, directed and told as one story](2026-12-07-kinetra-lab-618-feat-capture-the-v0-2-0-video-directed-and-told) · [#618](https://github.com/SMB-M87/Kinetra-Lab/pull/618)
