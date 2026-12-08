@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-08](Design-2026-12-08)
+
+- [ci(shorts): a workflow that attaches rendered shorts to a draft release](2026-12-08-kinetra-lab-656-ci-shorts-a-workflow-that-attaches-rendered-shor) · [#656](https://github.com/SMB-M87/Kinetra-Lab/pull/656)
+
 ## [2026-12-07](Design-2026-12-07)
 
 - [docs(evo): Evo's own working rules, and feedback at a version](2026-12-07-kinetra-lab-654-docs-evo-evo-s-own-working-rules-and-feedback-at) · [#654](https://github.com/SMB-M87/Kinetra-Lab/pull/654)
