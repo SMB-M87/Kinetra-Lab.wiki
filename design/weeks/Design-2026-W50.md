@@ -5,6 +5,7 @@
 
 ## [2026-12-08](Design-2026-12-08)
 
+- [feat(capture): vertical shorts for X and YouTube Shorts, short 01 first](2026-12-08-kinetra-lab-657-feat-capture-vertical-shorts-for-x-and-youtube-s) · [#657](https://github.com/SMB-M87/Kinetra-Lab/pull/657)
 - [ci(shorts): a workflow that attaches rendered shorts to a draft release](2026-12-08-kinetra-lab-656-ci-shorts-a-workflow-that-attaches-rendered-shor) · [#656](https://github.com/SMB-M87/Kinetra-Lab/pull/656)
 
 ## [2026-12-07](Design-2026-12-07)
