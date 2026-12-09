@@ -5,6 +5,7 @@
 
 ## [2026-12-09](Design-2026-12-09)
 
+- [fix(evo): the hand's food stays, and creatures leave trails at speed](2026-12-09-kinetra-lab-665-fix-evo-the-hand-s-food-stays-and-creatures-leav) · [#665](https://github.com/SMB-M87/Kinetra-Lab/pull/665)
 - [feat(tools): run Evo observed on many seeds](2026-12-09-kinetra-lab-664-feat-tools-run-evo-observed-on-many-seeds) · [#664](https://github.com/SMB-M87/Kinetra-Lab/pull/664)
 - [feat(evo): --observe writes what happens in a run](2026-12-09-kinetra-lab-663-feat-evo-observe-writes-what-happens-in-a-run) · [#663](https://github.com/SMB-M87/Kinetra-Lab/pull/663)
 - [feat(evo): creatures have bodies](2026-12-09-kinetra-lab-662-feat-evo-creatures-have-bodies) · [#662](https://github.com/SMB-M87/Kinetra-Lab/pull/662)
