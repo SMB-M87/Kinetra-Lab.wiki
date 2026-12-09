@@ -9,7 +9,7 @@
 </details>
 
 <details open>
-<summary><b>Modules and tools</b> (27)</summary>
+<summary><b>Modules and tools</b> (28)</summary>
 
 - [Contributing](CONTRIBUTING)
 - [Security policy](SECURITY)
@@ -33,6 +33,7 @@
 - [Shorts](Tools-capture-shorts)
 - [Coverage report](Tools-coverage)
 - [Observing Evo on many seeds](Tools-evo_observe)
+- [The v0.3.0 measurement batch](Tools-evo_observe-examples-v0_3_0)
 - [Mathematics check](Tools-math_check)
 - [Windows release](Tools-release)
 - [clang-tidy on changed files](Tools-tidy)
@@ -65,10 +66,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (359)</summary>
+<summary><b>Design documents</b> (360)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (242)
+- [December 2026](Design-2026-12) (243)
 - [November 2026](Design-2026-11) (117)
 
 </details>
