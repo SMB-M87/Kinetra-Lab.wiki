@@ -5,6 +5,7 @@
 
 ## [2026-12-09](Design-2026-12-09)
 
+- [feat(evo): attention for minds (#651 step 2)](2026-12-09-kinetra-lab-676-feat-evo-attention-for-minds-651-step-2) · [#676](https://github.com/SMB-M87/Kinetra-Lab/pull/676)
 - [feat(evo): brain kinds and a mind that remembers (#651 step 1)](2026-12-09-kinetra-lab-675-feat-evo-brain-kinds-and-a-mind-that-remembers-6) · [#675](https://github.com/SMB-M87/Kinetra-Lab/pull/675)
 - [docs(evo): plan for brains that remember, attend and learn from reward (#651)](2026-12-09-kinetra-lab-674-docs-evo-plan-for-brains-that-remember-attend-an) · [#674](https://github.com/SMB-M87/Kinetra-Lab/pull/674)
 - [feat(evo): a mutation rate that evolves (#650 step 4)](2026-12-09-kinetra-lab-672-feat-evo-a-mutation-rate-that-evolves-650-step-4) · [#672](https://github.com/SMB-M87/Kinetra-Lab/pull/672)
