@@ -62,6 +62,7 @@ flowchart TD
 - [Windows release](Tools-release): the ready-to-run zip, how CI publishes it, and [versions](Tools-release#versions): when a version is made, and what its release holds.
 - [Releases and videos](Releases): every version with the text that says what it adds, and every published video.
 - [Experiment harness](Tools-bench): `kinetra_bench`, which runs a lab's variants × scenarios × seeds on every thread, compares the results with an earlier output or a recording, and judges a candidate against a baseline on paired seeds, within one build or against `origin/main`.
+- [Observing Evo on many seeds](Tools-evo_observe): the script that runs Evo observed on many seeds in parallel and sums up how each tribe fared.
 - [Verification by impact](Tools-verify): the script that shows or runs the checks a branch's changed paths call for, and [its table](Tools-verify-impact).
 - [Mathematics check](Tools-math_check): the CI script that fails a pull request on new mathematics in an application, and its allowlist.
 - [clang-tidy on changed files](Tools-tidy): the CI script that runs `.clang-tidy`'s checks on the C++ files a pull request changes.
