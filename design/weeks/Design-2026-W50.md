@@ -5,6 +5,7 @@
 
 ## [2026-12-09](Design-2026-12-09)
 
+- [feat(evo): genome 2.0 step 1, the genome in parts and genes you can see](2026-12-09-kinetra-lab-669-feat-evo-genome-2-0-step-1-the-genome-in-parts-a) · [#669](https://github.com/SMB-M87/Kinetra-Lab/pull/669)
 - [perf(evo): faster lookups for senses, bodies and terrain, bit for bit](2026-12-09-kinetra-lab-668-perf-evo-faster-lookups-for-senses-bodies-and-te) · [#668](https://github.com/SMB-M87/Kinetra-Lab/pull/668)
 - [feat(evo-observe): experiments as files, distilled into findings](2026-12-09-kinetra-lab-667-feat-evo-observe-experiments-as-files-distilled) · [#667](https://github.com/SMB-M87/Kinetra-Lab/pull/667)
 - [fix(evo): the hand's food stays, and creatures leave trails at speed](2026-12-09-kinetra-lab-665-fix-evo-the-hand-s-food-stays-and-creatures-leav) · [#665](https://github.com/SMB-M87/Kinetra-Lab/pull/665)
