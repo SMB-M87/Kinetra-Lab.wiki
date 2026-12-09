@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-09](Design-2026-12-09)
+
+- [Evo: a speed table, and a tick that costs the population, not its square](2026-12-09-kinetra-lab-661-evo-a-speed-table-and-a-tick-that-costs-the-popu) · [#661](https://github.com/SMB-M87/Kinetra-Lab/pull/661)
+
 ## [2026-12-08](Design-2026-12-08)
 
 - [Shorts for every showcase of Demo and i4sim (v0.2.0)](2026-12-08-kinetra-lab-660-shorts-for-every-showcase-of-demo-and-i4sim-v0-2) · [#660](https://github.com/SMB-M87/Kinetra-Lab/pull/660)
