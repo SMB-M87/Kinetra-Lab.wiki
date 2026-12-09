@@ -5,6 +5,7 @@
 
 ## [2026-12-09](Design-2026-12-09)
 
+- [feat(evo): a mutation rate that evolves (#650 step 4)](2026-12-09-kinetra-lab-672-feat-evo-a-mutation-rate-that-evolves-650-step-4) · [#672](https://github.com/SMB-M87/Kinetra-Lab/pull/672)
 - [feat(evo): temperament on the fixed jobs (#650 step 3)](2026-12-09-kinetra-lab-671-feat-evo-temperament-on-the-fixed-jobs-650-step) · [#671](https://github.com/SMB-M87/Kinetra-Lab/pull/671)
 - [feat(evo): bodies from physics, size and elongation with their costs (#650 step 2)](2026-12-09-kinetra-lab-670-feat-evo-bodies-from-physics-size-and-elongation) · [#670](https://github.com/SMB-M87/Kinetra-Lab/pull/670)
 - [feat(evo): genome 2.0 step 1, the genome in parts and genes you can see](2026-12-09-kinetra-lab-669-feat-evo-genome-2-0-step-1-the-genome-in-parts-a) · [#669](https://github.com/SMB-M87/Kinetra-Lab/pull/669)
