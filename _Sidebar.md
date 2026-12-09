@@ -57,17 +57,18 @@
 </details>
 
 <details open>
-<summary><b>Way of working</b> (1)</summary>
+<summary><b>Way of working</b> (2)</summary>
 
 - [Agent guide for Kinetra-Lab](Agent-guide)
+- [How agents work in Lab](Agents)
 
 </details>
 
 <details>
-<summary><b>Design documents</b> (357)</summary>
+<summary><b>Design documents</b> (358)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (240)
+- [December 2026](Design-2026-12) (241)
 - [November 2026](Design-2026-11) (117)
 
 </details>

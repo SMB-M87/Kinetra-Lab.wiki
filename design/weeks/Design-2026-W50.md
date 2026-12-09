@@ -5,6 +5,7 @@
 
 ## [2026-12-09](Design-2026-12-09)
 
+- [docs(agents): How agents work in Lab](2026-12-09-kinetra-lab-705-docs-agents-how-agents-work-in-lab) · [#705](https://github.com/SMB-M87/Kinetra-Lab/pull/705)
 - [feat(evo): genes, food and a pupil's exam for the v0.3.0 batch (#644)](2026-12-09-kinetra-lab-698-feat-evo-genes-food-and-a-pupil-s-exam-for-the-v) · [#698](https://github.com/SMB-M87/Kinetra-Lab/pull/698)
 - [Evo: a toolbar for the hand, FOOD and FIRE (#628)](2026-12-09-kinetra-lab-696-evo-a-toolbar-for-the-hand-food-and-fire-628) · [#696](https://github.com/SMB-M87/Kinetra-Lab/pull/696)
 - [feat(evo): the flows of energy seen, measured and stored (#653 step 3)](2026-12-09-kinetra-lab-695-feat-evo-the-flows-of-energy-seen-measured-and-s) · [#695](https://github.com/SMB-M87/Kinetra-Lab/pull/695)
