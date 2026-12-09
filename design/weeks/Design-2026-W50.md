@@ -5,6 +5,7 @@
 
 ## [2026-12-09](Design-2026-12-09)
 
+- [feat(evo): a star and plants (--ecology flow), #653 step 1](2026-12-09-kinetra-lab-687-feat-evo-a-star-and-plants-ecology-flow-653-step) · [#687](https://github.com/SMB-M87/Kinetra-Lab/pull/687)
 - [feat(evo): lean into a turn, swing a long tail, and the v0.3.0 stream shot (#652)](2026-12-09-kinetra-lab-685-feat-evo-lean-into-a-turn-swing-a-long-tail-and) · [#685](https://github.com/SMB-M87/Kinetra-Lab/pull/685)
 - [docs(evo): plan for energy and matter that flow and are conserved (#653)](2026-12-09-kinetra-lab-684-docs-evo-plan-for-energy-and-matter-that-flow-an) · [#684](https://github.com/SMB-M87/Kinetra-Lab/pull/684)
 - [feat(evo): a matrix of variations in the school, behind --school-cells (#633 step 2)](2026-12-09-kinetra-lab-683-feat-evo-a-matrix-of-variations-in-the-school-be) · [#683](https://github.com/SMB-M87/Kinetra-Lab/pull/683)
