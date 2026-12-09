@@ -5,6 +5,7 @@
 
 ## [2026-12-09](Design-2026-12-09)
 
+- [feat(evo): creatures have bodies](2026-12-09-kinetra-lab-662-feat-evo-creatures-have-bodies) · [#662](https://github.com/SMB-M87/Kinetra-Lab/pull/662)
 - [Evo: a speed table, and a tick that costs the population, not its square](2026-12-09-kinetra-lab-661-evo-a-speed-table-and-a-tick-that-costs-the-popu) · [#661](https://github.com/SMB-M87/Kinetra-Lab/pull/661)
 
 ## [2026-12-08](Design-2026-12-08)
