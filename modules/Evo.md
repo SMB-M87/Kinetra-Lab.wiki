@@ -19,7 +19,7 @@ Evo is an artificial-life lab. Small creatures, each steered by a tiny neural ne
 
 [Parent guide](Labs) · [Project overview](Project-overview) · [Documentation index](Home)
 
-Directory guides: [tests](Evo-tests). More about Evo: [findings](Evo-findings) (what was measured), [decisions](Evo-decisions) (why it works this way) and [reference](Evo-reference) (every option, the window's drawing and the files).
+Directory guides: [tests](Evo-tests). More about Evo: [findings](Evo-findings) (what was measured), [decisions](Evo-decisions) (why it works this way), [reference](Evo-reference) (every option, the window's drawing and the files) and the [UI study](Evo-docs-ui-study) (what Evo's window takes from the other labs).
 
 ## Purpose and scope
 
