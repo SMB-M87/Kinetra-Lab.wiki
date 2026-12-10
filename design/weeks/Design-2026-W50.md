@@ -5,6 +5,7 @@
 
 ## [2026-12-10](Design-2026-12-10)
 
+- [ci(capture): give the release-shot checks their own label, run by the shoot](2026-12-10-kinetra-lab-730-ci-capture-give-the-release-shot-checks-their-ow) · [#730](https://github.com/SMB-M87/Kinetra-Lab/pull/730)
 - [evo: body as the default movement, schools held again, release world founded anew (#713)](2026-12-10-kinetra-lab-718-evo-body-as-the-default-movement-schools-held-ag) · [#718](https://github.com/SMB-M87/Kinetra-Lab/pull/718)
 
 ## [2026-12-09](Design-2026-12-09)
