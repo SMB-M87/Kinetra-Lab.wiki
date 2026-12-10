@@ -5,6 +5,7 @@
 
 ## [2026-12-10](Design-2026-12-10)
 
+- [feat(launcher): Demo's scenes under LEARN, Terrain under PLAY (#701 L1)](2026-12-10-kinetra-lab-747-feat-launcher-demo-s-scenes-under-learn-terrain) · [#747](https://github.com/SMB-M87/Kinetra-Lab/pull/747)
 - [capture: the Calm style mockup of the UI kit (#701 S)](2026-12-10-kinetra-lab-745-capture-the-calm-style-mockup-of-the-ui-kit-701) · [#745](https://github.com/SMB-M87/Kinetra-Lab/pull/745)
 - [fix(text): adopt Kinetra's SDF UI font](2026-12-10-kinetra-lab-744-fix-text-adopt-kinetra-s-sdf-ui-font) · [#744](https://github.com/SMB-M87/Kinetra-Lab/pull/744)
 - [tools(agents): Lab's agent map via Kinetra's tool, written per session](2026-12-10-kinetra-lab-743-tools-agents-lab-s-agent-map-via-kinetra-s-tool) · [#743](https://github.com/SMB-M87/Kinetra-Lab/pull/743)
