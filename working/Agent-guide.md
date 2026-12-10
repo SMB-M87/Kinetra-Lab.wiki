@@ -20,7 +20,7 @@
 
 ## Where to read what
 
-Kinetra's pages live in the `external/Kinetra` submodule; if it is empty, run `git submodule update --init --recursive`. Kinetra's [routing table](https://github.com/SMB-M87/Kinetra/wiki/Agent-guide#where-to-read-what) applies, with its paths under `external/Kinetra/`, plus:
+Kinetra's pages live in the `external/Kinetra` submodule; if it is empty, run `git submodule update --init --recursive`. Kinetra's [routing table](https://github.com/SMB-M87/Kinetra/wiki/Agent-guide#where-to-read-what) applies, with its paths under `external/Kinetra/`, and so do its reading rules. Start from Lab's agent map, `docs/agent-map.md`, for Lab's own files, and from Kinetra's, `external/Kinetra/docs/agent-map.md`, for the engine. The session's start hook writes both with `tools/agent_maps.sh`, and neither is committed; else run that script from Lab's root ([tool](https://github.com/SMB-M87/Kinetra/wiki/Tools#agent_mappy)). Plus:
 
 | Task | Read |
 | --- | --- |
