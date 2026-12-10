@@ -5,6 +5,7 @@
 
 ## [2026-12-10](Design-2026-12-10)
 
+- [fix(demo): a skipped helper stays skipped for the run](2026-12-10-kinetra-lab-758-fix-demo-a-skipped-helper-stays-skipped-for-the) · [#758](https://github.com/SMB-M87/Kinetra-Lab/pull/758)
 - [fix(ui): cards keep their blank lines and indentation](2026-12-10-kinetra-lab-757-fix-ui-cards-keep-their-blank-lines-and-indentat) · [#757](https://github.com/SMB-M87/Kinetra-Lab/pull/757)
 - [feat(demo): explain cards, tour and hints over every scene (#701 L2)](2026-12-10-kinetra-lab-748-feat-demo-explain-cards-tour-and-hints-over-ever) · [#748](https://github.com/SMB-M87/Kinetra-Lab/pull/748)
 - [feat(launcher): Demo's scenes under LEARN, Terrain under PLAY (#701 L1)](2026-12-10-kinetra-lab-747-feat-launcher-demo-s-scenes-under-learn-terrain) · [#747](https://github.com/SMB-M87/Kinetra-Lab/pull/747)

@@ -3,9 +3,9 @@
 
 What changed, and why, newest first: the design documents written before 2026-12, and since then the description of every merged pull request. A month, a week and a day each have a page.
 
-## [December 2026](Design-2026-12) · 257 documents
+## [December 2026](Design-2026-12) · 258 documents
 
-Weeks: [W50](Design-2026-W50) (57) · [W49](Design-2026-W49) (200)
+Weeks: [W50](Design-2026-W50) (58) · [W49](Design-2026-W49) (200)
 
 ## [November 2026](Design-2026-11) · 117 documents
 
