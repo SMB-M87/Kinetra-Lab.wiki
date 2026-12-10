@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-10](Design-2026-12-10)
+
+- [evo: body as the default movement, schools held again, release world founded anew (#713)](2026-12-10-kinetra-lab-718-evo-body-as-the-default-movement-schools-held-ag) · [#718](https://github.com/SMB-M87/Kinetra-Lab/pull/718)
+
 ## [2026-12-09](Design-2026-12-09)
 
 - [docs(workflow): leave the Release video section out when there is nothing to film](2026-12-09-kinetra-lab-725-docs-workflow-leave-the-release-video-section-ou) · [#725](https://github.com/SMB-M87/Kinetra-Lab/pull/725)
