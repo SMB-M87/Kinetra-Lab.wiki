@@ -5,6 +5,7 @@
 
 ## [2026-12-10](Design-2026-12-10)
 
+- [feat(shared): kinetra_lab::Guide for every lab, plan of insight cards (#500)](2026-12-10-kinetra-lab-766-feat-shared-kinetra-lab-guide-for-every-lab-plan) · [#766](https://github.com/SMB-M87/Kinetra-Lab/pull/766)
 - [docs(release): a dispatch runs the tag's own release.yml; an older tag gets its text by hand](2026-12-10-kinetra-lab-765-docs-release-a-dispatch-runs-the-tag-s-own-relea) · [#765](https://github.com/SMB-M87/Kinetra-Lab/pull/765)
 - [fix(release): preview v0.2.1's text, and a title and text for an existing release](2026-12-10-kinetra-lab-763-fix-release-preview-v0-2-1-s-text-and-a-title-an) · [#763](https://github.com/SMB-M87/Kinetra-Lab/pull/763)
 - [fix(labs): align Dotio and Evo text by its drawn width](2026-12-10-kinetra-lab-762-fix-labs-align-dotio-and-evo-text-by-its-drawn-w) · [#762](https://github.com/SMB-M87/Kinetra-Lab/pull/762)
