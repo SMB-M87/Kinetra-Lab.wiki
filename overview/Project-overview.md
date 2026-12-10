@@ -250,11 +250,12 @@ cmake --workflow --preset coverage && python3 tools/coverage/coverage_report.py 
 cmake --preset tidy && python3 tools/tidy/tidy_changed.py --base origin/main
 ```
 
-CTest names [doctest](https://github.com/SMB-M87/Kinetra/wiki/Testing#writing-a-doctest-suite) cases `<suite>:<case>`. Use `-R` to select a suite or a single case and `-LE soak` to skip the Demo crowd, long Dotio behavior and i4sim contact runs; the label `slow` marks the other tests that take tens of seconds even in Release (the capture smoke run), which the gate's presets leave out with the soak runs. The label `release-shot` marks the checks that a release's chosen scenes still show what their shots need; no CI run has them, the release shoot runs them ([v0.3.0](Tools-capture-releases-v0_3_0#change-it)).
+CTest names [doctest](https://github.com/SMB-M87/Kinetra/wiki/Testing#writing-a-doctest-suite) cases `<suite>:<case>`. Use `-R` to select a suite or a single case, and the `dev-fast` test preset to skip the Demo crowd, long Dotio behavior and i4sim contact runs (label `soak`) with the graphics tests. Do not add `-LE` to a preset with its own exclude, such as `dev` or `release`: the preset's exclude wins and the labelled tests run anyway, so without a preset name `graphics` in the `-LE` too; the label `slow` marks the other tests that take tens of seconds even in Release (the capture smoke run), which the gate's presets leave out with the soak runs. The label `release-shot` marks the checks that a release's chosen scenes still show what their shots need; no CI run has them, the release shoot runs them ([v0.3.0](Tools-capture-releases-v0_3_0#change-it)).
 
 ```sh
 ctest --preset release -R '^kinetra_dotio:'
-ctest --preset release -LE soak
+ctest --preset dev-fast -R '^kinetra_dotio:'
+ctest --test-dir build-release -LE '^(graphics|soak)$'
 ```
 
 The test sections of [Demo](Demo#tests) and [Dotio](Dotio#tests) and the [i4sim test guide](I4sim-tests) list each suite; the launcher's are in its [module guide](Launcher#tests).
