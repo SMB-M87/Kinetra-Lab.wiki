@@ -5,6 +5,7 @@
 
 ## [2026-12-10](Design-2026-12-10)
 
+- [fix(demo): tour only the layers a scene shows, its card beside the menu](2026-12-10-kinetra-lab-759-fix-demo-tour-only-the-layers-a-scene-shows-its) · [#759](https://github.com/SMB-M87/Kinetra-Lab/pull/759)
 - [fix(demo): a skipped helper stays skipped for the run](2026-12-10-kinetra-lab-758-fix-demo-a-skipped-helper-stays-skipped-for-the) · [#758](https://github.com/SMB-M87/Kinetra-Lab/pull/758)
 - [fix(ui): cards keep their blank lines and indentation](2026-12-10-kinetra-lab-757-fix-ui-cards-keep-their-blank-lines-and-indentat) · [#757](https://github.com/SMB-M87/Kinetra-Lab/pull/757)
 - [feat(demo): explain cards, tour and hints over every scene (#701 L2)](2026-12-10-kinetra-lab-748-feat-demo-explain-cards-tour-and-hints-over-ever) · [#748](https://github.com/SMB-M87/Kinetra-Lab/pull/748)
