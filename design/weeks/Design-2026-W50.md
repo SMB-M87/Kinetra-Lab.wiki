@@ -5,6 +5,7 @@
 
 ## [2026-12-10](Design-2026-12-10)
 
+- [docs(release): a dispatch runs the tag's own release.yml; an older tag gets its text by hand](2026-12-10-kinetra-lab-765-docs-release-a-dispatch-runs-the-tag-s-own-relea) · [#765](https://github.com/SMB-M87/Kinetra-Lab/pull/765)
 - [fix(release): preview v0.2.1's text, and a title and text for an existing release](2026-12-10-kinetra-lab-763-fix-release-preview-v0-2-1-s-text-and-a-title-an) · [#763](https://github.com/SMB-M87/Kinetra-Lab/pull/763)
 - [fix(labs): align Dotio and Evo text by its drawn width](2026-12-10-kinetra-lab-762-fix-labs-align-dotio-and-evo-text-by-its-drawn-w) · [#762](https://github.com/SMB-M87/Kinetra-Lab/pull/762)
 - [fix(demo): tour only the layers a scene shows, its card beside the menu](2026-12-10-kinetra-lab-759-fix-demo-tour-only-the-layers-a-scene-shows-its) · [#759](https://github.com/SMB-M87/Kinetra-Lab/pull/759)
