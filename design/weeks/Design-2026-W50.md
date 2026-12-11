@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [feat(shared): the guide and i4sim draw in the runtime theme](2026-12-11-kinetra-lab-787-feat-shared-the-guide-and-i4sim-draw-in-the-runt) · [#787](https://github.com/SMB-M87/Kinetra-Lab/pull/787)
 - [fix(release): the discussion follows a hand-made release's title and text](2026-12-11-kinetra-lab-784-fix-release-the-discussion-follows-a-hand-made-r) · [#784](https://github.com/SMB-M87/Kinetra-Lab/pull/784)
 - [feat(demo): SHOWCASE layer draws stops, lures and formation slots](2026-12-11-kinetra-lab-783-feat-demo-showcase-layer-draws-stops-lures-and-f) · [#783](https://github.com/SMB-M87/Kinetra-Lab/pull/783)
 - [feat(evo): a creature up close explains itself (#643 step 2)](2026-12-11-kinetra-lab-782-feat-evo-a-creature-up-close-explains-itself-643) · [#782](https://github.com/SMB-M87/Kinetra-Lab/pull/782)
