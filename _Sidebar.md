@@ -83,20 +83,22 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (430)</summary>
+<summary><b>Design documents</b> (431)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (313)
+- [December 2026](Design-2026-12) (314)
 - [November 2026](Design-2026-11) (117)
 
 </details>
 
 <details>
-<summary><b>History</b> (7)</summary>
+<summary><b>History</b> (9)</summary>
 
 - [Bench comparison history](Bench-comparison-history)
 - [Demo measurement history](Demo-measurement-history)
 - [Dotio measurement history](Dotio-measurement-history)
+- [Evo decision log](Evo-decision-log)
+- [Evo speed history](Evo-speed-history)
 - [Performance log](Performance-log)
 - [Review lessons](Review-lessons)
 - [i4sim measurement history](i4sim-measurement-history)
