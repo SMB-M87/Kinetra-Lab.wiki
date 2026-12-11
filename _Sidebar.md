@@ -9,7 +9,7 @@
 </details>
 
 <details open>
-<summary><b>Modules and tools</b> (36)</summary>
+<summary><b>Modules and tools</b> (42)</summary>
 
 - [Contributing](CONTRIBUTING)
 - [Security policy](SECURITY)
@@ -25,6 +25,12 @@
 - [Evo: decisions](Evo-decisions)
 - [Evo: findings](Evo-findings)
 - [Evo: reference](Evo-reference)
+- [Evo: bodies and ecology](Evo-docs-bodies-and-ecology)
+- [Evo cards](Evo-docs-cards)
+- [Evo: habitats](Evo-docs-habitats)
+- [Evo: minds](Evo-docs-minds)
+- [Evo: schools and duels](Evo-docs-schools-and-duels)
+- [Evo: settling](Evo-docs-settling)
 - [UI study: what works in the other labs](Evo-docs-ui-study)
 - [Evo: tests](Evo-tests)
 - [i4sim](I4sim)
@@ -77,10 +83,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (429)</summary>
+<summary><b>Design documents</b> (430)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (312)
+- [December 2026](Design-2026-12) (313)
 - [November 2026](Design-2026-11) (117)
 
 </details>

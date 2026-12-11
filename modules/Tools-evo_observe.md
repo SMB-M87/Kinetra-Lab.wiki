@@ -3,7 +3,7 @@
 
 *Published from [`tools/evo_observe/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/evo_observe/README.md). Edit it there: this page is rewritten after every merge to `main`.*
 
-`observe_seeds.py` runs [Evo](Evo) without a window on many seeds at once, each [observed](Evo#observing-a-run) with `--observe`, and sums up how each tribe fared ([issue 634](https://github.com/SMB-M87/Kinetra-Lab/issues/634)). A run on many seeds is how a claim about Evo is measured ([Evo's own rules](Agent-guide#evos-own-rules)); this script does the bookkeeping.
+`observe_seeds.py` runs [Evo](Evo) without a window on many seeds at once, each [observed](Evo-reference#observed-runs) with `--observe`, and sums up how each tribe fared ([issue 634](https://github.com/SMB-M87/Kinetra-Lab/issues/634)). A run on many seeds is how a claim about Evo is measured ([Evo's own rules](Agent-guide#evos-own-rules)); this script does the bookkeeping.
 
 [Evo](Evo) · [Evo's reference](Evo-reference#observed-runs) · [Experiment harness](Tools-bench) · [Documentation index](Home)
 
