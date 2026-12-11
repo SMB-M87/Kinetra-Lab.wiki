@@ -44,7 +44,7 @@
 </details>
 
 <details open>
-<summary><b>Architecture and guides</b> (10)</summary>
+<summary><b>Architecture and guides</b> (11)</summary>
 
 - [System architecture](Architecture)
 - [Factory simulation architecture](Factory-simulation-architecture)
@@ -53,6 +53,7 @@
 - [Windows](Windows)
 - [Screenshots, clips and demo video](Media)
 - [Releases and videos](Releases)
+- [The newcomer test](Releases-newcomer-test)
 - [Kinetra-Lab v0.1.0](Releases-v0.1.0)
 - [Kinetra-Lab v0.2.0 — Evo gets a world of its own](Releases-v0.2.0)
 - [Kinetra-Lab v0.2.1 — Demo explains itself](Releases-v0.2.1)
@@ -68,10 +69,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (394)</summary>
+<summary><b>Design documents</b> (395)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (277)
+- [December 2026](Design-2026-12) (278)
 - [November 2026](Design-2026-11) (117)
 
 </details>
