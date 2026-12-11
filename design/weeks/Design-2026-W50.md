@@ -14,6 +14,7 @@
 - [feat(lab): shared time controls (Space, T, V, toolbar buttons) and Demo on a TimeControl](2026-12-11-kinetra-lab-873-feat-lab-shared-time-controls-space-t-v-toolbar) · [#873](https://github.com/SMB-M87/Kinetra-Lab/pull/873)
 - [ci(tidy): clang-tidy findings in the Security and quality tab](2026-12-11-kinetra-lab-872-ci-tidy-clang-tidy-findings-in-the-security-and) · [#872](https://github.com/SMB-M87/Kinetra-Lab/pull/872)
 - [ci(release): attest the zip, group release notes by label, label pull requests](2026-12-11-kinetra-lab-870-ci-release-attest-the-zip-group-release-notes-by) · [#870](https://github.com/SMB-M87/Kinetra-Lab/pull/870)
+- [feat(shared): time controls in every lab, plan (#728)](2026-12-11-kinetra-lab-869-feat-shared-time-controls-in-every-lab-plan-728) · [#869](https://github.com/SMB-M87/Kinetra-Lab/pull/869)
 - [docs(evo): Evo's side pages by topic (#842 step 8)](2026-12-11-kinetra-lab-863-docs-evo-evo-s-side-pages-by-topic-842-step-8) · [#863](https://github.com/SMB-M87/Kinetra-Lab/pull/863)
 - [docs(evo): split the README into a guide, its cards page and option pages](2026-12-11-kinetra-lab-862-docs-evo-split-the-readme-into-a-guide-its-cards) · [#862](https://github.com/SMB-M87/Kinetra-Lab/pull/862)
 - [docs(i4sim): split i4sim's guide into guide, cards page and test guide](2026-12-11-kinetra-lab-860-docs-i4sim-split-i4sim-s-guide-into-guide-cards) · [#860](https://github.com/SMB-M87/Kinetra-Lab/pull/860)
