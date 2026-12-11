@@ -84,5 +84,5 @@ Planning, reviews, releases and how agents and the user share the work. A newcom
 - [Mathematics check](Tools-math_check): fails a pull request on new mathematics in an application, and its allowlist.
 - [clang-tidy on changed files](Tools-tidy): runs `.clang-tidy`'s checks on the C++ files a pull request changes.
 - [Progress page](Tools-progress): the static page GitHub Pages refreshes after every merge to `main`, with what merged since the last version and the newest clips.
-- [Coverage report](Tools-coverage): the logic suites' line and branch coverage per module, in the summary of every CI run on `main`.
+- [Coverage report](Tools-coverage): the logic suites' line and branch coverage per module, in the summary of every CI run on `main`, and `main`'s report per file on GitHub Pages at `/coverage/`.
 - [Core architecture](https://github.com/SMB-M87/Kinetra/wiki/Architecture) for reusable engine contracts.
