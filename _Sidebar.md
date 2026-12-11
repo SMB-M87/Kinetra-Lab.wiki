@@ -9,7 +9,7 @@
 </details>
 
 <details open>
-<summary><b>Modules and tools</b> (35)</summary>
+<summary><b>Modules and tools</b> (36)</summary>
 
 - [Contributing](CONTRIBUTING)
 - [Security policy](SECURITY)
@@ -28,7 +28,8 @@
 - [UI study: what works in the other labs](Evo-docs-ui-study)
 - [Evo: tests](Evo-tests)
 - [i4sim](I4sim)
-- [Original JSON blueprints](I4sim-blueprints)
+- [Blueprints](I4sim-blueprints)
+- [i4sim cards](I4sim-docs-cards)
 - [i4sim tests](I4sim-tests)
 - [Bundled launcher](Launcher)
 - [Experiment harness](Tools-bench)
@@ -76,22 +77,23 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (428)</summary>
+<summary><b>Design documents</b> (429)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (311)
+- [December 2026](Design-2026-12) (312)
 - [November 2026](Design-2026-11) (117)
 
 </details>
 
 <details>
-<summary><b>History</b> (6)</summary>
+<summary><b>History</b> (7)</summary>
 
 - [Bench comparison history](Bench-comparison-history)
 - [Demo measurement history](Demo-measurement-history)
 - [Dotio measurement history](Dotio-measurement-history)
 - [Performance log](Performance-log)
 - [Review lessons](Review-lessons)
+- [i4sim measurement history](i4sim-measurement-history)
 - [i4sim motion benchmark baselines](i4sim-motion-benchmark-baselines)
 
 </details>

@@ -103,7 +103,7 @@ Every application builds its rows in its logic layer, as `kinetra::DebugEntry` v
 | SYSTEMS | The last section, in Demo, Dotio and i4sim: a check per system of the application's tick pipeline (`kinetra::Pipeline`) that may be switched off, in tick order, all on at the start. A system whose behavior a setting already switches has no row: the setting is its switch. See [switching systems off](#switching-systems-off) |
 | Below the rule | ZOOM, then the application's commands: GHOST CAMERA and RESET PARAMETERS in Demo and Dotio, FRAME SCENE in i4sim. The way back to the application's own choice of variant is the settings panel's first button, not a row |
 
-One section is open at a time (`kinetra::DebugFolds`). The rows of each application are listed in its README: [Demo](Demo), [Dotio](Dotio-docs-cards#the-debug-menu), [i4sim](I4sim), [Evo](Evo#the-debug-menu).
+One section is open at a time (`kinetra::DebugFolds`). The rows of each application are listed with its cards or in its README: [Demo](Demo-docs-cards#the-debug-menu), [Dotio](Dotio-docs-cards#the-debug-menu), [i4sim](I4sim-docs-cards#the-debug-menu), [Evo](Evo#the-debug-menu).
 
 ### Switching systems off
 

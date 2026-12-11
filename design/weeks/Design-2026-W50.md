@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [docs(i4sim): split i4sim's guide into guide, cards page and test guide](2026-12-11-kinetra-lab-860-docs-i4sim-split-i4sim-s-guide-into-guide-cards) · [#860](https://github.com/SMB-M87/Kinetra-Lab/pull/860)
 - [fix(capture): pair of the full bitmap font (Kinetra#374)](2026-12-11-kinetra-lab-859-fix-capture-pair-of-the-full-bitmap-font-kinetra) · [#859](https://github.com/SMB-M87/Kinetra-Lab/pull/859)
 - [docs(dotio): split Dotio's guide into guide, cards page and test guide](2026-12-11-kinetra-lab-857-docs-dotio-split-dotio-s-guide-into-guide-cards) · [#857](https://github.com/SMB-M87/Kinetra-Lab/pull/857)
 - [docs(demo): split Demo's guide into README, cards page, test guide and measurement history](2026-12-11-kinetra-lab-855-docs-demo-split-demo-s-guide-into-readme-cards-p) · [#855](https://github.com/SMB-M87/Kinetra-Lab/pull/855)
