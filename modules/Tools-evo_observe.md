@@ -7,6 +7,17 @@
 
 [Evo](Evo) · [Evo's reference](Evo-reference#observed-runs) · [Experiment harness](Tools-bench) · [Documentation index](Home)
 
+## Table of contents
+
+- [Use](#use)
+- [What it writes](#what-it-writes)
+- [How it works](#how-it-works)
+- [Experiments as files](#experiments-as-files)
+  - [The experiment file](#the-experiment-file)
+  - [What it measures](#what-it-measures)
+  - [What it writes](#what-it-writes-1)
+- [Tests](#tests)
+
 ## Use
 
 ```sh

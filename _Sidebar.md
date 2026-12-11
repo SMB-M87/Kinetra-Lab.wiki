@@ -9,7 +9,7 @@
 </details>
 
 <details open>
-<summary><b>Modules and tools</b> (30)</summary>
+<summary><b>Modules and tools</b> (31)</summary>
 
 - [Contributing](CONTRIBUTING)
 - [Security policy](SECURITY)
@@ -32,6 +32,7 @@
 - [The v0.2.0 video](Tools-capture-releases-v0_2_0)
 - [The v0.3.0 video](Tools-capture-releases-v0_3_0)
 - [Shorts](Tools-capture-shorts)
+- [Shorts of v0.2.0](Tools-capture-shorts-v0_2_0)
 - [Coverage report](Tools-coverage)
 - [Observing Evo on many seeds](Tools-evo_observe)
 - [The v0.3.0 measurement batch](Tools-evo_observe-examples-v0_3_0)
@@ -71,17 +72,18 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (423)</summary>
+<summary><b>Design documents</b> (424)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (306)
+- [December 2026](Design-2026-12) (307)
 - [November 2026](Design-2026-11) (117)
 
 </details>
 
 <details>
-<summary><b>History</b> (3)</summary>
+<summary><b>History</b> (4)</summary>
 
+- [Bench comparison history](Bench-comparison-history)
 - [Performance log](Performance-log)
 - [Review lessons](Review-lessons)
 - [i4sim motion benchmark baselines](i4sim-motion-benchmark-baselines)
