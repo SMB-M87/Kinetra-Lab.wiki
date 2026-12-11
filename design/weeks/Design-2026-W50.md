@@ -6,6 +6,7 @@
 ## [2026-12-11](Design-2026-12-11)
 
 - [feat(i4sim): shared time controls (Space, T, V, toolbar buttons) on a TimeControl](2026-12-11-kinetra-lab-878-feat-i4sim-shared-time-controls-space-t-v-toolba) · [#878](https://github.com/SMB-M87/Kinetra-Lab/pull/878)
+- [feat(dotio): pause, one tick and slow motion through kinetra::TimeControl (#728 step 4)](2026-12-11-kinetra-lab-877-feat-dotio-pause-one-tick-and-slow-motion-throug) · [#877](https://github.com/SMB-M87/Kinetra-Lab/pull/877)
 - [test(evo): give school-exam and school-boids room for a slow runner](2026-12-11-kinetra-lab-876-test-evo-give-school-exam-and-school-boids-room) · [#876](https://github.com/SMB-M87/Kinetra-Lab/pull/876)
 - [feat(progress): live progress page on GitHub Pages](2026-12-11-kinetra-lab-874-feat-progress-live-progress-page-on-github-pages) · [#874](https://github.com/SMB-M87/Kinetra-Lab/pull/874)
 - [feat(lab): shared time controls (Space, T, V, toolbar buttons) and Demo on a TimeControl](2026-12-11-kinetra-lab-873-feat-lab-shared-time-controls-space-t-v-toolbar) · [#873](https://github.com/SMB-M87/Kinetra-Lab/pull/873)
