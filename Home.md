@@ -83,5 +83,6 @@ Planning, reviews, releases and how agents and the user share the work. A newcom
 - [Verification by impact](Tools-verify): shows or runs the checks a branch's changed paths call for, and [its table](Tools-verify-impact).
 - [Mathematics check](Tools-math_check): fails a pull request on new mathematics in an application, and its allowlist.
 - [clang-tidy on changed files](Tools-tidy): runs `.clang-tidy`'s checks on the C++ files a pull request changes.
+- [Progress page](Tools-progress): the static page GitHub Pages refreshes after every merge to `main`, with what merged since the last version and the newest clips.
 - [Coverage report](Tools-coverage): the logic suites' line and branch coverage per module, in the summary of every CI run on `main`.
 - [Core architecture](https://github.com/SMB-M87/Kinetra/wiki/Architecture) for reusable engine contracts.
