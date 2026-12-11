@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-11](Design-2026-12-11)
+
+- [feat(i4sim): explain cards, tour and hints (#500 step 2)](2026-12-11-kinetra-lab-771-feat-i4sim-explain-cards-tour-and-hints-500-step) · [#771](https://github.com/SMB-M87/Kinetra-Lab/pull/771)
+
 ## [2026-12-10](Design-2026-12-10)
 
 - [feat(shared): kinetra_lab::Guide for every lab, plan of insight cards (#500)](2026-12-10-kinetra-lab-766-feat-shared-kinetra-lab-guide-for-every-lab-plan) · [#766](https://github.com/SMB-M87/Kinetra-Lab/pull/766)
