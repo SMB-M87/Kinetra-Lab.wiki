@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [feat(i4sim,evo): palettes safe for every color vision](2026-12-11-kinetra-lab-807-feat-i4sim-evo-palettes-safe-for-every-color-vis) · [#807](https://github.com/SMB-M87/Kinetra-Lab/pull/807)
 - [Launcher: Evo's page as LEARN and PLAY, each world with its card, and the film's settlers](2026-12-11-kinetra-lab-805-launcher-evo-s-page-as-learn-and-play-each-world) · [#805](https://github.com/SMB-M87/Kinetra-Lab/pull/805)
 - [feat(dotio): color palettes safe for every color vision, and the capture filter (#501 L1)](2026-12-11-kinetra-lab-804-feat-dotio-color-palettes-safe-for-every-color-v) · [#804](https://github.com/SMB-M87/Kinetra-Lab/pull/804)
 - [feat(evo): hover cards with live values, and units for the last numbers (#629 step 4)](2026-12-11-kinetra-lab-803-feat-evo-hover-cards-with-live-values-and-units) · [#803](https://github.com/SMB-M87/Kinetra-Lab/pull/803)
