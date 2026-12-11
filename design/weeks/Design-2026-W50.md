@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [ci(record): run Kinetra's check_record.py on every pull request](2026-12-11-kinetra-lab-831-ci-record-run-kinetra-s-check-record-py-on-every) · [#831](https://github.com/SMB-M87/Kinetra-Lab/pull/831)
 - [feat(evo): input actions and touch controls (#802 step 3)](2026-12-11-kinetra-lab-825-feat-evo-input-actions-and-touch-controls-802-st) · [#825](https://github.com/SMB-M87/Kinetra-Lab/pull/825)
 - [ci(changes): take the commit under test from the checkout (CodeQL cache poisoning)](2026-12-11-kinetra-lab-824-ci-changes-take-the-commit-under-test-from-the-c) · [#824](https://github.com/SMB-M87/Kinetra-Lab/pull/824)
 - [feat(labs): a style per lab: Calm with each lab its accent](2026-12-11-kinetra-lab-821-feat-labs-a-style-per-lab-calm-with-each-lab-its) · [#821](https://github.com/SMB-M87/Kinetra-Lab/pull/821)
