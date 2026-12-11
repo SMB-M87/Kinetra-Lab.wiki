@@ -3,7 +3,9 @@
 
 *Published from [`tools/bench/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/bench/README.md). Edit it there: this page is rewritten after every merge to `main`.*
 
-`kinetra_bench` runs an experiment: every variant × scenario × seed of one lab, headless, each run on its own on every hardware thread, and writes one line per run that a later run, on any machine, compares equal or not. It compares a candidate with a baseline on the same seeds, within one build or across two, with confidence intervals and a verdict by the lab's objective. It also tunes a variant's parameters by CMA-ES, choosing the best worst seed ([tuning](#tuning)). It is the harness of the optimization track ([#243](https://github.com/SMB-M87/Kinetra-Lab/issues/243)); today it runs i4sim, Dotio and Demo, through the adapters in their test helpers, and replaces i4sim's sweep, whose files became [i4sim's experiments](I4sim-tests#experiments), and the statistics of Dotio's behavior benchmark, now [Dotio's experiments](Dotio-tests#experiments); [Demo's experiments](Demo-tests#experiments) are its first benchmark.
+`kinetra_bench` runs an experiment: every variant × scenario × seed of one lab, headless, each run on its own on every hardware thread, and writes one line per run that a later run, on any machine, compares equal or not. It compares a candidate with a baseline on the same seeds, within one build or across two, with confidence intervals and a verdict by the lab's objective. It also tunes a variant's parameters by CMA-ES, choosing the best worst seed ([tuning](#tuning)).
+
+It is the harness of the optimization track ([#243](https://github.com/SMB-M87/Kinetra-Lab/issues/243)); today it runs i4sim, Dotio and Demo, through the adapters in their test helpers, and replaces i4sim's sweep, whose files became [i4sim's experiments](I4sim-tests#experiments), and the statistics of Dotio's behavior benchmark, now [Dotio's experiments](Dotio-tests#experiments); [Demo's experiments](Demo-tests#experiments) are its first benchmark.
 
 ## Table of contents
 
