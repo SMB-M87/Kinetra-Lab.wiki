@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [docs: the guides and the wiki Home (#842 step 2)](2026-12-11-kinetra-lab-850-docs-the-guides-and-the-wiki-home-842-step-2) · [#850](https://github.com/SMB-M87/Kinetra-Lab/pull/850)
 - [docs: three videos in the README, Evo in v0.2.2 colors, touch on phones](2026-12-11-kinetra-lab-849-docs-three-videos-in-the-readme-evo-in-v0-2-2-co) · [#849](https://github.com/SMB-M87/Kinetra-Lab/pull/849)
 - [chore(kinetra): record Kinetra without the Key overloads](2026-12-11-kinetra-lab-840-chore-kinetra-record-kinetra-without-the-key-ove) · [#840](https://github.com/SMB-M87/Kinetra-Lab/pull/840)
 - [feat(web): Kinetra-Lab on the web, a link through GitHub Pages](2026-12-11-kinetra-lab-838-feat-web-kinetra-lab-on-the-web-a-link-through-g) · [#838](https://github.com/SMB-M87/Kinetra-Lab/pull/838)
