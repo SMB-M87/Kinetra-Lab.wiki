@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [docs(demo): split Demo's guide into README, cards page, test guide and measurement history](2026-12-11-kinetra-lab-855-docs-demo-split-demo-s-guide-into-readme-cards-p) · [#855](https://github.com/SMB-M87/Kinetra-Lab/pull/855)
 - [fix(evo): hunters in the census's red; Evo launcher still in v0.2.2's colors](2026-12-11-kinetra-lab-854-fix-evo-hunters-in-the-census-s-red-evo-launcher) · [#854](https://github.com/SMB-M87/Kinetra-Lab/pull/854)
 - [docs: shared homes for the labs and the tools (#842 step 3)](2026-12-11-kinetra-lab-852-docs-shared-homes-for-the-labs-and-the-tools-842) · [#852](https://github.com/SMB-M87/Kinetra-Lab/pull/852)
 - [docs: the guides and the wiki Home (#842 step 2)](2026-12-11-kinetra-lab-850-docs-the-guides-and-the-wiki-home-842-step-2) · [#850](https://github.com/SMB-M87/Kinetra-Lab/pull/850)
