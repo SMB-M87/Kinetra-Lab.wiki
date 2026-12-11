@@ -176,7 +176,7 @@ Run `cmake --workflow --preset dev` for a local Debug build and test run. For pu
 
 `tools/build.sh` builds and tests both Kinetra and Lab. When the MinGW-w64 cross compiler, Ninja and ccache are installed, it also builds the Windows executables in `build-windows/` without running their tests ([Windows](Windows#quick-start-from-wsl)); otherwise it says it skipped them. It can be invoked from any working directory and refreshes generated CMake configuration when the checkout has moved. Build outputs are local artifacts; do not copy them between machines.
 
-In every application, Ctrl or the SETTINGS button opens the shared settings panel (statistics, Debug Mode, frame times and limit, controls, the lab's Scenarios, Difficulty or Blueprints, and Exit) and pauses the run. The full controls are in the [Demo](Demo#controls), [Dotio](Dotio#launch-and-controls) and [i4sim](I4sim#controls) guides.
+In every application, Ctrl or the SETTINGS button opens the shared settings panel (statistics, Debug Mode, frame times and limit, calm mode, controls, the lab's Scenarios, Difficulty or Blueprints, and Exit) and pauses the run. The full controls are in the [Demo](Demo#controls), [Dotio](Dotio#launch-and-controls) and [i4sim](I4sim#controls) guides.
 
 ## Applications
 
