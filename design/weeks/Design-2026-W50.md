@@ -8,6 +8,7 @@
 - [chore(kinetra): record Kinetra without the Key overloads](2026-12-11-kinetra-lab-840-chore-kinetra-record-kinetra-without-the-key-ove) · [#840](https://github.com/SMB-M87/Kinetra-Lab/pull/840)
 - [feat(web): Kinetra-Lab on the web, a link through GitHub Pages](2026-12-11-kinetra-lab-838-feat-web-kinetra-lab-on-the-web-a-link-through-g) · [#838](https://github.com/SMB-M87/Kinetra-Lab/pull/838)
 - [feat(evo): a map and a jump to the next group of creatures](2026-12-11-kinetra-lab-836-feat-evo-a-map-and-a-jump-to-the-next-group-of-c) · [#836](https://github.com/SMB-M87/Kinetra-Lab/pull/836)
+- [docs(releases): the text of preview v0.2.2 and its row](2026-12-11-kinetra-lab-834-docs-releases-the-text-of-preview-v0-2-2-and-its) · [#834](https://github.com/SMB-M87/Kinetra-Lab/pull/834)
 - [feat(i4sim): input actions and touch controls (#802 step 4)](2026-12-11-kinetra-lab-832-feat-i4sim-input-actions-and-touch-controls-802) · [#832](https://github.com/SMB-M87/Kinetra-Lab/pull/832)
 - [ci(record): run Kinetra's check_record.py on every pull request](2026-12-11-kinetra-lab-831-ci-record-run-kinetra-s-check-record-py-on-every) · [#831](https://github.com/SMB-M87/Kinetra-Lab/pull/831)
 - [feat(evo): input actions and touch controls (#802 step 3)](2026-12-11-kinetra-lab-825-feat-evo-input-actions-and-touch-controls-802-st) · [#825](https://github.com/SMB-M87/Kinetra-Lab/pull/825)
