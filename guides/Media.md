@@ -18,7 +18,7 @@ The project's README shows real application captures. `kinetra_capture` renders 
 
 | Files | Contents |
 | --- | --- |
-| [launcher.png](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/launcher.png), [launcher-difficulty.png](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/launcher-difficulty.png) | Application menu with DEMO highlighted and its preview visible ([launcher](Launcher)), and the Dotio difficulty page with Medium and its line on the preview card ([Dotio](Dotio#launch-and-controls)) |
+| [launcher.png](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/launcher.png), [launcher-difficulty.png](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/launcher-difficulty.png) | Application menu with DEMO highlighted and its preview visible ([launcher](Launcher)), and the Dotio difficulty page with Medium and its line on the preview card ([Dotio](Dotio#start)) |
 | [launcher-demo-scenarios.png](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/launcher-demo-scenarios.png) | Demo configuration page: its LEARN and PLAY sections with PLAY highlighted and its line on the preview card ([Demo](Demo#scenarios)) |
 | [launcher-evo.png](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/launcher-evo.png) | Evo's configuration page: LEARN and PLAY, PLAY highlighted ([Evo](Evo#run-it)) |
 | [launcher-evo-play.png](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/launcher-evo-play.png) | Evo's PLAY page with MEADOW highlighted and its explain card beside the list; OPEN WORLD, SETTLERS and MEADOW WITH CAMPS come first ([Evo](Evo#run-it)) |

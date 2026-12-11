@@ -185,7 +185,7 @@ ctest --test-dir build --output-on-failure
 
 `cmake --workflow --preset dev` is a local Debug build and test run, and `tools/build.sh` builds and tests Kinetra and Lab together. The other presets, CI's gate on Ubuntu and on Windows with GCC and Clang, and the smoke runs are in [Verification in Lab](Agent-guide#verification-in-lab) · [CI](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.github/workflows/ci.yml) · [Windows CI](Windows#continuous-integration) · [Presets](https://github.com/SMB-M87/Kinetra/wiki/Development#presets).
 
-In every lab, Ctrl or the SETTINGS button opens the shared settings panel and pauses the run ([its rows](Launcher-overlays#settings-policy)). The full controls are in the [Demo](Demo#controls), [Dotio](Dotio#launch-and-controls), [i4sim](I4sim#controls) and [Evo](Evo#controls) guides.
+In every lab, Ctrl or the SETTINGS button opens the shared settings panel and pauses the run ([its rows](Launcher-overlays#settings-policy)). The full controls are in the [Demo](Demo#controls), [Dotio](Dotio#controls), [i4sim](I4sim#controls) and [Evo](Evo#controls) guides.
 
 ## Applications
 
@@ -237,7 +237,7 @@ Lab records one exact Kinetra commit in the `external/Kinetra` submodule. An eng
 
 ## Tests and resources
 
-`BUILD_TESTING` is on by default, and `cmake --workflow --preset graphics` adds the tests that need a window, with software OpenGL and no display. Which preset runs what, the smoke run of every program, the sanitizers, fuzzing, coverage and clang-tidy, and how to select one suite are in [Verification in Lab](Agent-guide#verification-in-lab). Each lab's suites are listed in its guide: [Dotio](Dotio#tests), [Evo](Evo#tests), the [Demo](Demo-tests) and [i4sim](I4sim-tests) test guides and the [launcher](Launcher#tests).
+`BUILD_TESTING` is on by default, and `cmake --workflow --preset graphics` adds the tests that need a window, with software OpenGL and no display. Which preset runs what, the smoke run of every program, the sanitizers, fuzzing, coverage and clang-tidy, and how to select one suite are in [Verification in Lab](Agent-guide#verification-in-lab). Each lab's suites are listed in its guide: [Dotio](Dotio-tests#suites), [Evo](Evo#tests), the [Demo](Demo-tests) and [i4sim](I4sim-tests) test guides and the [launcher](Launcher#tests).
 
 i4sim blueprints are copied next to each executable that opens them; see [i4sim usage](I4sim#build-and-run). Shaders, bitmap text, terrain and drawing data are embedded or generated in code.
 

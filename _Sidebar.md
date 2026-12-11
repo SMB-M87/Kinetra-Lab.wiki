@@ -9,7 +9,7 @@
 </details>
 
 <details open>
-<summary><b>Modules and tools</b> (33)</summary>
+<summary><b>Modules and tools</b> (35)</summary>
 
 - [Contributing](CONTRIBUTING)
 - [Security policy](SECURITY)
@@ -19,6 +19,8 @@
 - [Demo cards](Demo-docs-cards)
 - [Demo tests](Demo-tests)
 - [Dotio](Dotio)
+- [Dotio cards](Dotio-docs-cards)
+- [Dotio tests](Dotio-tests)
 - [Evo](Evo)
 - [Evo: decisions](Evo-decisions)
 - [Evo: findings](Evo-findings)
@@ -74,19 +76,20 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (426)</summary>
+<summary><b>Design documents</b> (427)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (309)
+- [December 2026](Design-2026-12) (310)
 - [November 2026](Design-2026-11) (117)
 
 </details>
 
 <details>
-<summary><b>History</b> (5)</summary>
+<summary><b>History</b> (6)</summary>
 
 - [Bench comparison history](Bench-comparison-history)
 - [Demo measurement history](Demo-measurement-history)
+- [Dotio measurement history](Dotio-measurement-history)
 - [Performance log](Performance-log)
 - [Review lessons](Review-lessons)
 - [i4sim motion benchmark baselines](i4sim-motion-benchmark-baselines)
