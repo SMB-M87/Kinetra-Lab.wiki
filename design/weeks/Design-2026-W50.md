@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [feat(launcher): Demo's sections and Dotio's difficulties say where they lead](2026-12-11-kinetra-lab-774-feat-launcher-demo-s-sections-and-dotio-s-diffic) · [#774](https://github.com/SMB-M87/Kinetra-Lab/pull/774)
 - [feat(i4sim): explain cards, tour and hints (#500 step 2)](2026-12-11-kinetra-lab-771-feat-i4sim-explain-cards-tour-and-hints-500-step) · [#771](https://github.com/SMB-M87/Kinetra-Lab/pull/771)
 
 ## [2026-12-10](Design-2026-12-10)

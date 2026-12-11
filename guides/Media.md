@@ -18,8 +18,8 @@ The project's README shows real application captures. `kinetra_capture` renders 
 
 | Files | Contents |
 | --- | --- |
-| [launcher.png](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/launcher.png), [launcher-difficulty.png](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/launcher-difficulty.png) | Application menu with DEMO highlighted and its preview visible ([launcher](Launcher)), and the Dotio difficulty page with Medium ([Dotio](Dotio#launch-and-controls)) |
-| [launcher-demo-scenarios.png](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/launcher-demo-scenarios.png) | Demo configuration page; from the next refresh, its LEARN and PLAY sections with PLAY highlighted ([Demo](Demo#scenarios)) |
+| [launcher.png](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/launcher.png), [launcher-difficulty.png](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/launcher-difficulty.png) | Application menu with DEMO highlighted and its preview visible ([launcher](Launcher)), and the Dotio difficulty page with Medium and its line on the preview card ([Dotio](Dotio#launch-and-controls)) |
+| [launcher-demo-scenarios.png](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/launcher-demo-scenarios.png) | Demo configuration page: its LEARN and PLAY sections with PLAY highlighted and its line on the preview card ([Demo](Demo#scenarios)) |
 | [launcher-evo.png](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/launcher-evo.png) | Evo's configuration page: HABITATS, SCHOOLS and OPEN WORLD, HABITATS highlighted ([Evo](Evo#run-it)) |
 | [launcher-evo-habitats.png](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/launcher-evo-habitats.png) | The first page of Evo's seven habitats, MEADOW highlighted; MEADOW WITH CAMPS is on the second ([Evo](Evo#run-it)) |
 | [launcher-evo-schools.png](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/launcher-evo-schools.png) | Evo's SCHOOLS page with Demo's school highlighted and its report beside the list; the open world's school is on the second page ([Evo](Evo#run-it)) |
