@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [ci(tidy): clang-tidy findings in the Security and quality tab](2026-12-11-kinetra-lab-872-ci-tidy-clang-tidy-findings-in-the-security-and) · [#872](https://github.com/SMB-M87/Kinetra-Lab/pull/872)
 - [ci(release): attest the zip, group release notes by label, label pull requests](2026-12-11-kinetra-lab-870-ci-release-attest-the-zip-group-release-notes-by) · [#870](https://github.com/SMB-M87/Kinetra-Lab/pull/870)
 - [docs(evo): Evo's side pages by topic (#842 step 8)](2026-12-11-kinetra-lab-863-docs-evo-evo-s-side-pages-by-topic-842-step-8) · [#863](https://github.com/SMB-M87/Kinetra-Lab/pull/863)
 - [docs(evo): split the README into a guide, its cards page and option pages](2026-12-11-kinetra-lab-862-docs-evo-split-the-readme-into-a-guide-its-cards) · [#862](https://github.com/SMB-M87/Kinetra-Lab/pull/862)
