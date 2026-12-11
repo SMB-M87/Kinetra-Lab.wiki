@@ -62,6 +62,7 @@ flowchart TD
 - [Build and verification](Project-overview#tests-and-resources).
 - [Screenshots, clips and demo video](Media) used by the project overview, and the [capture tool](Tools-capture) that generates them.
 - [Windows release](Tools-release): the ready-to-run zip, how CI publishes it, and [versions](Tools-release#versions): when a version is made, and what its release holds.
+- [The web page](Tools-release#the-web-page): the launcher in a browser tab on GitHub Pages, and [its tests](Tools-web) in headless Chromium.
 - [Releases and videos](Releases): every version with the text that says what it adds, and every published video.
 - [Experiment harness](Tools-bench): `kinetra_bench`, which runs a lab's variants × scenarios × seeds on every thread, compares the results with an earlier output or a recording, and judges a candidate against a baseline on paired seeds, within one build or against `origin/main`.
 - [Observing Evo on many seeds](Tools-evo_observe): the script that runs Evo observed on many seeds in parallel and sums up how each tribe fared.
