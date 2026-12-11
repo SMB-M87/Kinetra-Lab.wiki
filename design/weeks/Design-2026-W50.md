@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [feat(labs): a style per lab: Calm with each lab its accent](2026-12-11-kinetra-lab-821-feat-labs-a-style-per-lab-calm-with-each-lab-its) · [#821](https://github.com/SMB-M87/Kinetra-Lab/pull/821)
 - [ci(dependabot): keep the GitHub Actions current](2026-12-11-kinetra-lab-818-ci-dependabot-keep-the-github-actions-current) · [#818](https://github.com/SMB-M87/Kinetra-Lab/pull/818)
 - [feat(demo): play Demo by touch through input actions](2026-12-11-kinetra-lab-817-feat-demo-play-demo-by-touch-through-input-actio) · [#817](https://github.com/SMB-M87/Kinetra-Lab/pull/817)
 - [fix(evo): a camp opens a mine with the two pieces of metal it costs](2026-12-11-kinetra-lab-816-fix-evo-a-camp-opens-a-mine-with-the-two-pieces) · [#816](https://github.com/SMB-M87/Kinetra-Lab/pull/816)
