@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [feat(evo): census panel with tribes by school, craft icons and rates](2026-12-11-kinetra-lab-795-feat-evo-census-panel-with-tribes-by-school-craf) · [#795](https://github.com/SMB-M87/Kinetra-Lab/pull/795)
 - [docs(releases): a newcomer test with fixed questions about Evo](2026-12-11-kinetra-lab-793-docs-releases-a-newcomer-test-with-fixed-questio) · [#793](https://github.com/SMB-M87/Kinetra-Lab/pull/793)
 - [docs(evo): a newcomer's entry to Evo's README](2026-12-11-kinetra-lab-791-docs-evo-a-newcomer-s-entry-to-evo-s-readme) · [#791](https://github.com/SMB-M87/Kinetra-Lab/pull/791)
 - [feat(evo): explain cards for camps, crafts and the open world (#643 step 3)](2026-12-11-kinetra-lab-788-feat-evo-explain-cards-for-camps-crafts-and-the) · [#788](https://github.com/SMB-M87/Kinetra-Lab/pull/788)
