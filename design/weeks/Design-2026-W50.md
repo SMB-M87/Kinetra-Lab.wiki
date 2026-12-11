@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [feat(demo): SHOWCASE layer draws stops, lures and formation slots](2026-12-11-kinetra-lab-783-feat-demo-showcase-layer-draws-stops-lures-and-f) · [#783](https://github.com/SMB-M87/Kinetra-Lab/pull/783)
 - [feat(labs): first-start hints for moving in Demo and moving and shooting in Dotio](2026-12-11-kinetra-lab-781-feat-labs-first-start-hints-for-moving-in-demo-a) · [#781](https://github.com/SMB-M87/Kinetra-Lab/pull/781)
 - [feat(evo): explain cards, tour and hints (#643, step 1)](2026-12-11-kinetra-lab-779-feat-evo-explain-cards-tour-and-hints-643-step-1) · [#779](https://github.com/SMB-M87/Kinetra-Lab/pull/779)
 - [fix(launcher): a lab started alone opens its own menu instead of closing](2026-12-11-kinetra-lab-778-fix-launcher-a-lab-started-alone-opens-its-own-m) · [#778](https://github.com/SMB-M87/Kinetra-Lab/pull/778)
