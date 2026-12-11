@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [feat(evo): overlays with their legend (#629 step 2)](2026-12-11-kinetra-lab-797-feat-evo-overlays-with-their-legend-629-step-2) · [#797](https://github.com/SMB-M87/Kinetra-Lab/pull/797)
 - [feat(shared): the Lab's shared actions over Kinetra's action layer](2026-12-11-kinetra-lab-796-feat-shared-the-lab-s-shared-actions-over-kinetr) · [#796](https://github.com/SMB-M87/Kinetra-Lab/pull/796)
 - [feat(evo): census panel with tribes by school, craft icons and rates](2026-12-11-kinetra-lab-795-feat-evo-census-panel-with-tribes-by-school-craf) · [#795](https://github.com/SMB-M87/Kinetra-Lab/pull/795)
 - [docs(releases): a newcomer test with fixed questions about Evo](2026-12-11-kinetra-lab-793-docs-releases-a-newcomer-test-with-fixed-questio) · [#793](https://github.com/SMB-M87/Kinetra-Lab/pull/793)
