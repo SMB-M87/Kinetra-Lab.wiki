@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [feat(dotio): play Dotio by touch with Kinetra's move and FIRE sticks](2026-12-11-kinetra-lab-815-feat-dotio-play-dotio-by-touch-with-kinetra-s-mo) · [#815](https://github.com/SMB-M87/Kinetra-Lab/pull/815)
 - [ci: mirror code-scanning alerts into issues](2026-12-11-kinetra-lab-811-ci-mirror-code-scanning-alerts-into-issues) · [#811](https://github.com/SMB-M87/Kinetra-Lab/pull/811)
 - [chore(external): record Kinetra main at 7c8af56, Evo probe above the gear](2026-12-11-kinetra-lab-810-chore-external-record-kinetra-main-at-7c8af56-ev) · [#810](https://github.com/SMB-M87/Kinetra-Lab/pull/810)
 - [feat(labs): calm mode in every lab, and the flash check](2026-12-11-kinetra-lab-809-feat-labs-calm-mode-in-every-lab-and-the-flash-c) · [#809](https://github.com/SMB-M87/Kinetra-Lab/pull/809)
