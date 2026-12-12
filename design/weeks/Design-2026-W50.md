@@ -5,6 +5,7 @@
 
 ## [2026-12-12](Design-2026-12-12)
 
+- [feat(lab-storage): the shared scene envelope and strict fields (#502 step 1)](2026-12-12-kinetra-lab-902-feat-lab-storage-the-shared-scene-envelope-and-s) · [#902](https://github.com/SMB-M87/Kinetra-Lab/pull/902)
 - [feat(storage): browser storage in the web build (#475 step 3)](2026-12-12-kinetra-lab-900-feat-storage-browser-storage-in-the-web-build-47) · [#900](https://github.com/SMB-M87/Kinetra-Lab/pull/900)
 - [feat(evo): HUNTERS releases a pack of hunters from the hand's own founder (#694 step 3)](2026-12-12-kinetra-lab-899-feat-evo-hunters-releases-a-pack-of-hunters-from) · [#899](https://github.com/SMB-M87/Kinetra-Lab/pull/899)
 - [feat(storage): the run's store at every composition root (#475 step 2)](2026-12-12-kinetra-lab-898-feat-storage-the-run-s-store-at-every-compositio) · [#898](https://github.com/SMB-M87/Kinetra-Lab/pull/898)
