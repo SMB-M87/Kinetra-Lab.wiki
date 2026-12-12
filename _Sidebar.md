@@ -60,12 +60,13 @@
 </details>
 
 <details open>
-<summary><b>Architecture and guides</b> (12)</summary>
+<summary><b>Architecture and guides</b> (13)</summary>
 
 - [System architecture](Architecture)
 - [Factory simulation architecture](Factory-simulation-architecture)
 - [Launcher and overlays](Launcher-overlays)
 - [Performance](Performance)
+- [Your own scenes](Scenes)
 - [Windows](Windows)
 - [Screenshots, clips and demo video](Media)
 - [Releases and videos](Releases)
@@ -86,10 +87,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (464)</summary>
+<summary><b>Design documents</b> (465)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (347)
+- [December 2026](Design-2026-12) (348)
 - [November 2026](Design-2026-11) (117)
 
 </details>

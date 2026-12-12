@@ -5,6 +5,7 @@
 
 ## [2026-12-12](Design-2026-12-12)
 
+- [feat(launcher): MY SCENES, SAVE AS FILE and --scene (#502 step 5)](2026-12-12-kinetra-lab-914-feat-launcher-my-scenes-save-as-file-and-scene-5) · [#914](https://github.com/SMB-M87/Kinetra-Lab/pull/914)
 - [feat(evo): the hand's STONE, DROUGHT and HUNTERS tools (#694 steps 1 to 3)](2026-12-12-kinetra-lab-913-feat-evo-the-hand-s-stone-drought-and-hunters-to) · [#913](https://github.com/SMB-M87/Kinetra-Lab/pull/913)
 - [chore(evo): merge main into the #694 train and record the picks](2026-12-12-kinetra-lab-912-chore-evo-merge-main-into-the-694-train-and-reco) · [#912](https://github.com/SMB-M87/Kinetra-Lab/pull/912)
 - [feat(shared): saved settings (#475 step 4)](2026-12-12-kinetra-lab-909-feat-shared-saved-settings-475-step-4) · [#909](https://github.com/SMB-M87/Kinetra-Lab/pull/909)
