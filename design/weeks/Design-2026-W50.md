@@ -5,6 +5,7 @@
 
 ## [2026-12-12](Design-2026-12-12)
 
+- [docs(release): v0.2.3's newcomer gaps and the faults of its text and test script](2026-12-12-kinetra-lab-928-docs-release-v0-2-3-s-newcomer-gaps-and-the-faul) · [#928](https://github.com/SMB-M87/Kinetra-Lab/pull/928)
 - [docs(releases): v0.2.3's preview text, overview row and test script](2026-12-12-kinetra-lab-926-docs-releases-v0-2-3-s-preview-text-overview-row) · [#926](https://github.com/SMB-M87/Kinetra-Lab/pull/926)
 - [fix(storage): data folder with a non-ASCII APPDATA on Windows](2026-12-12-kinetra-lab-924-fix-storage-data-folder-with-a-non-ascii-appdata) · [#924](https://github.com/SMB-M87/Kinetra-Lab/pull/924)
 - [feat(launcher): MY DATA, export and import of saved data (#475 step 5)](2026-12-12-kinetra-lab-923-feat-launcher-my-data-export-and-import-of-saved) · [#923](https://github.com/SMB-M87/Kinetra-Lab/pull/923)
