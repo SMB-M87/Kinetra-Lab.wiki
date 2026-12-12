@@ -5,6 +5,7 @@
 
 ## [2026-12-12](Design-2026-12-12)
 
+- [docs(labs): point code comments at the cards pages](2026-12-12-kinetra-lab-917-docs-labs-point-code-comments-at-the-cards-pages) · [#917](https://github.com/SMB-M87/Kinetra-Lab/pull/917)
 - [feat(evo): HUNTERS in the release's stored open world](2026-12-12-kinetra-lab-916-feat-evo-hunters-in-the-release-s-stored-open-wo) · [#916](https://github.com/SMB-M87/Kinetra-Lab/pull/916)
 - [feat(launcher): MY SCENES, SAVE AS FILE and --scene (#502 step 5)](2026-12-12-kinetra-lab-914-feat-launcher-my-scenes-save-as-file-and-scene-5) · [#914](https://github.com/SMB-M87/Kinetra-Lab/pull/914)
 - [feat(evo): the hand's STONE, DROUGHT and HUNTERS tools (#694 steps 1 to 3)](2026-12-12-kinetra-lab-913-feat-evo-the-hand-s-stone-drought-and-hunters-to) · [#913](https://github.com/SMB-M87/Kinetra-Lab/pull/913)
