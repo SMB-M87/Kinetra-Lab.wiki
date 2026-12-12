@@ -46,7 +46,7 @@ The logic (`kinetra_dotio_logic`) is headless and builds without the runtime; th
 
 ## Start
 
-The bundled launcher asks for Easy, Medium or Hard ([difficulty page](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/launcher-difficulty.png)); DIFFICULTY in the settings panel returns there. `--variant dotio --difficulty hard` skips the menu. `kinetra_dotio` accepts `--difficulty`, `--frames` and `--seed N`; both executables print the seed they play, and the same seed and input give the same game.
+The bundled launcher asks for Easy, Medium or Hard ([difficulty page](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/launcher-difficulty.png)); DIFFICULTY in the settings panel returns there. `--variant dotio --difficulty hard` skips the menu. `kinetra_dotio` accepts `--difficulty`, `--frames`, `--seed N` and `--data DIR|memory` (where the run keeps its saved data, [saved data](Labs#saved-data)); both executables print the seed they play, and the same seed and input give the same game.
 
 `kinetra_dotio --seed N --ticks N --inspect SLOT-GENERATION` writes the inspector of one enemy (title ENEMY 0-1 → `--inspect 0-1`) as one JSON record per update, without a window.
 
