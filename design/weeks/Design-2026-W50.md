@@ -5,6 +5,8 @@
 
 ## [2026-12-12](Design-2026-12-12)
 
+- [feat(storage): browser storage in the web build (#475 step 3)](2026-12-12-kinetra-lab-900-feat-storage-browser-storage-in-the-web-build-47) · [#900](https://github.com/SMB-M87/Kinetra-Lab/pull/900)
+- [feat(evo): HUNTERS releases a pack of hunters from the hand's own founder (#694 step 3)](2026-12-12-kinetra-lab-899-feat-evo-hunters-releases-a-pack-of-hunters-from) · [#899](https://github.com/SMB-M87/Kinetra-Lab/pull/899)
 - [feat(storage): the run's store at every composition root (#475 step 2)](2026-12-12-kinetra-lab-898-feat-storage-the-run-s-store-at-every-compositio) · [#898](https://github.com/SMB-M87/Kinetra-Lab/pull/898)
 - [chore(evo): merge main into the #694 train](2026-12-12-kinetra-lab-897-chore-evo-merge-main-into-the-694-train) · [#897](https://github.com/SMB-M87/Kinetra-Lab/pull/897)
 - [feat(evo): the DROUGHT tool halves the wild growth for a minute (#694 step 2)](2026-12-12-kinetra-lab-896-feat-evo-the-drought-tool-halves-the-wild-growth) · [#896](https://github.com/SMB-M87/Kinetra-Lab/pull/896)
