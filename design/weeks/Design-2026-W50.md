@@ -5,6 +5,7 @@
 
 ## [2026-12-12](Design-2026-12-12)
 
+- [feat(storage): Store, Document and Dotio's record file (#475 step 1)](2026-12-12-kinetra-lab-895-feat-storage-store-document-and-dotio-s-record-f) · [#895](https://github.com/SMB-M87/Kinetra-Lab/pull/895)
 - [feat(evo): the hand's STONE tool and a toolbar that grows (#694 step 1)](2026-12-12-kinetra-lab-892-feat-evo-the-hand-s-stone-tool-and-a-toolbar-tha) · [#892](https://github.com/SMB-M87/Kinetra-Lab/pull/892)
 - [ci(lab): bump Kinetra past the issue form check, with PyYAML in CI](2026-12-12-kinetra-lab-891-ci-lab-bump-kinetra-past-the-issue-form-check-wi) · [#891](https://github.com/SMB-M87/Kinetra-Lab/pull/891)
 - [feat(labs): sound in the labs (#828)](2026-12-12-kinetra-lab-888-feat-labs-sound-in-the-labs-828) · [#888](https://github.com/SMB-M87/Kinetra-Lab/pull/888)
