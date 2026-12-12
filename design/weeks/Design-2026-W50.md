@@ -5,6 +5,7 @@
 
 ## [2026-12-12](Design-2026-12-12)
 
+- [ci: Windows on pull requests with CLANG64 only, both entries on main and with the label windows](2026-12-12-kinetra-lab-882-ci-windows-on-pull-requests-with-clang64-only-bo) · [#882](https://github.com/SMB-M87/Kinetra-Lab/pull/882)
 - [feat(bench): experiment results per commit on Pages](2026-12-12-kinetra-lab-881-feat-bench-experiment-results-per-commit-on-page) · [#881](https://github.com/SMB-M87/Kinetra-Lab/pull/881)
 
 ## [2026-12-11](Design-2026-12-11)

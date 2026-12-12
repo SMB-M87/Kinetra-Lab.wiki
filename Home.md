@@ -86,4 +86,5 @@ Planning, reviews, releases and how agents and the user share the work. A newcom
 - [Progress page](Tools-progress): the static page GitHub Pages refreshes after every merge to `main`, with what merged since the last version and the newest clips.
 - [Experiment history](Tools-bench-history): the standard experiments' results per commit of `main`, kept on the branch `bench-data` and charted on GitHub Pages at `/bench/`.
 - [Coverage report](Tools-coverage): the logic suites' line and branch coverage per module, in the summary of every CI run on `main`, and `main`'s report per file on GitHub Pages at `/coverage/`.
+- [Windows runs of `main`](Tools-ci): which Windows entries of CI a pull request runs, and the watch that turns a red Windows run of `main` into one issue.
 - [Core architecture](https://github.com/SMB-M87/Kinetra/wiki/Architecture) for reusable engine contracts.

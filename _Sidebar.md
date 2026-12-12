@@ -9,7 +9,7 @@
 </details>
 
 <details open>
-<summary><b>Modules and tools</b> (44)</summary>
+<summary><b>Modules and tools</b> (45)</summary>
 
 - [Contributing](CONTRIBUTING)
 - [Security policy](SECURITY)
@@ -45,6 +45,7 @@
 - [The v0.3.0 video](Tools-capture-releases-v0_3_0)
 - [Shorts](Tools-capture-shorts)
 - [Shorts of v0.2.0](Tools-capture-shorts-v0_2_0)
+- [CI tools](Tools-ci)
 - [Coverage report](Tools-coverage)
 - [Observing Evo on many seeds](Tools-evo_observe)
 - [The v0.3.0 measurement batch](Tools-evo_observe-examples-v0_3_0)
@@ -85,10 +86,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (443)</summary>
+<summary><b>Design documents</b> (444)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (326)
+- [December 2026](Design-2026-12) (327)
 - [November 2026](Design-2026-11) (117)
 
 </details>
