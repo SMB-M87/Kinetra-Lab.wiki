@@ -7,6 +7,7 @@
 
 - [feat(evo): the hand's STONE tool and a toolbar that grows (#694 step 1)](2026-12-12-kinetra-lab-892-feat-evo-the-hand-s-stone-tool-and-a-toolbar-tha) · [#892](https://github.com/SMB-M87/Kinetra-Lab/pull/892)
 - [ci(lab): bump Kinetra past the issue form check, with PyYAML in CI](2026-12-12-kinetra-lab-891-ci-lab-bump-kinetra-past-the-issue-form-check-wi) · [#891](https://github.com/SMB-M87/Kinetra-Lab/pull/891)
+- [feat(labs): sound in the labs (#828)](2026-12-12-kinetra-lab-888-feat-labs-sound-in-the-labs-828) · [#888](https://github.com/SMB-M87/Kinetra-Lab/pull/888)
 - [docs(github): worker task form and next-worker heading in the PR template](2026-12-12-kinetra-lab-887-docs-github-worker-task-form-and-next-worker-hea) · [#887](https://github.com/SMB-M87/Kinetra-Lab/pull/887)
 - [ci: Windows on pull requests with CLANG64 only, both entries on main and with the label windows](2026-12-12-kinetra-lab-882-ci-windows-on-pull-requests-with-clang64-only-bo) · [#882](https://github.com/SMB-M87/Kinetra-Lab/pull/882)
 - [feat(bench): experiment results per commit on Pages](2026-12-12-kinetra-lab-881-feat-bench-experiment-results-per-commit-on-page) · [#881](https://github.com/SMB-M87/Kinetra-Lab/pull/881)
