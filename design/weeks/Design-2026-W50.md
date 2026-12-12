@@ -5,6 +5,7 @@
 
 ## [2026-12-12](Design-2026-12-12)
 
+- [feat(dotio): balance as a scene file, run with --scene (#502 step 2)](2026-12-12-kinetra-lab-904-feat-dotio-balance-as-a-scene-file-run-with-scen) · [#904](https://github.com/SMB-M87/Kinetra-Lab/pull/904)
 - [refactor(demo): Demo's scenes as data (#502, step 3)](2026-12-12-kinetra-lab-903-refactor-demo-demo-s-scenes-as-data-502-step-3) · [#903](https://github.com/SMB-M87/Kinetra-Lab/pull/903)
 - [feat(lab-storage): the shared scene envelope and strict fields (#502 step 1)](2026-12-12-kinetra-lab-902-feat-lab-storage-the-shared-scene-envelope-and-s) · [#902](https://github.com/SMB-M87/Kinetra-Lab/pull/902)
 - [feat(storage): browser storage in the web build (#475 step 3)](2026-12-12-kinetra-lab-900-feat-storage-browser-storage-in-the-web-build-47) · [#900](https://github.com/SMB-M87/Kinetra-Lab/pull/900)
