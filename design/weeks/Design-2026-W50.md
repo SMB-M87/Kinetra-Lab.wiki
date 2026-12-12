@@ -5,6 +5,7 @@
 
 ## [2026-12-12](Design-2026-12-12)
 
+- [fix(storage): --data and --scene with a non-ASCII path on Windows](2026-12-12-kinetra-lab-929-fix-storage-data-and-scene-with-a-non-ascii-path) · [#929](https://github.com/SMB-M87/Kinetra-Lab/pull/929)
 - [docs(release): v0.2.3's newcomer gaps and the faults of its text and test script](2026-12-12-kinetra-lab-928-docs-release-v0-2-3-s-newcomer-gaps-and-the-faul) · [#928](https://github.com/SMB-M87/Kinetra-Lab/pull/928)
 - [docs(releases): v0.2.3's preview text, overview row and test script](2026-12-12-kinetra-lab-926-docs-releases-v0-2-3-s-preview-text-overview-row) · [#926](https://github.com/SMB-M87/Kinetra-Lab/pull/926)
 - [fix(storage): data folder with a non-ASCII APPDATA on Windows](2026-12-12-kinetra-lab-924-fix-storage-data-folder-with-a-non-ascii-appdata) · [#924](https://github.com/SMB-M87/Kinetra-Lab/pull/924)
