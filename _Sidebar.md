@@ -9,7 +9,7 @@
 </details>
 
 <details open>
-<summary><b>Modules and tools</b> (43)</summary>
+<summary><b>Modules and tools</b> (44)</summary>
 
 - [Contributing](CONTRIBUTING)
 - [Security policy](SECURITY)
@@ -39,6 +39,7 @@
 - [i4sim tests](I4sim-tests)
 - [Bundled launcher](Launcher)
 - [Experiment harness](Tools-bench)
+- [Experiment history](Tools-bench-history)
 - [Media capture](Tools-capture)
 - [The v0.2.0 video](Tools-capture-releases-v0_2_0)
 - [The v0.3.0 video](Tools-capture-releases-v0_3_0)
@@ -84,10 +85,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (442)</summary>
+<summary><b>Design documents</b> (443)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (325)
+- [December 2026](Design-2026-12) (326)
 - [November 2026](Design-2026-11) (117)
 
 </details>

@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-12](Design-2026-12-12)
+
+- [feat(bench): experiment results per commit on Pages](2026-12-12-kinetra-lab-881-feat-bench-experiment-results-per-commit-on-page) · [#881](https://github.com/SMB-M87/Kinetra-Lab/pull/881)
+
 ## [2026-12-11](Design-2026-12-11)
 
 - [feat(evo): shared time controls on a TimeControl (#728 step 6)](2026-12-11-kinetra-lab-880-feat-evo-shared-time-controls-on-a-timecontrol-7) · [#880](https://github.com/SMB-M87/Kinetra-Lab/pull/880)
