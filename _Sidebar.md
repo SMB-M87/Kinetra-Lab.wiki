@@ -2,18 +2,17 @@
 **[Home](Home)** · [Repository](https://github.com/SMB-M87/Kinetra-Lab) · [Issues](https://github.com/SMB-M87/Kinetra-Lab/issues)
 
 <details open>
-<summary><b>Overview</b> (1)</summary>
+<summary><b>Overview</b> (3)</summary>
 
 - [Kinetra-Lab](Project-overview)
+- [Contributing](CONTRIBUTING)
+- [Security policy](SECURITY)
 
 </details>
 
 <details open>
-<summary><b>Modules and tools</b> (45)</summary>
+<summary><b>Labs</b> (23)</summary>
 
-- [Contributing](CONTRIBUTING)
-- [Security policy](SECURITY)
-- [External dependencies](External)
 - [Labs](Labs)
 - [Demo](Demo)
 - [Demo cards](Demo-docs-cards)
@@ -37,7 +36,20 @@
 - [Blueprints](I4sim-blueprints)
 - [i4sim cards](I4sim-docs-cards)
 - [i4sim tests](I4sim-tests)
+
+</details>
+
+<details open>
+<summary><b>Modules</b> (2)</summary>
+
+- [External dependencies](External)
 - [Bundled launcher](Launcher)
+
+</details>
+
+<details>
+<summary><b>Tools</b> (18)</summary>
+
 - [Experiment harness](Tools-bench)
 - [Experiment history](Tools-bench-history)
 - [Media capture](Tools-capture)
@@ -60,7 +72,7 @@
 </details>
 
 <details open>
-<summary><b>Architecture and guides</b> (13)</summary>
+<summary><b>Architecture and guides</b> (7)</summary>
 
 - [System architecture](Architecture)
 - [Factory simulation architecture](Factory-simulation-architecture)
@@ -69,6 +81,12 @@
 - [Your own scenes](Scenes)
 - [Windows](Windows)
 - [Screenshots, clips and demo video](Media)
+
+</details>
+
+<details>
+<summary><b>Releases</b> (6)</summary>
+
 - [Releases and videos](Releases)
 - [The newcomer test](Releases-newcomer-test)
 - [Kinetra-Lab v0.1.0](Releases-v0.1.0)
