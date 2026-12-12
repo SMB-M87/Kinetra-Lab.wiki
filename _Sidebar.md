@@ -85,7 +85,7 @@
 </details>
 
 <details>
-<summary><b>Releases</b> (6)</summary>
+<summary><b>Releases</b> (8)</summary>
 
 - [Releases and videos](Releases)
 - [The newcomer test](Releases-newcomer-test)
@@ -93,6 +93,8 @@
 - [Kinetra-Lab v0.2.0 — Evo gets a world of its own](Releases-v0.2.0)
 - [Kinetra-Lab v0.2.1 — Demo explains itself](Releases-v0.2.1)
 - [Kinetra-Lab v0.2.2 — Every lab explains itself, and plays by touch](Releases-v0.2.2)
+- [Kinetra-Lab v0.2.3: test script](Releases-v0.2.3-test-script)
+- [Kinetra-Lab v0.2.3 — Pause, sound and a map, and settings that stay](Releases-v0.2.3)
 
 </details>
 
@@ -105,10 +107,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (469)</summary>
+<summary><b>Design documents</b> (470)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (352)
+- [December 2026](Design-2026-12) (353)
 - [November 2026](Design-2026-11) (117)
 
 </details>
