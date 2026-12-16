@@ -5,4 +5,5 @@
 
 ## [2026-12-16](Design-2026-12-16)
 
+- [build(release): ship only kinetra.exe in the Windows zip](2026-12-16-kinetra-lab-948-build-release-ship-only-kinetra-exe-in-the-windo) · [#948](https://github.com/SMB-M87/Kinetra-Lab/pull/948)
 - [docs(release): the user decides when a preview is published](2026-12-16-kinetra-lab-933-docs-release-the-user-decides-when-a-preview-is) · [#933](https://github.com/SMB-M87/Kinetra-Lab/pull/933)
