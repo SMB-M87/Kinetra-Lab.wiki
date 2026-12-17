@@ -5,6 +5,7 @@
 
 ## [2026-12-17](Design-2026-12-17)
 
+- [feat(launcher): a still for every card of the lab pages](2026-12-17-kinetra-lab-965-feat-launcher-a-still-for-every-card-of-the-lab) · [#965](https://github.com/SMB-M87/Kinetra-Lab/pull/965)
 - [Explain mode without the tour: plan (#938)](2026-12-17-kinetra-lab-956-explain-mode-without-the-tour-plan-938) · [#956](https://github.com/SMB-M87/Kinetra-Lab/pull/956)
 
 ## [2026-12-16](Design-2026-12-16)
