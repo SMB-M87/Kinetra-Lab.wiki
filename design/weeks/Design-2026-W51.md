@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-17](Design-2026-12-17)
+
+- [Explain mode without the tour: plan (#938)](2026-12-17-kinetra-lab-956-explain-mode-without-the-tour-plan-938) · [#956](https://github.com/SMB-M87/Kinetra-Lab/pull/956)
+
 ## [2026-12-16](Design-2026-12-16)
 
 - [refactor(labs): the guide and every lab without the tour and the hints (#938 step 2)](2026-12-16-kinetra-lab-961-refactor-labs-the-guide-and-every-lab-without-th) · [#961](https://github.com/SMB-M87/Kinetra-Lab/pull/961)
