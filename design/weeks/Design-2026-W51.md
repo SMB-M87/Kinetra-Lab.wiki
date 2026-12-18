@@ -13,6 +13,7 @@
 - [Evo redesign: three proposals with mockups (#945)](2026-12-18-kinetra-lab-985-evo-redesign-three-proposals-with-mockups-945) · [#985](https://github.com/SMB-M87/Kinetra-Lab/pull/985)
 - [feat(dotio): pick a difficulty and play, a fourth LEGENDARY, no balance files](2026-12-18-kinetra-lab-984-feat-dotio-pick-a-difficulty-and-play-a-fourth-l) · [#984](https://github.com/SMB-M87/Kinetra-Lab/pull/984)
 - [feat(dotio): HUD places, minimize and opacity, kept in dotio/hud.json (#943 step 2)](2026-12-18-kinetra-lab-982-feat-dotio-hud-places-minimize-and-opacity-kept) · [#982](https://github.com/SMB-M87/Kinetra-Lab/pull/982)
+- [docs(dotio): plan of the movable HUD (#943)](2026-12-18-kinetra-lab-979-docs-dotio-plan-of-the-movable-hud-943) · [#979](https://github.com/SMB-M87/Kinetra-Lab/pull/979)
 - [docs(launcher): captures and docs of the shelf of cards (#937 step 6)](2026-12-18-kinetra-lab-978-docs-launcher-captures-and-docs-of-the-shelf-of) · [#978](https://github.com/SMB-M87/Kinetra-Lab/pull/978)
 - [feat(dotio): end the round at the player's death, restarting or waiting (#476 step 1)](2026-12-18-kinetra-lab-977-feat-dotio-end-the-round-at-the-player-s-death-r) · [#977](https://github.com/SMB-M87/Kinetra-Lab/pull/977)
 - [feat(launcher): MY DATA into every lab's settings panel (#937 step 3b)](2026-12-18-kinetra-lab-975-feat-launcher-my-data-into-every-lab-s-settings) · [#975](https://github.com/SMB-M87/Kinetra-Lab/pull/975)
