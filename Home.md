@@ -73,7 +73,7 @@ Planning, reviews, releases and how agents and the user share the work. A newcom
 
 - [Labs](Labs), [Demo](Demo), [Dotio](Dotio), [i4sim](I4sim) and [Evo](Evo).
 - [Launcher](Launcher).
-- [Your own scenes](Scenes): change a Demo scene or a Dotio balance in a text editor and run it, with SAVE AS FILE, MY SCENES and `--scene`.
+- [Your own scenes](Scenes): change a Demo scene or a Dotio balance in a text editor and run it with `--scene`.
 - [Build and verification](Project-overview#tests-and-resources).
 - [Screenshots, clips and videos](Media) used by the project overview, and the [capture tool](Tools-capture) that generates them.
 - [Windows release](Tools-release): the ready-to-run zip and how CI publishes it; [the version process](Releases#the-version-process): when a version is made, and what its release holds.

@@ -49,7 +49,7 @@ It is not a collision-free crowd simulation: steering and navigation use conserv
 
 ## Scenarios
 
-DEMO in the launcher opens its page of three sections: LEARN lists the scenes from Gravity on, each built around one mechanism, PLAY holds Terrain, and BUILD holds MY SCENES, a person's [scene files](#scene-files), and SAVE AS FILE, which writes a built-in scene as one ([the menu](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/launcher-demo-scenarios.png)); SCENARIOS in the settings panel returns to the running scene's section. `--scenario <name>` (lowercase) starts one directly, with either executable; Terrain is the default. `kinetra_demo --scene <file>` starts a [scene file](#scene-files). `--data DIR|memory` sets where the run keeps its saved data ([saved data](Labs#saved-data)).
+DEMO in the launcher opens its page of cards, three pages of four: the scenes from Gravity on, each built around one mechanism, then Terrain, each with its still and its line; resting on a card plays its scene in the card's overlay ([the page](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/launcher-demo-scenarios.png)). SCENARIOS in the settings panel returns to the page with the running scene's card. `--scenario <name>` (lowercase) starts one directly, with either executable; Terrain is the default. `kinetra_demo --scene <file>` starts a [scene file](#scene-files). `--data DIR|memory` sets where the run keeps its saved data ([saved data](Labs#saved-data)).
 
 | Scenario | What to try |
 | --- | --- |
@@ -69,7 +69,7 @@ Every scene but Terrain is data: a [`SceneLayout`](https://github.com/SMB-M87/Ki
 
 ## Scene files
 
-A scene is also a file a person edits and runs without a build (#502): `kinetra_demo --scene <file>` or `kinetra --scene <file>` plays it, and the launcher's BUILD page lists a person's files under MY SCENES and writes a built-in as one with SAVE AS FILE ([Your own scenes](Scenes), the person's guide). A file with problems does not open a window: the program prints every problem, each with its place in the file as a JSON pointer, and exits with 2.
+A scene is also a file a person edits and runs without a build (#502): `kinetra_demo --scene <file>` or `kinetra --scene <file>` plays it, and the launcher will list a person's files again with the `+` card (#919) ([Your own scenes](Scenes), the person's guide). A file with problems does not open a window: the program prints every problem, each with its place in the file as a JSON pointer, and exits with 2.
 
 ```json
 {

@@ -5,6 +5,7 @@
 
 ## [2026-12-18](Design-2026-12-18)
 
+- [docs(launcher): captures and docs of the shelf of cards (#937 step 6)](2026-12-18-kinetra-lab-978-docs-launcher-captures-and-docs-of-the-shelf-of) · [#978](https://github.com/SMB-M87/Kinetra-Lab/pull/978)
 - [feat(dotio): end the round at the player's death, restarting or waiting (#476 step 1)](2026-12-18-kinetra-lab-977-feat-dotio-end-the-round-at-the-player-s-death-r) · [#977](https://github.com/SMB-M87/Kinetra-Lab/pull/977)
 - [feat(launcher): MY DATA into every lab's settings panel (#937 step 3b)](2026-12-18-kinetra-lab-975-feat-launcher-my-data-into-every-lab-s-settings) · [#975](https://github.com/SMB-M87/Kinetra-Lab/pull/975)
 - [fix(dotio): the large map no longer pauses play](2026-12-18-kinetra-lab-974-fix-dotio-the-large-map-no-longer-pauses-play) · [#974](https://github.com/SMB-M87/Kinetra-Lab/pull/974)
