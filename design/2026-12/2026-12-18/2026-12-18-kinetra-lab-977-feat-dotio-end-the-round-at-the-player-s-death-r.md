@@ -1,0 +1,50 @@
+# feat(dotio): end the round at the player's death, restarting or waiting (#476 step 1)
+
+*Pull request [SMB-M87/Kinetra-Lab#977](https://github.com/SMB-M87/Kinetra-Lab/pull/977), merged 2026-12-18 from `feat/476-step-1-game-over`.*
+
+## What and why
+
+Part of #476: step 1 of the plan in #976, the game over in Dotio's logic (D1, D2, D3 and the logic's part of D6). Nothing is drawn yet and every world still restarts at once, so the program behaves as before.
+
+- `Simulation::end_round(cause, from)` replaces the two `reset()` calls at death (the arrow in `Simulation::update_arrows`, the kamikaze in `Enemy::player_bumped_into_enemy`). It records a `RoundEnd` (new [round.h](labs/dotio/include/dotio/round.h)): the round's `RoundNumbers`, the `DeathCause`, the unit direction toward the hit, a 50-sample health trace, and `invulnerable_used` / `balance_changed` with `counts()`.
+- `AfterDeath::restart` (default) calls `reset()` at once, at the same point of the tick, with no random draw. `AfterDeath::wait` keeps `round_over()` set until `continue_round()`, which calls `reset()`.
+- The dying ticks (`wait`): `MovePlayer` and `ShootBolt` skip the player, arrows do no damage, kamikazes do not bump, bolts still in flight kill but earn nothing, and `survival_seconds()` stops. Enemies, arrows, bolts and crates keep running.
+- `Simulation::finish_tick(invulnerable)`, called from `ClampPlayer`, counts the tick, takes a health sample every sixth tick (10 a second) and notes INVULNERABLE and a balance that is not its preset.
+
+## Decisions
+
+| Decision | Choice | Why |
+| --- | --- | --- |
+| Names | `AfterDeath { restart, wait }`, `DeathCause { arrow, kamikaze }`, `RoundEnd`, `end_round()`, `round_over()` (a `const RoundEnd *`, null while playing), `last_round()`, `continue_round()` | `last_round()` also keeps the round in `restart`, for the bench or a later statistic, at no cost |
+| Kills | Bolt kills only (contact kills and kamikazes are not kills) | The same kills that raise `Player::kills` today, without its cap of 101 |
+| Highest bolt speed | `|velocity|` of every bolt added in the round, in legacy pixels per update | The HUD shows a bar, not a number. Every bolt is the player's |
+| Health trace | 49 samples from the ring plus the death sample at 0. A shorter round is padded at the front with 1 | A round starts at full health |
+| Balance check | `settings() != preset` or `enemy_tuning() != {}` in any tick, and at the death | A change made and undone within a round still marks it |
+| Inert player's crates | Not stopped: a crate can still push the dead player | Rare, and only in `wait`. Step 2b can freeze it if the picture needs it |
+
+## Verification
+
+- T3, before the first logic commit: `a seeded run with deaths reproduces its recorded characterization in the restart mode` pins a 180 s Hard run with PASSING, 16 deaths, recorded on `main` (6457196). It passes unchanged after the logic commits, as do the fingerprint, the characterization and the metamorphic suite.
+- T1, T2, T4, T5: new [round_tests.cpp](labs/dotio/tests/round_tests.cpp) in `kinetra_dotio_tests`. T2 uses arrows and kamikazes from four sides.
+- T6: `ctest --preset dev-fast` on the full `dev` build: 1506/1506 passed. This covers the bench adapter, Evo's teacher and the captures' logic. `_bench_smoke`, `_cornered_smoke` and `_inspector_trace` were run too.
+- `ctest --preset graphics -R 'kinetra_dotio_graphics|capture'`: 84/84 passed (the Dotio presentation suite, the capture suites and the capture smoke)
+- clang-format 23.1.5 `--dry-run --Werror` on the changed files, `tidy_changed.py --base origin/main` (7 clean), `check_math.py`, `check_docs.py`, `check_copies.py`: clean.
+
+## Review notes
+
+- `Projectiles::update_arrows` now returns the lethal arrow's velocity (`std::optional<Vec2>`) and takes `inert`. `update_bolts` takes `inert` and returns its kills. On a lethal bolt, `victim->is_active = false` moved ahead of the rewards, which do not read it.
+- The tests are in a new file rather than in `dotio_tests.cpp` (the plan's "Where"): it is the same target, and that file has 2,700 lines.
+
+### For the next worker
+
+- Step 2b must call `simulation().set_after_death(AfterDeath::wait)` in `dotio::create_session`. Nothing sets it yet. After the screen, call `continue_round()`.
+- While `round_over()` is set, GameTick still runs the world. Only the player is inert, so the slow-down (D4) is what stops the picture.
+- `stream_enemies()` with small halves walls in a hand-made arena from the seed's terrain. `round_tests.cpp` reopens it (`survive()`).
+
+Sessions: [worker](https://claude.ai/code/session_01PNJvEnwFtS5asZ3pRGQo6N) · [manager](https://claude.ai/code/session_01PNJvEn7gRvZdbmDPNQoUMQ)
+
+Effort: 50.4k tokens written (≈ 77 pages) · 16.4M read · $5.44 at 2026-12 prices, 04:45 UTC
+<!-- kinetra-usage {"kind":"post","session":"session_01PNJvEnwFtS5asZ3pRGQo6N","role":"worker","written":50360,"read":16418372,"usd":5.43797396,"at":"2026-12-18T04:45:30Z"} -->
+
+---
+_Generated by [Claude Code](https://claude.ai/code)_
