@@ -27,6 +27,8 @@
 - [fix(ci): install PyYAML in the coverage entry, where ctest runs the workflow tests](2026-12-18-kinetra-lab-1028-fix-ci-install-pyyaml-in-the-coverage-entry-wher) · [#1028](https://github.com/SMB-M87/Kinetra-Lab/pull/1028)
 - [test(labs): rename the doctest names with ';' so ctest runs them](2026-12-18-kinetra-lab-1025-test-labs-rename-the-doctest-names-with-so-ctest) · [#1025](https://github.com/SMB-M87/Kinetra-Lab/pull/1025)
 - [feat(ci): the watch of main covers every job, as "CI red on main"](2026-12-18-kinetra-lab-1021-feat-ci-the-watch-of-main-covers-every-job-as-ci) · [#1021](https://github.com/SMB-M87/Kinetra-Lab/pull/1021)
+- [ci(site): the root shows main's newest merge](2026-12-18-kinetra-lab-1019-ci-site-the-root-shows-main-s-newest-merge) · [#1019](https://github.com/SMB-M87/Kinetra-Lab/pull/1019)
+- [feat(dotio): the seed on the end screen, the same maze again (part 1 of #477)](2026-12-18-kinetra-lab-1018-feat-dotio-the-seed-on-the-end-screen-the-same-m) · [#1018](https://github.com/SMB-M87/Kinetra-Lab/pull/1018)
 - [ci(site): publish the Pages site once per merge, after its CI run](2026-12-18-kinetra-lab-1016-ci-site-publish-the-pages-site-once-per-merge-af) · [#1016](https://github.com/SMB-M87/Kinetra-Lab/pull/1016)
 - [ci(windows): the GCC entry (UCRT64) back in every pull request's gate](2026-12-18-kinetra-lab-1014-ci-windows-the-gcc-entry-ucrt64-back-in-every-pu) · [#1014](https://github.com/SMB-M87/Kinetra-Lab/pull/1014)
 - [ci: prune branches that hold no commits, weekly](2026-12-18-kinetra-lab-1011-ci-prune-branches-that-hold-no-commits-weekly) · [#1011](https://github.com/SMB-M87/Kinetra-Lab/pull/1011)
