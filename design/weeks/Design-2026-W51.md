@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-18](Design-2026-12-18)
+
+- [feat(launcher): every lab's preview for the card overlay (#937 step 5, Lab)](2026-12-18-kinetra-lab-969-feat-launcher-every-lab-s-preview-for-the-card-o) · [#969](https://github.com/SMB-M87/Kinetra-Lab/pull/969)
+
 ## [2026-12-17](Design-2026-12-17)
 
 - [fix(ci): Labeler startup_failure (#967)](2026-12-17-kinetra-lab-968-fix-ci-labeler-startup-failure-967) · [#968](https://github.com/SMB-M87/Kinetra-Lab/pull/968)
