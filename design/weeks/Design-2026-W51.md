@@ -5,6 +5,7 @@
 
 ## [2026-12-18](Design-2026-12-18)
 
+- [feat(launcher): MY DATA into every lab's settings panel (#937 step 3b)](2026-12-18-kinetra-lab-975-feat-launcher-my-data-into-every-lab-s-settings) · [#975](https://github.com/SMB-M87/Kinetra-Lab/pull/975)
 - [fix(dotio): the large map no longer pauses play](2026-12-18-kinetra-lab-974-fix-dotio-the-large-map-no-longer-pauses-play) · [#974](https://github.com/SMB-M87/Kinetra-Lab/pull/974)
 - [feat(storage): budgets for large entries, Evo's saves in the run's store (#475 step 6)](2026-12-18-kinetra-lab-972-feat-storage-budgets-for-large-entries-evo-s-sav) · [#972](https://github.com/SMB-M87/Kinetra-Lab/pull/972)
 - [feat(launcher): scenes on the web through IMPORT (#502 step 6)](2026-12-18-kinetra-lab-971-feat-launcher-scenes-on-the-web-through-import-5) · [#971](https://github.com/SMB-M87/Kinetra-Lab/pull/971)
