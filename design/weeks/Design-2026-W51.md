@@ -24,6 +24,7 @@
 - [feat(launcher): scenes on the web through IMPORT (#502 step 6)](2026-12-18-kinetra-lab-971-feat-launcher-scenes-on-the-web-through-import-5) · [#971](https://github.com/SMB-M87/Kinetra-Lab/pull/971)
 - [feat(launcher): every lab's preview for the card overlay (#937 step 5, Lab)](2026-12-18-kinetra-lab-969-feat-launcher-every-lab-s-preview-for-the-card-o) · [#969](https://github.com/SMB-M87/Kinetra-Lab/pull/969)
 - [Launcher as cards: plan and mockups (#937)](2026-12-18-kinetra-lab-950-launcher-as-cards-plan-and-mockups-937) · [#950](https://github.com/SMB-M87/Kinetra-Lab/pull/950)
+- [Evo: the founder's name is drawn from the seed](2026-12-18-kinetra-lab-1061-evo-the-founder-s-name-is-drawn-from-the-seed) · [#1061](https://github.com/SMB-M87/Kinetra-Lab/pull/1061)
 - [fix(dotio): block the settings panel under the end screen, add LAUNCHER](2026-12-18-kinetra-lab-1060-fix-dotio-block-the-settings-panel-under-the-end) · [#1060](https://github.com/SMB-M87/Kinetra-Lab/pull/1060)
 - [docs: link Kinetra's wiki pages and move Kinetra to main's head](2026-12-18-kinetra-lab-1059-docs-link-kinetra-s-wiki-pages-and-move-kinetra) · [#1059](https://github.com/SMB-M87/Kinetra-Lab/pull/1059)
 - [chore(kinetra): move the pointer to the web canvas fit](2026-12-18-kinetra-lab-1051-chore-kinetra-move-the-pointer-to-the-web-canvas) · [#1051](https://github.com/SMB-M87/Kinetra-Lab/pull/1051)
