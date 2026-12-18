@@ -25,6 +25,7 @@
 - [feat(launcher): every lab's preview for the card overlay (#937 step 5, Lab)](2026-12-18-kinetra-lab-969-feat-launcher-every-lab-s-preview-for-the-card-o) · [#969](https://github.com/SMB-M87/Kinetra-Lab/pull/969)
 - [Launcher as cards: plan and mockups (#937)](2026-12-18-kinetra-lab-950-launcher-as-cards-plan-and-mockups-937) · [#950](https://github.com/SMB-M87/Kinetra-Lab/pull/950)
 - [chore(kinetra): move the pointer to the web canvas fit](2026-12-18-kinetra-lab-1051-chore-kinetra-move-the-pointer-to-the-web-canvas) · [#1051](https://github.com/SMB-M87/Kinetra-Lab/pull/1051)
+- [feat(evo): night and day with the hunters for one line](2026-12-18-kinetra-lab-1049-feat-evo-night-and-day-with-the-hunters-for-one) · [#1049](https://github.com/SMB-M87/Kinetra-Lab/pull/1049)
 - [feat(labs): the VOLUME row below SOUND in every lab's settings panel](2026-12-18-kinetra-lab-1047-feat-labs-the-volume-row-below-sound-in-every-la) · [#1047](https://github.com/SMB-M87/Kinetra-Lab/pull/1047)
 - [feat(control): the labs under the agent channel, with --control-port and headless Demo and Dotio](2026-12-18-kinetra-lab-1046-feat-control-the-labs-under-the-agent-channel-wi) · [#1046](https://github.com/SMB-M87/Kinetra-Lab/pull/1046)
 - [feat(labs): ids on every debug row, recorded swaps and the run log in windowed sessions (#424, step 3b)](2026-12-18-kinetra-lab-1040-feat-labs-ids-on-every-debug-row-recorded-swaps) · [#1040](https://github.com/SMB-M87/Kinetra-Lab/pull/1040)
