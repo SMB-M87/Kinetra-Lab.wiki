@@ -107,10 +107,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (487)</summary>
+<summary><b>Design documents</b> (488)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (370)
+- [December 2026](Design-2026-12) (371)
 - [November 2026](Design-2026-11) (117)
 
 </details>

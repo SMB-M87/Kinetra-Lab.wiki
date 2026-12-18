@@ -5,6 +5,7 @@
 
 ## [2026-12-18](Design-2026-12-18)
 
+- [feat(launcher): scenes on the web through IMPORT (#502 step 6)](2026-12-18-kinetra-lab-971-feat-launcher-scenes-on-the-web-through-import-5) · [#971](https://github.com/SMB-M87/Kinetra-Lab/pull/971)
 - [feat(launcher): every lab's preview for the card overlay (#937 step 5, Lab)](2026-12-18-kinetra-lab-969-feat-launcher-every-lab-s-preview-for-the-card-o) · [#969](https://github.com/SMB-M87/Kinetra-Lab/pull/969)
 
 ## [2026-12-17](Design-2026-12-17)
