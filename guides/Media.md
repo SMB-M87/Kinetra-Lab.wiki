@@ -3,7 +3,7 @@
 
 *Published from [`docs/media/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/docs/media/README.md). Edit it there: this page is rewritten after every merge to `main`.*
 
-The project's README shows real application captures. `kinetra_capture` renders the Demo, Dotio, i4sim, launcher and shared UI captures, plus the tour video, from offscreen sessions with a fixed seed and scripted input. Evo records its own clips. [Lab gallery](Project-overview#the-labs) · [Capture tool](Tools-capture) · [Kinetra media guide](https://github.com/SMB-M87/Kinetra/wiki/Media)
+The project's README shows real application captures. `kinetra_capture` renders the Demo, Dotio, i4sim, launcher and shared UI captures, plus the tour video, from offscreen sessions with a fixed seed and scripted input. Evo records its own clips. [Lab gallery](Project-overview#the-labs) · [Capture tool](Tools-capture) · [Kinetra media guide](https://github.com/SMB-M87/Kinetra/wiki/Engine-media)
 
 ## Table of contents
 
@@ -59,7 +59,7 @@ The project's README shows real application captures. `kinetra_capture` renders 
 
 The launcher's card stills come only from `tools/capture/capture_stills.sh`, not from these scenes (the `*-preview` scenes that once fed the launcher are gone since #937); a change to a lab's look also makes them stale. The scene file of `--scene` is on no card and has no still. If the requested scenes include `launcher` or `ui-launcher`, the capture script rebuilds the capture tool first, so those scenes show the stills as they are now.
 
-Captures are refreshed only when the user asks ([Lab's rule](Agent-guide#documentation-in-lab)), not by every change that alters what they show. A [version](Releases#making-a-version) is such a moment: its second step refreshes what the changes since the version before made stale. Then refresh the captures of every row the change touches and commit no other: a refresh on another machine can change a few pixels of a GIF without a reason, through another Mesa or ffmpeg. The shared-UI GIFs of Kinetra's README have their own [table](https://github.com/SMB-M87/Kinetra/wiki/Media#which-gifs-a-change-makes-stale).
+Captures are refreshed only when the user asks ([Lab's rule](Agent-guide#documentation-in-lab)), not by every change that alters what they show. A [version](Releases#making-a-version) is such a moment: its second step refreshes what the changes since the version before made stale. Then refresh the captures of every row the change touches and commit no other: a refresh on another machine can change a few pixels of a GIF without a reason, through another Mesa or ffmpeg. The shared-UI GIFs of Kinetra's README have their own [table](https://github.com/SMB-M87/Kinetra/wiki/Engine-media#which-gifs-a-change-makes-stale).
 
 | A change to | Makes stale |
 | --- | --- |

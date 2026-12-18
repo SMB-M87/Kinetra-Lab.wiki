@@ -75,7 +75,7 @@ flowchart LR
 
 ## The web page
 
-The same launcher runs in a browser tab, with nothing to install: [smb-m87.github.io/Kinetra-Lab](https://smb-m87.github.io/Kinetra-Lab/) (SMB-M87/Kinetra-Lab#483). The `web` CMake preset builds `kinetra` with Emscripten into `kinetra.html`, `kinetra.js` and `kinetra.wasm`, through Kinetra's `kinetra_web_executable()` ([runtime](https://github.com/SMB-M87/Kinetra/wiki/Runtime)); the i4sim blueprints are embedded in the page at `/i4sim-blueprints`. `package_web.sh` makes the site of a build:
+The same launcher runs in a browser tab, with nothing to install: [smb-m87.github.io/Kinetra-Lab](https://smb-m87.github.io/Kinetra-Lab/) (SMB-M87/Kinetra-Lab#483). The `web` CMake preset builds `kinetra` with Emscripten into `kinetra.html`, `kinetra.js` and `kinetra.wasm`, through Kinetra's `kinetra_web_executable()` ([runtime](https://github.com/SMB-M87/Kinetra/wiki/Engine-runtime-module)); the i4sim blueprints are embedded in the page at `/i4sim-blueprints`. `package_web.sh` makes the site of a build:
 
 | File | What it is |
 | --- | --- |

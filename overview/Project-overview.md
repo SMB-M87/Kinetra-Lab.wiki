@@ -123,7 +123,7 @@ The capture tool renders the Demo, Dotio and i4sim clips, the tour and the share
 
 Every test, the golden fingerprints included, passes with the same recorded values on each tested Linux and in both of CI's Windows entries, GCC with libstdc++ and Clang with libc++ ([Windows tests](Windows#tests)).
 
-Repository layout (every module follows the [directory layout](https://github.com/SMB-M87/Kinetra/wiki/Conventions#directory-layout)):
+Repository layout (every module follows the [directory layout](https://github.com/SMB-M87/Kinetra/wiki/Work-conventions#directory-layout)):
 
 ```text
 Kinetra-Lab/
@@ -183,7 +183,7 @@ ctest --test-dir build --output-on-failure
 ./build/kinetra_evo --seed 1
 ```
 
-`cmake --workflow --preset dev` is a local Debug build and test run, and `tools/build.sh` builds and tests Kinetra and Lab together. The other presets, CI's gate on Ubuntu and on Windows with GCC and Clang, and the smoke runs are in [Verification in Lab](Agent-guide#verification-in-lab) · [CI](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.github/workflows/ci.yml) · [Windows CI](Windows#continuous-integration) · [Presets](https://github.com/SMB-M87/Kinetra/wiki/Development#presets).
+`cmake --workflow --preset dev` is a local Debug build and test run, and `tools/build.sh` builds and tests Kinetra and Lab together. The other presets, CI's gate on Ubuntu and on Windows with GCC and Clang, and the smoke runs are in [Verification in Lab](Agent-guide#verification-in-lab) · [CI](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.github/workflows/ci.yml) · [Windows CI](Windows#continuous-integration) · [Presets](https://github.com/SMB-M87/Kinetra/wiki/Work-development#presets).
 
 In every lab, Ctrl or the SETTINGS button opens the shared settings panel and pauses the run ([its rows](Launcher-overlays#settings-policy)). The full controls are in the [Demo](Demo#controls), [Dotio](Dotio#controls), [i4sim](I4sim#controls) and [Evo](Evo#controls) guides.
 
@@ -245,7 +245,7 @@ i4sim blueprints are copied next to each executable that opens them; see [i4sim 
 
 The [documentation index](Home) links system dependencies, application ownership and session/overlay interactions. Usage and controls live alongside each lab.
 
-Changes follow the shared [development workflow](https://github.com/SMB-M87/Kinetra/wiki/Workflow): the implementing session plans the affected scenarios, adds and runs regression tests, and reviews the final diff before pushing. A change with a design choice starts with a plan in its pull request ([template](https://github.com/SMB-M87/Kinetra/wiki/Workflow#the-pull-request-description)). Each change is verified at the level its impact requires. All documentation can be read in the [wiki](https://github.com/SMB-M87/Kinetra-Lab/wiki), published from this repository after each merge to `main`. [AGENTS.md](https://github.com/SMB-M87/Kinetra-Lab/blob/main/AGENTS.md) holds Lab's rules for agents and the [agent guide](Agent-guide) their detail; the [issues](https://github.com/SMB-M87/Kinetra-Lab/issues) hold the planned work, by label `now`, `next`, `later` and `idea`.
+Changes follow the shared [development workflow](https://github.com/SMB-M87/Kinetra/wiki/Work-workflow): the implementing session plans the affected scenarios, adds and runs regression tests, and reviews the final diff before pushing. A change with a design choice starts with a plan in its pull request ([template](https://github.com/SMB-M87/Kinetra/wiki/Work-workflow#the-pull-request-description)). Each change is verified at the level its impact requires. All documentation can be read in the [wiki](https://github.com/SMB-M87/Kinetra-Lab/wiki), published from this repository after each merge to `main`. [AGENTS.md](https://github.com/SMB-M87/Kinetra-Lab/blob/main/AGENTS.md) holds Lab's rules for agents and the [agent guide](Agent-guide) their detail; the [issues](https://github.com/SMB-M87/Kinetra-Lab/issues) hold the planned work, by label `now`, `next`, `later` and `idea`.
 
 ## License
 

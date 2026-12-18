@@ -27,7 +27,7 @@ It is the harness of the optimization track ([#243](https://github.com/SMB-M87/K
 - [Tests](#tests)
 - [Open points](#open-points)
 
-[i4sim's experiments](I4sim-tests#experiments) · [Dotio's experiments](Dotio-tests#experiments) · [Demo's experiments](Demo-tests#experiments) · [Kinetra's runner](https://github.com/SMB-M87/Kinetra/wiki/Experiment) · [Design](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-12-03-optimization-test-foundation#the-statistical-harness)
+[i4sim's experiments](I4sim-tests#experiments) · [Dotio's experiments](Dotio-tests#experiments) · [Demo's experiments](Demo-tests#experiments) · [Kinetra's runner](https://github.com/SMB-M87/Kinetra/wiki/Engine-experiment) · [Design](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-12-03-optimization-test-foundation#the-statistical-harness)
 
 ## Purpose and scope
 

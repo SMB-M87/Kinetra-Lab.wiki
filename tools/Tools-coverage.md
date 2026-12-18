@@ -13,7 +13,7 @@
 - [Changing this tool](#changing-this-tool)
 - [Tests](#tests)
 
-[Agent rules](Agent-guide#verification-in-lab) · [CI](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.github/workflows/ci.yml) · [Kinetra's test kinds](https://github.com/SMB-M87/Kinetra/wiki/Testing#test-kinds)
+[Agent rules](Agent-guide#verification-in-lab) · [CI](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.github/workflows/ci.yml) · [Kinetra's test kinds](https://github.com/SMB-M87/Kinetra/wiki/Tools-testing#test-kinds)
 
 ## Use
 
