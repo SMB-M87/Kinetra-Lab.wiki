@@ -25,6 +25,7 @@
 - [feat(launcher): every lab's preview for the card overlay (#937 step 5, Lab)](2026-12-18-kinetra-lab-969-feat-launcher-every-lab-s-preview-for-the-card-o) · [#969](https://github.com/SMB-M87/Kinetra-Lab/pull/969)
 - [Launcher as cards: plan and mockups (#937)](2026-12-18-kinetra-lab-950-launcher-as-cards-plan-and-mockups-937) · [#950](https://github.com/SMB-M87/Kinetra-Lab/pull/950)
 - [fix(ci): install PyYAML in the coverage entry, where ctest runs the workflow tests](2026-12-18-kinetra-lab-1028-fix-ci-install-pyyaml-in-the-coverage-entry-wher) · [#1028](https://github.com/SMB-M87/Kinetra-Lab/pull/1028)
+- [test(labs): rename the doctest names with ';' so ctest runs them](2026-12-18-kinetra-lab-1025-test-labs-rename-the-doctest-names-with-so-ctest) · [#1025](https://github.com/SMB-M87/Kinetra-Lab/pull/1025)
 - [feat(ci): the watch of main covers every job, as "CI red on main"](2026-12-18-kinetra-lab-1021-feat-ci-the-watch-of-main-covers-every-job-as-ci) · [#1021](https://github.com/SMB-M87/Kinetra-Lab/pull/1021)
 - [ci(site): publish the Pages site once per merge, after its CI run](2026-12-18-kinetra-lab-1016-ci-site-publish-the-pages-site-once-per-merge-af) · [#1016](https://github.com/SMB-M87/Kinetra-Lab/pull/1016)
 - [ci(windows): the GCC entry (UCRT64) back in every pull request's gate](2026-12-18-kinetra-lab-1014-ci-windows-the-gcc-entry-ucrt64-back-in-every-pu) · [#1014](https://github.com/SMB-M87/Kinetra-Lab/pull/1014)
