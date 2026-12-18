@@ -24,6 +24,7 @@
 - [feat(launcher): scenes on the web through IMPORT (#502 step 6)](2026-12-18-kinetra-lab-971-feat-launcher-scenes-on-the-web-through-import-5) · [#971](https://github.com/SMB-M87/Kinetra-Lab/pull/971)
 - [feat(launcher): every lab's preview for the card overlay (#937 step 5, Lab)](2026-12-18-kinetra-lab-969-feat-launcher-every-lab-s-preview-for-the-card-o) · [#969](https://github.com/SMB-M87/Kinetra-Lab/pull/969)
 - [Launcher as cards: plan and mockups (#937)](2026-12-18-kinetra-lab-950-launcher-as-cards-plan-and-mockups-937) · [#950](https://github.com/SMB-M87/Kinetra-Lab/pull/950)
+- [ci(site): publish the Pages site once per merge, after its CI run](2026-12-18-kinetra-lab-1016-ci-site-publish-the-pages-site-once-per-merge-af) · [#1016](https://github.com/SMB-M87/Kinetra-Lab/pull/1016)
 - [ci: prune branches that hold no commits, weekly](2026-12-18-kinetra-lab-1011-ci-prune-branches-that-hold-no-commits-weekly) · [#1011](https://github.com/SMB-M87/Kinetra-Lab/pull/1011)
 - [feat(labs): a run log by level and category in every lab (#402)](2026-12-18-kinetra-lab-1010-feat-labs-a-run-log-by-level-and-category-in-eve) · [#1010](https://github.com/SMB-M87/Kinetra-Lab/pull/1010)
 - [feat(dotio): the record on the end screen (#476 step 3)](2026-12-18-kinetra-lab-1008-feat-dotio-the-record-on-the-end-screen-476-step) · [#1008](https://github.com/SMB-M87/Kinetra-Lab/pull/1008)
