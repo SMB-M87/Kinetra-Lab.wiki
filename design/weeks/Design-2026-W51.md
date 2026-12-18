@@ -6,6 +6,7 @@
 ## [2026-12-18](Design-2026-12-18)
 
 - [fix(launcher): reserve the PNG test tokens so g++ 16 UCRT64 builds again](2026-12-18-kinetra-lab-988-fix-launcher-reserve-the-png-test-tokens-so-g-16) · [#988](https://github.com/SMB-M87/Kinetra-Lab/pull/988)
+- [Evo redesign: three proposals with mockups (#945)](2026-12-18-kinetra-lab-985-evo-redesign-three-proposals-with-mockups-945) · [#985](https://github.com/SMB-M87/Kinetra-Lab/pull/985)
 - [feat(dotio): pick a difficulty and play, a fourth LEGENDARY, no balance files](2026-12-18-kinetra-lab-984-feat-dotio-pick-a-difficulty-and-play-a-fourth-l) · [#984](https://github.com/SMB-M87/Kinetra-Lab/pull/984)
 - [feat(dotio): HUD places, minimize and opacity, kept in dotio/hud.json (#943 step 2)](2026-12-18-kinetra-lab-982-feat-dotio-hud-places-minimize-and-opacity-kept) · [#982](https://github.com/SMB-M87/Kinetra-Lab/pull/982)
 - [docs(launcher): captures and docs of the shelf of cards (#937 step 6)](2026-12-18-kinetra-lab-978-docs-launcher-captures-and-docs-of-the-shelf-of) · [#978](https://github.com/SMB-M87/Kinetra-Lab/pull/978)

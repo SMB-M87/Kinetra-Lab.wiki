@@ -11,7 +11,7 @@
 </details>
 
 <details open>
-<summary><b>Labs</b> (23)</summary>
+<summary><b>Labs</b> (24)</summary>
 
 - [Labs](Labs)
 - [Demo](Demo)
@@ -28,6 +28,7 @@
 - [Evo cards](Evo-docs-cards)
 - [Evo: habitats](Evo-docs-habitats)
 - [Evo: minds](Evo-docs-minds)
+- [Evo redesign: one line, from a creature to a village](Evo-docs-redesign)
 - [Evo: schools and duels](Evo-docs-schools-and-duels)
 - [Evo: settling](Evo-docs-settling)
 - [UI study: what works in the other labs](Evo-docs-ui-study)
@@ -107,10 +108,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (497)</summary>
+<summary><b>Design documents</b> (498)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (380)
+- [December 2026](Design-2026-12) (381)
 - [November 2026](Design-2026-11) (117)
 
 </details>
