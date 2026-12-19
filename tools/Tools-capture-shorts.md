@@ -1,7 +1,7 @@
-<!-- wiki_publish: wiki:Tools-capture-shorts.md -->
+<!-- wiki_publish: wiki:tools/Tools-capture-shorts.md -->
 # Shorts
 
-*Published from [`Tools-capture-shorts.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Tools-capture-shorts.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
+*Published from [`tools/Tools-capture-shorts.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/tools/Tools-capture-shorts.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Vertical videos of 20 to 60 seconds for X and YouTube Shorts, one idea each, told by Kinetra in the first person, that bring viewers to the repository and its release.
 

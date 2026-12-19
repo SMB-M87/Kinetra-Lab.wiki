@@ -1,7 +1,7 @@
-<!-- wiki_publish: wiki:Tools-progress.md -->
+<!-- wiki_publish: wiki:tools/Tools-progress.md -->
 # Progress page
 
-*Published from [`Tools-progress.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Tools-progress.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
+*Published from [`tools/Tools-progress.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/tools/Tools-progress.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 `build_page.py` writes the progress page: what merged in Kinetra-Lab and Kinetra since the last version, the newest clips of `docs/media/`, and one line per earlier version. The [Site workflow](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.github/workflows/site.yml) publishes it after CI's run of every push to `main` at [smb-m87.github.io/Kinetra-Lab/progress/](https://smb-m87.github.io/Kinetra-Lab/progress/), next to the [web page](Tools-release#the-web-page) of the launcher at the root, which shows [`main`'s newest merge](#the-root-shows-main) (SMB-M87/Kinetra-Lab#503, #1013), and `main`'s [coverage report](Tools-coverage) at `/coverage/` (SMB-M87/Kinetra-Lab#530).
 

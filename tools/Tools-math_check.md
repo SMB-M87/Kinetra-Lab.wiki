@@ -1,9 +1,9 @@
-<!-- wiki_publish: wiki:Tools-math_check.md -->
+<!-- wiki_publish: wiki:tools/Tools-math_check.md -->
 # Mathematics check
 
-*Published from [`Tools-math_check.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Tools-math_check.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
+*Published from [`tools/Tools-math_check.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/tools/Tools-math_check.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
-`check_math.py` keeps mathematics out of Lab's applications. Geometry, interpolation, random draws and raster functions exist once, in Kinetra ([Lab's scope](Agent-guide#scope)); the script fails a pull request that adds a case to `labs/*/src` or `labs/*/include`. The cases from before the check stand in [allowlist.txt](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/math_check/allowlist.txt), which empties as the [refactor program](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-11-30-refactor-program) moves them to Kinetra.
+`check_math.py` keeps mathematics out of Lab's applications. Geometry, interpolation, random draws and raster functions exist once, in Kinetra ([Lab's scope](Work-agent-guide#scope)); the script fails a pull request that adds a case to `labs/*/src` or `labs/*/include`. The cases from before the check stand in [allowlist.txt](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/math_check/allowlist.txt), which empties as the [refactor program](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-11-30-refactor-program) moves them to Kinetra.
 
 ## Table of contents
 
@@ -16,7 +16,7 @@
 - [Tests](#tests)
 - [Open points](#open-points)
 
-[Agent rules](Agent-guide#scope) · [Kinetra's math](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/math.h) · [Design](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-11-30-refactor-program#the-program)
+[Agent rules](Work-agent-guide#scope) · [Kinetra's math](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/math.h) · [Design](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-11-30-refactor-program#the-program)
 
 ## Use
 
@@ -78,7 +78,7 @@ The script compares counts, not line numbers, so editing a file around a case ch
 
 ## Where it runs
 
-CI's `changes` job runs `check_math.py --base <merge base>` on every pull request and on every push to `main`, also on a pull request whose build is skipped; a failure fails the required `checks` job. The script and the allowlist are the pull request's own, so a change to either is part of its diff and its review. Locally, run it after changing an application's sources ([Verification in Lab](Agent-guide#verification-in-lab)); the tool's CTest case also runs it on the tree.
+CI's `changes` job runs `check_math.py --base <merge base>` on every pull request and on every push to `main`, also on a pull request whose build is skipped; a failure fails the required `checks` job. The script and the allowlist are the pull request's own, so a change to either is part of its diff and its review. Locally, run it after changing an application's sources ([Verification in Lab](Work-agent-guide#verification-in-lab)); the tool's CTest case also runs it on the tree.
 
 ## Changing this tool
 

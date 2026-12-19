@@ -1,9 +1,9 @@
-<!-- wiki_publish: wiki:Tools-evo_observe.md -->
+<!-- wiki_publish: wiki:tools/Tools-evo_observe.md -->
 # Observing Evo on many seeds
 
-*Published from [`Tools-evo_observe.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Tools-evo_observe.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
+*Published from [`tools/Tools-evo_observe.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/tools/Tools-evo_observe.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
-`observe_seeds.py` runs [Evo](Evo) without a window on many seeds at once, each [observed](Evo-reference#observed-runs) with `--observe`, and sums up how each tribe fared ([issue 634](https://github.com/SMB-M87/Kinetra-Lab/issues/634)). A run on many seeds is how a claim about Evo is measured ([Evo's own rules](Agent-guide#evos-own-rules)); this script does the bookkeeping.
+`observe_seeds.py` runs [Evo](Evo) without a window on many seeds at once, each [observed](Evo-reference#observed-runs) with `--observe`, and sums up how each tribe fared ([issue 634](https://github.com/SMB-M87/Kinetra-Lab/issues/634)). A run on many seeds is how a claim about Evo is measured ([Evo's own rules](Work-agent-guide#evos-own-rules)); this script does the bookkeeping.
 
 [Evo](Evo) · [Evo's reference](Evo-reference#observed-runs) · [Experiment harness](Tools-bench) · [Documentation index](Home)
 
@@ -116,7 +116,7 @@ Exit codes as `observe_seeds.py`: 0 every run done, 1 a run failed or ran out of
 
 ## The pace of one line
 
-`pace.py` reads the seeds `observe_seeds.py` wrote for a world founded by one grazer (`--one-founder`) and prints, per seed, the simulated second and the generation at which the line reached each step of Evo's ladder that today's world has ([redesign](Evo-docs-redesign#first-buildable-step), [issue 945](https://github.com/SMB-M87/Kinetra-Lab/issues/945)), the grazers living at minutes 1, 4 and 10, and how the run ended; then per step on how many seeds it came, with the median and range of its second and generation, and how many seeds saw FIRE before the first night (`--night`, 240 s) and HUT within `--deadline` (600 s). It runs nothing and uses the standard library only.
+`pace.py` reads the seeds `observe_seeds.py` wrote for a world founded by one grazer (`--one-founder`) and prints, per seed, the simulated second and the generation at which the line reached each step of Evo's ladder that today's world has ([redesign](Evo-redesign#first-buildable-step), [issue 945](https://github.com/SMB-M87/Kinetra-Lab/issues/945)), the grazers living at minutes 1, 4 and 10, and how the run ended; then per step on how many seeds it came, with the median and range of its second and generation, and how many seeds saw FIRE before the first night (`--night`, 240 s) and HUT within `--deadline` (600 s). It runs nothing and uses the standard library only.
 
 ```sh
 tools/evo_observe/observe_seeds.py --seeds 1-10 --seconds 600 --output /tmp/pace -- --graduates --settle --one-founder

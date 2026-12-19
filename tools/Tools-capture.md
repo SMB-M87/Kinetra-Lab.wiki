@@ -1,7 +1,7 @@
-<!-- wiki_publish: wiki:Tools-capture.md -->
+<!-- wiki_publish: wiki:tools/Tools-capture.md -->
 # Media capture
 
-*Published from [`Tools-capture.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Tools-capture.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
+*Published from [`tools/Tools-capture.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/tools/Tools-capture.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 `kinetra_capture` renders the Demo, Dotio and i4sim screenshots and clips from real sessions offscreen with a fixed seed and scripted input. It also renders the launcher's pages and stills, Evo's among them, the shared UI GIFs in Kinetra's README and the tour video of the launcher and its four labs. Evo records its own clips. The media guides list which captures to refresh on request. [Lab media guide](Media) · [Kinetra media guide](https://github.com/SMB-M87/Kinetra/wiki/Engine-media)
 

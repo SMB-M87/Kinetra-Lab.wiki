@@ -1,7 +1,7 @@
-<!-- wiki_publish: wiki:Tools-release.md -->
+<!-- wiki_publish: wiki:tools/Tools-release.md -->
 # Windows release and web page
 
-*Published from [`Tools-release.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Tools-release.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
+*Published from [`tools/Tools-release.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/tools/Tools-release.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 `package_windows.sh` turns a Windows cross build into `Kinetra-Lab-windows-x64.zip`, which runs without installing anything; `needs_build.sh` tells the workflow when a merge cannot change that zip, and tells [CI](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.github/workflows/ci.yml) when a pull request cannot change the build. The [release workflow](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.github/workflows/release.yml) publishes the zip with every version as a GitHub Release asset, so someone who wants to try Kinetra-Lab needs no compiler, dependencies or Git. A [version](#versions) is a tag whose release holds that zip, the video of the same commit and a text on what it adds, and nothing else is released; `release_text.sh` makes that text from the version's page in `docs/releases`. `package_web.sh` turns a web build into the site that GitHub Pages serves with every version: [the web page](#the-web-page).
 
@@ -16,7 +16,7 @@
 - [Build the zip locally](#build-the-zip-locally)
 - [Changing this tool](#changing-this-tool)
 
-[Windows](Windows) · [Project overview](Project-overview) · [Documentation index](Home)
+[Windows](Shared-windows) · [Project overview](Project-overview) · [Documentation index](Home)
 
 ## Download
 
@@ -47,7 +47,7 @@ Kinetra-Lab-windows-x64/
 └── README.txt             # how to start, and the commit it was built from
 ```
 
-The standalone lab executables (`kinetra_demo.exe`, `kinetra_dotio.exe`, `kinetra_i4sim.exe`, `kinetra_evo.exe`) are still built and checked by the workflow, but stay out of the zip: the launcher starts every lab ([issue 934](https://github.com/SMB-M87/Kinetra-Lab/issues/934)). The executables link the GCC runtime statically ([toolchain](Windows#how-it-works)), so they import only Windows system libraries and `SDL2.dll`. The workflow checks that list before packaging.
+The standalone lab executables (`kinetra_demo.exe`, `kinetra_dotio.exe`, `kinetra_i4sim.exe`, `kinetra_evo.exe`) are still built and checked by the workflow, but stay out of the zip: the launcher starts every lab ([issue 934](https://github.com/SMB-M87/Kinetra-Lab/issues/934)). The executables link the GCC runtime statically ([toolchain](Shared-windows#how-it-works)), so they import only Windows system libraries and `SDL2.dll`. The workflow checks that list before packaging.
 
 ## How it is published
 
@@ -172,7 +172,7 @@ tools/release/needs_build.sh origin/main~1 origin/main
 ```
 
 
-With the MinGW-w64 cross compiler from the [Windows guide](Windows#quick-start-from-wsl):
+With the MinGW-w64 cross compiler from the [Windows guide](Shared-windows#quick-start-from-wsl):
 
 ```sh
 cmake --preset windows

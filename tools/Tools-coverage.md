@@ -1,7 +1,7 @@
-<!-- wiki_publish: wiki:Tools-coverage.md -->
+<!-- wiki_publish: wiki:tools/Tools-coverage.md -->
 # Coverage report
 
-*Published from [`Tools-coverage.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Tools-coverage.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
+*Published from [`tools/Tools-coverage.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/tools/Tools-coverage.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 `coverage_report.py` reports which lines, functions and branches of Lab's logic the test suites run. The `coverage` preset builds the headless code with GCC's coverage counters and runs the logic suites; the script hands the counters to [gcovr](https://gcovr.com) and writes a table per module. CI does this on every push to `main` and on a manual run (the `coverage` entry of the `linux` job): the table goes into the run's summary, and every file's lines into the `coverage-report` artifact, which the [Site workflow](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.github/workflows/site.yml) publishes for `main` at [`/coverage/`](https://smb-m87.github.io/Kinetra-Lab/coverage/). It reports and sets no minimum, so a review sees what a change leaves untested.
 
@@ -13,7 +13,7 @@
 - [Changing this tool](#changing-this-tool)
 - [Tests](#tests)
 
-[Agent rules](Agent-guide#verification-in-lab) · [CI](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.github/workflows/ci.yml) · [Kinetra's test kinds](https://github.com/SMB-M87/Kinetra/wiki/Tools-testing#test-kinds)
+[Agent rules](Work-agent-guide#verification-in-lab) · [CI](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.github/workflows/ci.yml) · [Kinetra's test kinds](https://github.com/SMB-M87/Kinetra/wiki/Tools-testing#test-kinds)
 
 ## Use
 

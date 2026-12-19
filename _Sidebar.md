@@ -2,35 +2,21 @@
 **[Home](Home)** · [Repository](https://github.com/SMB-M87/Kinetra-Lab) · [Issues](https://github.com/SMB-M87/Kinetra-Lab/issues)
 
 <details open>
-<summary><b>Overview</b> (3)</summary>
+<summary><b>Overview</b> (2)</summary>
 
-- [Contributing](CONTRIBUTING)
 - [Kinetra-Lab](Project-overview)
 - [Security policy](SECURITY)
 
 </details>
 
 <details open>
-<summary><b>Labs</b> (24)</summary>
+<summary><b>Labs</b> (11)</summary>
 
 - [Labs](Labs)
-- [Demo](Demo)
-- [Demo tests](Demo-tests)
-- [Dotio](Dotio)
-- [Dotio tests](Dotio-tests)
-- [Evo](Evo)
-- [Evo: decisions](Evo-decisions)
-- [Evo: findings](Evo-findings)
-- [Evo: reference](Evo-reference)
-- [Evo: bodies and ecology](Evo-docs-bodies-and-ecology)
-- [Evo: habitats](Evo-docs-habitats)
-- [Evo: minds](Evo-docs-minds)
-- [Evo redesign: one line, from a creature to a village](Evo-docs-redesign)
-- [Evo: schools and duels](Evo-docs-schools-and-duels)
-- [Evo: settling](Evo-docs-settling)
-- [Evo: tests](Evo-tests)
-- [i4sim](I4sim)
-- [i4sim tests](I4sim-tests)
+- [System architecture](Shared-architecture)
+- [External dependencies](Shared-external)
+- [Performance](Shared-performance)
+- [Windows](Shared-windows)
 - [Demo cards](Demo-docs-cards)
 - [Dotio cards](Dotio-docs-cards)
 - [Evo cards](Evo-docs-cards)
@@ -40,17 +26,10 @@
 
 </details>
 
-<details open>
-<summary><b>Modules</b> (2)</summary>
-
-- [External dependencies](External)
-- [Bundled launcher](Launcher)
-
-</details>
-
 <details>
-<summary><b>Tools</b> (18)</summary>
+<summary><b>Tools</b> (19)</summary>
 
+- [Overview](Tools)
 - [Experiment harness](Tools-bench)
 - [Experiment history](Tools-bench-history)
 - [Media capture](Tools-capture)
@@ -73,15 +52,8 @@
 </details>
 
 <details open>
-<summary><b>Architecture and guides</b> (8)</summary>
+<summary><b>Architecture and guides</b> (1)</summary>
 
-- [System architecture](Architecture)
-- [Continuous integration](Ci)
-- [Factory simulation architecture](Factory-simulation-architecture)
-- [Launcher and overlays](Launcher-overlays)
-- [Performance](Performance)
-- [Your own scenes](Scenes)
-- [Windows](Windows)
 - [Screenshots, clips and demo video](Media)
 
 </details>
@@ -89,7 +61,7 @@
 <details>
 <summary><b>Releases</b> (8)</summary>
 
-- [Releases and videos](Releases)
+- [Overview](Releases)
 - [The newcomer test](Releases-newcomer-test)
 - [Kinetra-Lab v0.1.0](Releases-v0.1.0)
 - [Kinetra-Lab v0.2.0 — Evo gets a world of its own](Releases-v0.2.0)
@@ -101,33 +73,88 @@
 </details>
 
 <details open>
-<summary><b>Way of working</b> (2)</summary>
+<summary><b>Way of working</b> (5)</summary>
 
-- [Agent guide for Kinetra-Lab](Agent-guide)
-- [How agents work in Lab](Agents)
+- [Overview](Work)
+- [Contributing](Work-contributing)
+- [Agent guide for Kinetra-Lab](Work-agent-guide)
+- [How agents work in Lab](Work-agents)
+- [Continuous integration](Work-ci)
 
 </details>
 
 <details>
-<summary><b>Design documents</b> (543)</summary>
+<summary><b>Design documents</b> (544)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (426)
+- [December 2026](Design-2026-12) (427)
 - [November 2026](Design-2026-11) (117)
 
 </details>
 
 <details>
-<summary><b>History</b> (9)</summary>
+<summary><b>History</b> (10)</summary>
 
-- [Bench comparison history](Bench-comparison-history)
-- [Demo measurement history](Demo-measurement-history)
-- [Dotio measurement history](Dotio-measurement-history)
-- [Evo decision log](Evo-decision-log)
-- [Evo speed history](Evo-speed-history)
-- [Performance log](Performance-log)
-- [i4sim measurement history](i4sim-measurement-history)
-- [i4sim motion benchmark baselines](i4sim-motion-benchmark-baselines)
+- [Overview](History)
+- [Bench comparison history](History-bench-comparison)
+- [Demo measurement history](History-demo-measurements)
+- [Dotio measurement history](History-dotio-measurements)
+- [Evo decision log](History-evo-decision-log)
+- [Evo speed history](History-evo-speed)
+- [i4sim measurement history](History-i4sim-measurements)
+- [i4sim motion benchmark baselines](History-i4sim-motion-baselines)
+- [Performance log](History-performance-log)
 - [Review lessons](Review-lessons)
+
+</details>
+
+<details open>
+<summary><b>Demo</b> (3)</summary>
+
+- [Overview](Demo)
+- [Your own scenes](Demo-scenes)
+- [Tests](Demo-tests)
+
+</details>
+
+<details open>
+<summary><b>Dotio</b> (2)</summary>
+
+- [Overview](Dotio)
+- [Tests](Dotio-tests)
+
+</details>
+
+<details open>
+<summary><b>Evo</b> (11)</summary>
+
+- [Overview](Evo)
+- [Reference](Evo-reference)
+- [Decisions](Evo-decisions)
+- [Findings](Evo-findings)
+- [Tests](Evo-tests)
+- [Redesign: one line, from a creature to a village](Evo-redesign)
+- [Bodies and ecology](Evo-bodies-and-ecology)
+- [Habitats](Evo-habitats)
+- [Minds](Evo-minds)
+- [Schools and duels](Evo-schools-and-duels)
+- [Settling](Evo-settling)
+
+</details>
+
+<details open>
+<summary><b>i4sim</b> (3)</summary>
+
+- [Overview](I4sim)
+- [Factory simulation architecture](I4sim-architecture)
+- [Tests](I4sim-tests)
+
+</details>
+
+<details open>
+<summary><b>Launcher</b> (2)</summary>
+
+- [Overview](Launcher)
+- [Launcher and overlays](Launcher-overlays)
 
 </details>

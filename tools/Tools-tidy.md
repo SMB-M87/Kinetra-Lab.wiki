@@ -1,7 +1,7 @@
-<!-- wiki_publish: wiki:Tools-tidy.md -->
+<!-- wiki_publish: wiki:tools/Tools-tidy.md -->
 # clang-tidy on changed files
 
-*Published from [`Tools-tidy.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Tools-tidy.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
+*Published from [`tools/Tools-tidy.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/tools/Tools-tidy.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 `tidy_changed.py` runs clang-tidy with [.clang-tidy](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.clang-tidy)'s checks on Lab's own C++ files that a change touches, and fails on any finding. CI runs it on every pull request (the `clang-tidy` entry of the `linux` job), so a finding never reaches review, and shows its findings in the **Security and quality** tab next to CodeQL's ([code scanning](#code-scanning)). Lab's code has none under these checks, so a file a change touches is clean before the change, and every finding is the change's own.
 
@@ -15,7 +15,7 @@
 - [Changing this tool](#changing-this-tool)
 - [Tests](#tests)
 
-[Agent rules](Agent-guide#verification-in-lab) · [CI](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.github/workflows/ci.yml) · [Kinetra's editor and tools](https://github.com/SMB-M87/Kinetra/wiki/Work-development#editor-and-tools)
+[Agent rules](Work-agent-guide#verification-in-lab) · [CI](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.github/workflows/ci.yml) · [Kinetra's editor and tools](https://github.com/SMB-M87/Kinetra/wiki/Work-development#editor-and-tools)
 
 ## Use
 

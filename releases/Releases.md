@@ -1,7 +1,7 @@
-<!-- wiki_publish: wiki:Releases.md -->
+<!-- wiki_publish: wiki:releases/Releases.md -->
 # Releases and videos
 
-*Published from [`Releases.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Releases.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
+*Published from [`releases/Releases.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/releases/Releases.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Every version of Kinetra-Lab is a release: a text on what changed, a zip to try it, and a video on YouTube that shows it, so that someone who was not there can follow the project. Between two versions come [previews](#previews): public pre-releases such as `v0.2.1`, marked unofficial and without a video. This page lists every version and video, newest first, and is the home of [the version process](#the-version-process). [Releases on GitHub](https://github.com/SMB-M87/Kinetra-Lab/releases)
 

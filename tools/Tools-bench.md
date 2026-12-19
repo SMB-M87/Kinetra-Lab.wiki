@@ -1,7 +1,7 @@
-<!-- wiki_publish: wiki:Tools-bench.md -->
+<!-- wiki_publish: wiki:tools/Tools-bench.md -->
 # Experiment harness
 
-*Published from [`Tools-bench.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Tools-bench.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
+*Published from [`tools/Tools-bench.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/tools/Tools-bench.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 `kinetra_bench` runs an experiment: every variant × scenario × seed of one lab, headless, each run on its own on every hardware thread, and writes one line per run that a later run, on any machine, compares equal or not. It compares a candidate with a baseline on the same seeds, within one build or across two, with confidence intervals and a verdict by the lab's objective. It also tunes a variant's parameters by CMA-ES, choosing the best worst seed ([tuning](#tuning)).
 
@@ -101,7 +101,7 @@ tools/bench/compare_with_main.sh labs/i4sim/experiments/smoke.json --base HEAD -
 - **Against `main`.** `compare_with_main.sh EXPERIMENT [--base REF] [--output DIR] [-- RUN OPTIONS]` does it all: it checks out the base (`origin/main`, fetched) as a worktree in `build-compare/base`, builds `kinetra_bench` there and in this checkout with the `release` preset, runs this checkout's experiment file with both, and compares. The outputs go to `build-compare/<experiment>/`; `--base HEAD` compares a commit with itself.
 - **Over time.** CI runs each lab's standard experiment after every push to `main` and keeps the results per commit; the Pages site charts them at [`/bench/`](https://smb-m87.github.io/Kinetra-Lab/bench/), with the range of commits where a result changed ([experiment history](Tools-bench-history)).
 
-The known worse variant is Reciprocal against Original ([original-reciprocal.json](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/i4sim/experiments/original-reciprocal.json)), decided on tier 1; Original at half its speed ([comparison-smoke.json](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/i4sim/experiments/comparison-smoke.json)) is decided by throughput alone, in the end-to-end test. An A/A comparison is *equivalent* within and across builds. The measurements behind the rules below are in the [comparison history](https://github.com/SMB-M87/Kinetra-Lab/wiki/Bench-comparison-history).
+The known worse variant is Reciprocal against Original ([original-reciprocal.json](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/i4sim/experiments/original-reciprocal.json)), decided on tier 1; Original at half its speed ([comparison-smoke.json](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/i4sim/experiments/comparison-smoke.json)) is decided by throughput alone, in the end-to-end test. An A/A comparison is *equivalent* within and across builds. The measurements behind the rules below are in the [comparison history](https://github.com/SMB-M87/Kinetra-Lab/wiki/History-bench-comparison).
 
 ### The verdict rule
 
@@ -155,7 +155,7 @@ An experiment's `gates` name the tiers that decide, each by its metric, with a r
 
 ### Decisions
 
-Each rule above was settled with the user; the reruns that showed its effect are in the [comparison history](https://github.com/SMB-M87/Kinetra-Lab/wiki/Bench-comparison-history).
+Each rule above was settled with the user; the reruns that showed its effect are in the [comparison history](https://github.com/SMB-M87/Kinetra-Lab/wiki/History-bench-comparison).
 
 | Date | Decision | Effect |
 | --- | --- | --- |

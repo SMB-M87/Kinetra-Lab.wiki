@@ -1,9 +1,9 @@
-<!-- wiki_publish: wiki:Tools-verify.md -->
+<!-- wiki_publish: wiki:tools/Tools-verify.md -->
 # Verification by impact
 
-*Published from [`Tools-verify.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Tools-verify.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
+*Published from [`tools/Tools-verify.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/tools/Tools-verify.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
-`verify_impact.py` reads the changed paths of a branch and shows, or with `--run` runs, the verification that [Verification in Lab](Agent-guide#verification-in-lab) asks for: the level, the build targets and CTest regex per preset, and the docs, copies and comments checks. It takes the targets from one table, [impact.md](Tools-verify-impact), which the agent rules link, so an agent, the `verify` skill and a developer choose the same checks.
+`verify_impact.py` reads the changed paths of a branch and shows, or with `--run` runs, the verification that [Verification in Lab](Work-agent-guide#verification-in-lab) asks for: the level, the build targets and CTest regex per preset, and the docs, copies and comments checks. It takes the targets from one table, [impact.md](Tools-verify-impact), which the agent rules link, so an agent, the `verify` skill and a developer choose the same checks.
 
 ## Table of contents
 
@@ -13,7 +13,7 @@
 - [Tests](#tests)
 - [Open points](#open-points)
 
-[Table](Tools-verify-impact) · [Agent rules](Agent-guide#verification-in-lab) · [Design](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-11-28-verify-impact-script)
+[Table](Tools-verify-impact) · [Agent rules](Work-agent-guide#verification-in-lab) · [Design](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-11-28-verify-impact-script)
 
 ## Use
 
@@ -62,7 +62,7 @@ flowchart TD
 | Change | Where |
 | --- | --- |
 | A new suite, executable or area | A row in [impact.md](Tools-verify-impact), in the same commit as the CMake target |
-| A new level rule | `classify` in `verify_impact.py`, the [reading rules](Tools-verify-impact#reading-the-table) and [Verification in Lab](Agent-guide#verification-in-lab) |
+| A new level rule | `classify` in `verify_impact.py`, the [reading rules](Tools-verify-impact#reading-the-table) and [Verification in Lab](Work-agent-guide#verification-in-lab) |
 | A new build-free path | `needs_build.sh` only; the tool reads it |
 | Renamed regex lines in `needs_build.sh` | `PATTERN_NAMES`; the tests fail until both agree |
 
