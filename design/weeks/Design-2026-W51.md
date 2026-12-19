@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-19](Design-2026-12-19)
+
+- [chore: no comments in Lab's own source, by script (#1002 step 2)](2026-12-19-kinetra-lab-1066-chore-no-comments-in-lab-s-own-source-by-script) · [#1066](https://github.com/SMB-M87/Kinetra-Lab/pull/1066)
+
 ## [2026-12-18](Design-2026-12-18)
 
 - [feat(dotio): end screen after a death, with the slow-down (#476 step 2b)](2026-12-18-kinetra-lab-998-feat-dotio-end-screen-after-a-death-with-the-slo) · [#998](https://github.com/SMB-M87/Kinetra-Lab/pull/998)

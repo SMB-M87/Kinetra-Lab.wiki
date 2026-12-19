@@ -73,9 +73,10 @@
 </details>
 
 <details open>
-<summary><b>Architecture and guides</b> (7)</summary>
+<summary><b>Architecture and guides</b> (8)</summary>
 
 - [System architecture](Architecture)
+- [Continuous integration](Ci)
 - [Factory simulation architecture](Factory-simulation-architecture)
 - [Launcher and overlays](Launcher-overlays)
 - [Performance](Performance)
@@ -108,10 +109,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (532)</summary>
+<summary><b>Design documents</b> (533)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (415)
+- [December 2026](Design-2026-12) (416)
 - [November 2026](Design-2026-11) (117)
 
 </details>
