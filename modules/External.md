@@ -1,7 +1,7 @@
-<!-- wiki_publish: external/README.md -->
+<!-- wiki_publish: wiki:External.md -->
 # External dependencies
 
-*Published from [`external/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/external/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`External.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/External.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Kinetra-Lab consumes the reusable Kinetra engine as a Git submodule in `Kinetra/`. This page explains how the submodule and the build fit together, and gives the manual Git steps for changing the engine, moving Lab's pointer and receiving published changes.
 
@@ -17,7 +17,7 @@ Kinetra-Lab consumes the reusable Kinetra engine as a Git submodule in `Kinetra/
 
 [Parent guide](Project-overview) · [Documentation index](Home) · [Agent rules](Agent-guide)
 
-Directory guides: [Kinetra](https://github.com/SMB-M87/Kinetra/wiki/Project-overview).
+Directory guides: [Kinetra](https://github.com/SMB-M87/Kinetra/blob/main/README.md).
 
 ## How Lab consumes Kinetra
 

@@ -3,7 +3,7 @@
 
 *Published from [`labs/demo/docs/cards.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/demo/docs/cards.md). Edit it there: this page is rewritten after every merge to `main`.*
 
-The explain cards of everything Demo draws, as `card` blocks: Kinetra's [make_cards.py](https://github.com/SMB-M87/Kinetra/wiki/Tools#make_cardspy) compiles them into [cards.h](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/demo/src/cards.h) ([how](Labs#explain-cards)). The debug menu's rows and tuning sit with their cards. How the guide behaves on screen is in [Demo's guide](Demo#on-screen).
+The explain cards of everything Demo draws, as `card` blocks: Kinetra's [make_cards.py](https://github.com/SMB-M87/Kinetra/wiki/Tools#make_cardspy) compiles them into [cards.h](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/demo/src/cards.h) ([how](https://github.com/SMB-M87/Kinetra-Lab/wiki/Labs#explain-cards)). The debug menu's rows and tuning sit with their cards. How the guide behaves on screen is in [Demo's guide](https://github.com/SMB-M87/Kinetra-Lab/wiki/Demo#on-screen).
 
 ## Table of contents
 
@@ -13,7 +13,7 @@ The explain cards of everything Demo draws, as `card` blocks: Kinetra's [make_ca
 - [The settings panel](#the-settings-panel)
 - [The rest of the screen](#the-rest-of-the-screen)
 
-[Demo](Demo) · [Parent guide](Labs) · [Documentation index](Home)
+[Demo](https://github.com/SMB-M87/Kinetra-Lab/wiki/Demo) · [Parent guide](https://github.com/SMB-M87/Kinetra-Lab/wiki/Labs) · [Documentation index](https://github.com/SMB-M87/Kinetra-Lab/wiki/Home)
 
 ## The objects
 
@@ -172,7 +172,7 @@ try: Turn it on in Fleet and watch the agents trail their slots behind the lures
 
 ## The debug menu
 
-The debug menu ([`debug_menu`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/demo/include/demo/debug/menu.h), over [`DebugChoices`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/demo/include/demo/debug/choices.h), tested without a window) has one section open at a time; each row has its own card. The parts every Lab menu shares are in [the launcher and overlays guide](Launcher-overlays#debug-menu):
+The debug menu ([`debug_menu`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/demo/include/demo/debug/menu.h), over [`DebugChoices`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/demo/include/demo/debug/choices.h), tested without a window) has one section open at a time; each row has its own card. The parts every Lab menu shares are in [the launcher and overlays guide](https://github.com/SMB-M87/Kinetra-Lab/wiki/Launcher-overlays#debug-menu):
 
 | Section | Rows |
 | --- | --- |
@@ -183,9 +183,9 @@ The debug menu ([`debug_menu`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/
 | SYSTEMS | SHOWCASE RUNNER, STEER AGENTS, STEER PLAYER, STEP WORLD; all start on |
 | Below the rule | RESET PARAMETERS |
 
-MOTION and AGENTS change the simulation's [`Tuning`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/demo/include/demo/world/tuning.h) between ticks, within `tuning_step`. Arrows are a share of MAX SPEED or ACCELERATION and scale with the world ([debug arrows](Architecture#debug-arrows)). FORCES and AIDS are recorded only while shown, change no motion, and show at once when chosen while paused: the simulation keeps what the last tick's steering read (`SteeringInputs`), and Kinetra's [`RefillDiagnostics`](https://github.com/SMB-M87/Kinetra/wiki/Engine-simulation#diagnostics-of-a-paused-simulation) with Demo's `ReplaySteering` refills them bit for bit ([screenshot](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/demo-aids.png)).
+MOTION and AGENTS change the simulation's [`Tuning`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/demo/include/demo/world/tuning.h) between ticks, within `tuning_step`. Arrows are a share of MAX SPEED or ACCELERATION and scale with the world ([debug arrows](https://github.com/SMB-M87/Kinetra-Lab/wiki/Architecture#debug-arrows)). FORCES and AIDS are recorded only while shown, change no motion, and show at once when chosen while paused: the simulation keeps what the last tick's steering read (`SteeringInputs`), and Kinetra's [`RefillDiagnostics`](https://github.com/SMB-M87/Kinetra/wiki/Engine-simulation#diagnostics-of-a-paused-simulation) with Demo's `ReplaySteering` refills them bit for bit ([screenshot](https://github.com/SMB-M87/Kinetra-Lab/raw/main/docs/media/demo-aids.png)).
 
-SYSTEMS switches systems of a tick off and on again ([switching systems off](Launcher-overlays#switching-systems-off) has what a run then reports and how RESET PARAMETERS ends it). Each with a row may be off because no later system needs its output unguarded: without SHOWCASE RUNNER the script pauses, and `PassingAdapter` forgets the last tick's events itself while PASSING is off; `PrepareTick` takes the last tick's acceleration and turn off the awake agents and the player, so without STEER AGENTS or STEER PLAYER they coast; without STEP WORLD nothing moves. `PrepareTick` (its snapshot) and `NavigateAgents` (the targets per agent, and which agents sleep in the world) have no row, as passing, the steering and physics index what they fill; `PassingAdapter` has none because PASSING is its switch (`demo::tick_systems` in [simulation.h](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/demo/include/demo/simulation.h)).
+SYSTEMS switches systems of a tick off and on again ([switching systems off](https://github.com/SMB-M87/Kinetra-Lab/wiki/Launcher-overlays#switching-systems-off) has what a run then reports and how RESET PARAMETERS ends it). Each with a row may be off because no later system needs its output unguarded: without SHOWCASE RUNNER the script pauses, and `PassingAdapter` forgets the last tick's events itself while PASSING is off; `PrepareTick` takes the last tick's acceleration and turn off the awake agents and the player, so without STEER AGENTS or STEER PLAYER they coast; without STEP WORLD nothing moves. `PrepareTick` (its snapshot) and `NavigateAgents` (the targets per agent, and which agents sleep in the world) have no row, as passing, the steering and physics index what they fill; `PassingAdapter` has none because PASSING is its switch (`demo::tick_systems` in [simulation.h](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/demo/include/demo/simulation.h)).
 
 
 ```card id=demo.menu.panel

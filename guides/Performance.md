@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/performance.md -->
+<!-- wiki_publish: wiki:Performance.md -->
 # Performance
 
-*Published from [`docs/performance.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/docs/performance.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Performance.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Performance.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Where Lab's applications spend their time, and how to measure a change. Each optimization is its own pull request, with this page's workload before and after and the golden lines unchanged; it updates the numbers here.
 

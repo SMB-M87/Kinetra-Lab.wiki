@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/agents.md -->
+<!-- wiki_publish: wiki:Agents.md -->
 # How agents work in Lab
 
-*Published from [`docs/agents.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/docs/agents.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Agents.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Agents.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 What is Lab's own in how agents and the user work: the release of a version, the captures for its videos, Evo's decisions, the pointer to Kinetra and the sprint log. Everything else, the roles, one change, a sprint and its limits, is in Kinetra's guide [How agents work here](https://github.com/SMB-M87/Kinetra/wiki/Work-agents), which this page only adds to.
 
@@ -28,9 +28,9 @@ flowchart LR
 
 ## What is Lab's
 
-- **The release.** The user sets a `v*` tag; `release-review draft` runs the [newcomer test](Releases-newcomer-test) before it and `release-review` reviews the release in its discussion after it ([the version process](Releases#the-version-process); previews by the orchestrator's [release model](https://github.com/SMB-M87/Kinetra/wiki/Skill-orchestrate-steps#8-previews-and-the-release)).
+- **The release.** The user sets a `v*` tag; `release-review draft` runs the [newcomer test](Releases-newcomer-test) before it and `release-review` reviews the release in its discussion after it ([the version process](Releases#the-version-process); previews by the orchestrator's [release model](https://github.com/SMB-M87/Kinetra/blob/main/.agents/skills/orchestrate/SKILL.md#8-previews-and-the-release)).
 - **The videos.** `kinetra_capture` renders the tour and the shorts from real sessions with a fixed seed; `tour.yml` and `shorts.yml` put them in the draft *Video vX.Y.Z* ([capture tool](Tools-capture), [the tour video](Tools-capture#the-tour-video), [shorts](Tools-capture-shorts)). Each pull request with a visible change feeds its *Release video* into the shot list they are made from; one with nothing to film leaves the section out.
 - **Evo's decisions.** Evo is the agent's playground: its design choices go into [decisions.md](Evo-decisions) and the pull request, not into a plan first, and some rules are relaxed there ([Evo's own rules](Agent-guide#evos-own-rules)).
 - **The pointer.** Lab tracks Kinetra as the submodule `external/Kinetra`. After a Kinetra merge, Kinetra's `lab-pointer` workflow opens the pointer-only pull request here; a change in both repositories merges Kinetra first ([Git with the engine submodule](Agent-guide#git-with-the-engine-submodule), [external dependencies](External)).
-- **The sprint log.** A sprint of a Lab version keeps its log in its sprint issue, with a comment per delivery and the effort of each worker ([orchestrate](https://github.com/SMB-M87/Kinetra/wiki/Skill-orchestrate-steps#7-track-the-course)).
+- **The sprint log.** A sprint of a Lab version keeps its log in its sprint issue, with a comment per delivery and the effort of each worker ([orchestrate](https://github.com/SMB-M87/Kinetra/blob/main/.agents/skills/orchestrate/SKILL.md#7-track-the-course)).
 - **Verification.** Lab picks its checks with `tools/verify/verify_impact.py` ([verification in Lab](Agent-guide#verification-in-lab)).

@@ -4,8 +4,8 @@
 <details open>
 <summary><b>Overview</b> (3)</summary>
 
-- [Kinetra-Lab](Project-overview)
 - [Contributing](CONTRIBUTING)
+- [Kinetra-Lab](Project-overview)
 - [Security policy](SECURITY)
 
 </details>
@@ -15,28 +15,28 @@
 
 - [Labs](Labs)
 - [Demo](Demo)
-- [Demo cards](Demo-docs-cards)
 - [Demo tests](Demo-tests)
 - [Dotio](Dotio)
-- [Dotio cards](Dotio-docs-cards)
 - [Dotio tests](Dotio-tests)
 - [Evo](Evo)
 - [Evo: decisions](Evo-decisions)
 - [Evo: findings](Evo-findings)
 - [Evo: reference](Evo-reference)
 - [Evo: bodies and ecology](Evo-docs-bodies-and-ecology)
-- [Evo cards](Evo-docs-cards)
 - [Evo: habitats](Evo-docs-habitats)
 - [Evo: minds](Evo-docs-minds)
 - [Evo redesign: one line, from a creature to a village](Evo-docs-redesign)
 - [Evo: schools and duels](Evo-docs-schools-and-duels)
 - [Evo: settling](Evo-docs-settling)
-- [UI study: what works in the other labs](Evo-docs-ui-study)
 - [Evo: tests](Evo-tests)
 - [i4sim](I4sim)
+- [i4sim tests](I4sim-tests)
+- [Demo cards](Demo-docs-cards)
+- [Dotio cards](Dotio-docs-cards)
+- [Evo cards](Evo-docs-cards)
+- [UI study: what works in the other labs](Evo-docs-ui-study)
 - [Blueprints](I4sim-blueprints)
 - [i4sim cards](I4sim-docs-cards)
-- [i4sim tests](I4sim-tests)
 
 </details>
 
@@ -67,8 +67,8 @@
 - [Windows release and web page](Tools-release)
 - [clang-tidy on changed files](Tools-tidy)
 - [Verification by impact](Tools-verify)
-- [Verification by impact: Lab's table](Tools-verify-impact)
 - [Web page tests](Tools-web)
+- [Verification by impact: Lab's table](Tools-verify-impact)
 
 </details>
 
@@ -109,10 +109,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (538)</summary>
+<summary><b>Design documents</b> (539)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (421)
+- [December 2026](Design-2026-12) (422)
 - [November 2026](Design-2026-11) (117)
 
 </details>
@@ -126,8 +126,8 @@
 - [Evo decision log](Evo-decision-log)
 - [Evo speed history](Evo-speed-history)
 - [Performance log](Performance-log)
-- [Review lessons](Review-lessons)
 - [i4sim measurement history](i4sim-measurement-history)
 - [i4sim motion benchmark baselines](i4sim-motion-benchmark-baselines)
+- [Review lessons](Review-lessons)
 
 </details>

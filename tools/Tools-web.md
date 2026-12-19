@@ -1,7 +1,7 @@
-<!-- wiki_publish: tools/web/README.md -->
+<!-- wiki_publish: wiki:Tools-web.md -->
 # Web page tests
 
-*Published from [`tools/web/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/web/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Tools-web.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Tools-web.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 The checks of Kinetra-Lab's [web page](Tools-release#the-web-page): the launcher built with Emscripten (the `web` CMake preset) and packaged as the site GitHub Pages serves (`tools/release/package_web.sh`). CI's `web` job and the Release workflow's `web` job run `web_smoke.mjs` and `download_size.sh` on the packaged site; CI's `web` job also runs `web_store.mjs` on the build.
 

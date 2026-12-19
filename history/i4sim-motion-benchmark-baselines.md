@@ -1,4 +1,7 @@
+<!-- wiki_publish: wiki:history/i4sim-motion-benchmark-baselines.md -->
 # i4sim motion benchmark baselines
+
+*Published from [`history/i4sim-motion-benchmark-baselines.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/history/i4sim-motion-benchmark-baselines.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 *Moved from [`docs/wiki/i4sim-motion-benchmark-baselines.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/8bd146f08d04b36cf6d04dc49945cf6f9c74be3f/docs/wiki/i4sim-motion-benchmark-baselines.md) at commit 8bd146f.*
 

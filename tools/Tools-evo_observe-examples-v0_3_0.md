@@ -1,7 +1,7 @@
-<!-- wiki_publish: tools/evo_observe/examples/v0_3_0/README.md -->
+<!-- wiki_publish: wiki:Tools-evo_observe-examples-v0_3_0.md -->
 # The v0.3.0 measurement batch
 
-*Published from [`tools/evo_observe/examples/v0_3_0/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/evo_observe/examples/v0_3_0/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Tools-evo_observe-examples-v0_3_0.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Tools-evo_observe-examples-v0_3_0.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 The experiment files of the v0.3.0 batch ([issue 644](https://github.com/SMB-M87/Kinetra-Lab/issues/644), plan and status in [pull request 693](https://github.com/SMB-M87/Kinetra-Lab/pull/693)). Each finding of the batch names the file that reproduces it. The results are in the comments on #644.
 

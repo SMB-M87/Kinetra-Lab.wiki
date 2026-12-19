@@ -1,7 +1,7 @@
-<!-- wiki_publish: labs/evo/docs/redesign.md -->
+<!-- wiki_publish: wiki:Evo-docs-redesign.md -->
 # Evo redesign: one line, from a creature to a village
 
-*Published from [`labs/evo/docs/redesign.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/evo/docs/redesign.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Evo-docs-redesign.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Evo-docs-redesign.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 What Evo becomes, chosen by the user on 2026-12-18 ([issue 945](https://github.com/SMB-M87/Kinetra-Lab/issues/945)) as the combination of three proposals, A: Lineage, B: Village and C: Proving ground, whose pages and mockups are in [pull request 985](https://github.com/SMB-M87/Kinetra-Lab/pull/985). You start with one creature, as in A; her family becomes a tribe that settles, lights its first fire before the first night and climbs the crafts, as in B; and what the line learned over the generations is shown side by side, generation 1 against now, as in C. One run, one map, one ladder of goals. Until it is built, the rest of Evo's pages describe Evo as it is.
 

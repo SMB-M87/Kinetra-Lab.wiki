@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/architecture.md -->
+<!-- wiki_publish: wiki:Architecture.md -->
 # System architecture
 
-*Published from [`docs/architecture.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/docs/architecture.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Architecture.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Architecture.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Kinetra-Lab owns runnable applications and their composition. The Kinetra source dependency supplies reusable mechanisms through public CMake targets and headers.
 

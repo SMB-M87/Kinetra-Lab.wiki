@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/windows.md -->
+<!-- wiki_publish: wiki:Windows.md -->
 # Windows
 
-*Published from [`docs/windows.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/docs/windows.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Windows.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Windows.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 How Kinetra-Lab builds and runs as native Windows executables: cross-compiled from Linux (WSL) with MinGW-w64, or built on Windows itself in an MSYS2 shell. Graphics in WSL pass through WSLg: Mesa's `d3d12` driver renders, and the frame then goes through the WSLg compositor (RDP) to the Windows desktop. A native executable skips both.
 

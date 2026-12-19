@@ -1,7 +1,7 @@
-<!-- wiki_publish: labs/evo/reference.md -->
+<!-- wiki_publish: wiki:Evo-reference.md -->
 # Evo: reference
 
-*Published from [`labs/evo/reference.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/evo/reference.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Evo-reference.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Evo-reference.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Every option of `kinetra_evo`, what the window draws, and the files the lab writes. The [Evo guide](Evo) explains the rules and how to start.
 

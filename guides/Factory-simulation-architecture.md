@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/factory-simulation-architecture.md -->
+<!-- wiki_publish: wiki:Factory-simulation-architecture.md -->
 # Factory simulation architecture
 
-*Published from [`docs/factory-simulation-architecture.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/docs/factory-simulation-architecture.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Factory-simulation-architecture.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Factory-simulation-architecture.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 The factory application lives in Lab and consumes reusable simulation capabilities from the editable Kinetra submodule. This page holds the contracts: who owns what against the C# reference and the engine, how the simulation is composed, and the exact rules and limits of parking, junction and corridor traffic and of predictive passing. Make way, the departure check and right of way are explained in the application guide's [traffic policies](I4sim#traffic-policies). The [application guide](I4sim) explains how the module is built, how a frame and a tick run, and how the algorithms work.
 

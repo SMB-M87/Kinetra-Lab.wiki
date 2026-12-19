@@ -1,7 +1,7 @@
-<!-- wiki_publish: labs/evo/tests/README.md -->
+<!-- wiki_publish: wiki:Evo-tests.md -->
 # Evo: tests
 
-*Published from [`labs/evo/tests/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/evo/tests/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Evo-tests.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Evo-tests.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 What the tests of the Evo lab cover, case by case, and what they leave to measurement. The [Evo guide](Evo#tests) has the commands to start with.
 

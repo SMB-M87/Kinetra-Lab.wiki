@@ -1,7 +1,7 @@
-<!-- wiki_publish: labs/dotio/README.md -->
+<!-- wiki_publish: wiki:Dotio.md -->
 # Dotio
 
-*Published from [`labs/dotio/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/dotio/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Dotio.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Dotio.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Dotio is the survival game of Kinetra-Lab: the player walks a seeded, endless maze while enemies wander, attack, pursue, recover and turn kamikaze, decided by a small state machine with fuzzy rules. It was ported from an independent game ([provenance](#provenance)) onto Kinetra's simulation and runtime. The bundled launcher starts it, and so does its own executable `kinetra_dotio`. [Setup and commands](Project-overview#quick-start) are in the root README.
 

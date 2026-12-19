@@ -1,7 +1,7 @@
-<!-- wiki_publish: labs/evo/decisions.md -->
+<!-- wiki_publish: wiki:Evo-decisions.md -->
 # Evo: decisions
 
-*Published from [`labs/evo/decisions.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/evo/decisions.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Evo-decisions.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Evo-decisions.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Why the Evo lab works as it does: each choice with its reason, made by the agent where [issue 263](https://github.com/SMB-M87/Kinetra-Lab/issues/263) left it open. The [Evo guide](Evo) explains the rules themselves. Each reason here is cut to its core; the full reasons, and the decisions later superseded, are in the [decision log](https://github.com/SMB-M87/Kinetra-Lab/wiki/Evo-decision-log).
 

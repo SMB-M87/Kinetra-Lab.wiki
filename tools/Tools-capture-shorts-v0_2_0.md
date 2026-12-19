@@ -1,7 +1,7 @@
-<!-- wiki_publish: tools/capture/shorts/v0_2_0/README.md -->
+<!-- wiki_publish: wiki:Tools-capture-shorts-v0_2_0.md -->
 # Shorts of v0.2.0
 
-*Published from [`tools/capture/shorts/v0_2_0/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/capture/shorts/v0_2_0/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Tools-capture-shorts-v0_2_0.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Tools-capture-shorts-v0_2_0.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 The 36 shorts of v0.2.0: ten about the release and one or two about every showcase of Demo and i4sim, with the measurements their voice relies on. How a short is made, checked and published is on the [shorts page](Tools-capture-shorts); the texts to post and the schedule are in [catalog.py](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/capture/shorts/v0_2_0/catalog.py), one script per short beside it (`short01.py` to `short36.py`).
 

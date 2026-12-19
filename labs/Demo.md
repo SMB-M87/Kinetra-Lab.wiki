@@ -1,7 +1,7 @@
-<!-- wiki_publish: labs/demo/README.md -->
+<!-- wiki_publish: wiki:Demo.md -->
 # Demo
 
-*Published from [`labs/demo/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/demo/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Demo.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Demo.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 The Demo is Kinetra-Lab's reference application for the public Kinetra engine. Its scenarios show streamed terrain, physics and contacts, route planning and local avoidance. Start it through the bundled launcher or `kinetra_demo`. [Setup and commands](Project-overview#quick-start) are in the root README.
 

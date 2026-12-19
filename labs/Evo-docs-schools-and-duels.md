@@ -1,7 +1,7 @@
-<!-- wiki_publish: labs/evo/docs/schools-and-duels.md -->
+<!-- wiki_publish: wiki:Evo-docs-schools-and-duels.md -->
 # Evo: schools and duels
 
-*Published from [`labs/evo/docs/schools-and-duels.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/evo/docs/schools-and-duels.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Evo-docs-schools-and-duels.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Evo-docs-schools-and-duels.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 How the labs' schools watch their teachers, a creature as a code and the duels and tournaments between codes, and the habitats' schools with the world of the release they found. It is a page of [Evo's guide](Evo#options-at-a-glance), whose [school](Evo#school-imitating-the-other-labs) and [world of the release](Evo#the-world-of-the-release) sections come first.
 

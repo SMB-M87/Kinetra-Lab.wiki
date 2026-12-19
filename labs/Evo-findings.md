@@ -1,7 +1,7 @@
-<!-- wiki_publish: labs/evo/findings.md -->
+<!-- wiki_publish: wiki:Evo-findings.md -->
 # Evo: findings
 
-*Published from [`labs/evo/findings.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/evo/findings.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Evo-findings.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Evo-findings.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 What the Evo lab measured, with the commands to measure it again. The [Evo guide](Evo) explains the rules; this page says what came of them. Each measurement names its date: a later change of the rules can change its numbers.
 

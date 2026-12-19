@@ -1,4 +1,7 @@
+<!-- wiki_publish: wiki:history/Bench-comparison-history.md -->
 # Bench comparison history
+
+*Published from [`history/Bench-comparison-history.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/history/Bench-comparison-history.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 *Moved from [`docs/wiki/Bench-comparison-history.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/1823a9291381ac1d86ebac9a4d74894a89a1be72/docs/wiki/Bench-comparison-history.md) at commit 1823a92.*
 

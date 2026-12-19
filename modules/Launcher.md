@@ -1,7 +1,7 @@
-<!-- wiki_publish: launcher/README.md -->
+<!-- wiki_publish: wiki:Launcher.md -->
 # Bundled launcher
 
-*Published from [`launcher/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/launcher/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Launcher.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Launcher.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 The `kinetra` executable: one window with a menu from which Demo, Dotio, i4sim and Evo are started. It is a composition root. It decides which applications exist and how they start, and contains no menu, session or overlay mechanics of its own; those come from Kinetra.
 

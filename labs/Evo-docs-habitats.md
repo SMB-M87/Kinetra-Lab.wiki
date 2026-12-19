@@ -1,7 +1,7 @@
-<!-- wiki_publish: labs/evo/docs/habitats.md -->
+<!-- wiki_publish: wiki:Evo-docs-habitats.md -->
 # Evo: habitats
 
-*Published from [`labs/evo/docs/habitats.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/evo/docs/habitats.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Evo-docs-habitats.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Evo-docs-habitats.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 The options that change the world a creature lives in: hunters, calls with deaf and mute lines, the habitats (the maze, the rift with its stone tools, the open world) and food in patches. It is a page of [Evo's guide](Evo#options-at-a-glance), which gives each option one line; a creature's life and the core terms are there.
 

@@ -1,7 +1,7 @@
-<!-- wiki_publish: labs/i4sim/README.md -->
+<!-- wiki_publish: wiki:I4sim.md -->
 # i4sim
 
-*Published from [`labs/i4sim/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/i4sim/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`I4sim.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/I4sim.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 A local C++20 factory simulation, ported from the C# Industry 4.0 reference. Movers carry products between producers on a grid floor, and optional traffic policies keep them from blocking each other. It runs as a graphical session, from the bundled launcher or on its own, and as a batch program without a window. People use it to watch and compare motion and traffic policies; the [optimization issues](https://github.com/SMB-M87/Kinetra-Lab/issues?q=is%3Aissue+label%3Aarea%3Ai4sim) build on those results. [Setup and commands](Project-overview#quick-start) are in the root README.
 
@@ -28,7 +28,7 @@ A local C++20 factory simulation, ported from the C# Industry 4.0 reference. Mov
 
 i4sim answers one question: how does a fleet of movers behave on a given factory layout under a given steering profile and set of traffic policies? It loads a JSON blueprint, generates a product workload, and reports throughput, contacts and waiting.
 
-The reusable mechanisms (weighted grid, A*, steering, reciprocal avoidance, contacts, the traffic gate, route following, stall detection, the launcher menu and overlays) live in [Kinetra](https://github.com/SMB-M87/Kinetra/wiki/Project-overview); i4sim chooses when and with which values to use them. The exact rules of every policy are in the [factory simulation architecture](Factory-simulation-architecture), the file formats in the [blueprint guide](I4sim-blueprints), the suites, benchmark and experiments in the [test guide](I4sim-tests).
+The reusable mechanisms (weighted grid, A*, steering, reciprocal avoidance, contacts, the traffic gate, route following, stall detection, the launcher menu and overlays) live in [Kinetra](https://github.com/SMB-M87/Kinetra/blob/main/README.md); i4sim chooses when and with which values to use them. The exact rules of every policy are in the [factory simulation architecture](Factory-simulation-architecture), the file formats in the [blueprint guide](I4sim-blueprints), the suites, benchmark and experiments in the [test guide](I4sim-tests).
 
 ## Concepts
 
@@ -272,7 +272,7 @@ cmake --workflow --preset graphics   # adds kinetra_i4sim_graphics
 
 ## Provenance and differences
 
-Reference: [SMB-M87/i4sim](https://github.com/SMB-M87/i4sim) at `47230111b69c535d59fda4fe8af90fb7aaa80787`. Five of its blueprints are bundled with only the cap changed (`timeCap` in seconds), `MAS-demonstrator` is the test fixture `test-environment`, and `H` became a showcase scene; MIT attribution is in [LICENSE](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/i4sim/LICENSE), and translated engine algorithms carry the [engine license](https://github.com/SMB-M87/Kinetra/wiki/LICENSE). Both recipes are implemented: Trimmer with four interactions and TrimmerPersonalized with six, 5 s each. Deterministic ticks replace MQTT and the actors; waypoint paths replace Bezier curves; each mover keeps its own parking place; contacts are episodes instead of a cooldown; one `summary.json` replaces the text logs; `RVODeadlock` became the RVO experiment, and radial-border steering is no mode. Bit-for-bit parity is therefore ruled out.
+Reference: [SMB-M87/i4sim](https://github.com/SMB-M87/i4sim) at `47230111b69c535d59fda4fe8af90fb7aaa80787`. Five of its blueprints are bundled with only the cap changed (`timeCap` in seconds), `MAS-demonstrator` is the test fixture `test-environment`, and `H` became a showcase scene; MIT attribution is in [LICENSE](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/i4sim/LICENSE), and translated engine algorithms carry the [engine license](https://github.com/SMB-M87/Kinetra/blob/main/LICENSE). Both recipes are implemented: Trimmer with four interactions and TrimmerPersonalized with six, 5 s each. Deterministic ticks replace MQTT and the actors; waypoint paths replace Bezier curves; each mover keeps its own parking place; contacts are episodes instead of a cooldown; one `summary.json` replaces the text logs; `RVODeadlock` became the RVO experiment, and radial-border steering is no mode. Bit-for-bit parity is therefore ruled out.
 
 ## Open points
 

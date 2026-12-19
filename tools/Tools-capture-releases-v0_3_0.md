@@ -1,7 +1,7 @@
-<!-- wiki_publish: tools/capture/releases/v0_3_0/README.md -->
+<!-- wiki_publish: wiki:Tools-capture-releases-v0_3_0.md -->
 # The v0.3.0 video
 
-*Published from [`tools/capture/releases/v0_3_0/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/capture/releases/v0_3_0/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Tools-capture-releases-v0_3_0.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Tools-capture-releases-v0_3_0.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 The video of version `v0.3.0`, while it is being made: the shots its steps define, filmed the way the [v0.2.0 video](Tools-capture-releases-v0_2_0) films Evo, with that video's director. The story, the voice, the edit and the music come with the version; until then this folder holds only the footage.
 

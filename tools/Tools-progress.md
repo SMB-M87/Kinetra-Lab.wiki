@@ -1,7 +1,7 @@
-<!-- wiki_publish: tools/progress/README.md -->
+<!-- wiki_publish: wiki:Tools-progress.md -->
 # Progress page
 
-*Published from [`tools/progress/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/progress/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Tools-progress.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Tools-progress.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 `build_page.py` writes the progress page: what merged in Kinetra-Lab and Kinetra since the last version, the newest clips of `docs/media/`, and one line per earlier version. The [Site workflow](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.github/workflows/site.yml) publishes it after CI's run of every push to `main` at [smb-m87.github.io/Kinetra-Lab/progress/](https://smb-m87.github.io/Kinetra-Lab/progress/), next to the [web page](Tools-release#the-web-page) of the launcher at the root, which shows [`main`'s newest merge](#the-root-shows-main) (SMB-M87/Kinetra-Lab#503, #1013), and `main`'s [coverage report](Tools-coverage) at `/coverage/` (SMB-M87/Kinetra-Lab#530).
 
@@ -73,7 +73,7 @@ The root, [smb-m87.github.io/Kinetra-Lab](https://smb-m87.github.io/Kinetra-Lab/
 - **No older build after a publication.** The service worker (`tools/release/web/sw.js`) answers only the page's own files (`index.html`, `kinetra.js`, `kinetra.wasm`, the manifest and the icons): it asks the network first, with `no-cache`, so the browser's HTTP cache revalidates too, and falls back to its cache only offline; each file that arrives refreshes that cache. So a reload after a publication shows the new build, and offline shows the last build seen. Every other request (`/progress/` and its clips, `/coverage/`, a slash-less `/progress` that Pages redirects) goes to the network untouched. Each build's `sw.js` names its cache after the commit (`package_web.sh`), so a new build's worker drops the old cache. On a flaky connection, files of two builds can meet (a new `kinetra.js` with an old cached `kinetra.wasm`); a reload with the network fixes that.
 - **Failures.** A build that fails to download or stamp is cleared, with a warning, and the next older green run is tried. Without any usable build, for instance after 14 days of merges that change no game, the newest release's `Kinetra-Lab-web.zip` stands in, unstamped, with the warning *Root shows a version*, so the progress page, the coverage report and the experiment history keep being published. Without that either, the run deploys nothing and the published site stays.
 
-To ask the user to judge work, name this link and at most three things to test ([orchestrate](https://github.com/SMB-M87/Kinetra/wiki/Skill-orchestrate-steps)).
+To ask the user to judge work, name this link and at most three things to test ([orchestrate](https://github.com/SMB-M87/Kinetra/blob/main/.agents/skills/orchestrate/SKILL.md)).
 
 ## The first deploy
 

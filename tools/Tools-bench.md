@@ -1,7 +1,7 @@
-<!-- wiki_publish: tools/bench/README.md -->
+<!-- wiki_publish: wiki:Tools-bench.md -->
 # Experiment harness
 
-*Published from [`tools/bench/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/bench/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Tools-bench.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Tools-bench.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 `kinetra_bench` runs an experiment: every variant × scenario × seed of one lab, headless, each run on its own on every hardware thread, and writes one line per run that a later run, on any machine, compares equal or not. It compares a candidate with a baseline on the same seeds, within one build or across two, with confidence intervals and a verdict by the lab's objective. It also tunes a variant's parameters by CMA-ES, choosing the best worst seed ([tuning](#tuning)).
 

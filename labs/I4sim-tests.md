@@ -1,7 +1,7 @@
-<!-- wiki_publish: labs/i4sim/tests/README.md -->
+<!-- wiki_publish: wiki:I4sim-tests.md -->
 # i4sim tests
 
-*Published from [`labs/i4sim/tests/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/i4sim/tests/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`I4sim-tests.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/I4sim-tests.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 The suites that pin i4sim's behavior, the demonstrations that double as fixtures, the motion benchmark and i4sim's experiments for `kinetra_bench`, each with its latest result. The module itself is explained in the [i4sim guide](I4sim); the dated measurements behind the results are in the [measurement history](https://github.com/SMB-M87/Kinetra-Lab/wiki/i4sim-measurement-history), earlier benchmark figures in the [benchmark baselines](https://github.com/SMB-M87/Kinetra-Lab/wiki/i4sim-motion-benchmark-baselines).
 

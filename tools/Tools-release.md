@@ -1,7 +1,7 @@
-<!-- wiki_publish: tools/release/README.md -->
+<!-- wiki_publish: wiki:Tools-release.md -->
 # Windows release and web page
 
-*Published from [`tools/release/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/release/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Tools-release.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Tools-release.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 `package_windows.sh` turns a Windows cross build into `Kinetra-Lab-windows-x64.zip`, which runs without installing anything; `needs_build.sh` tells the workflow when a merge cannot change that zip, and tells [CI](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.github/workflows/ci.yml) when a pull request cannot change the build. The [release workflow](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.github/workflows/release.yml) publishes the zip with every version as a GitHub Release asset, so someone who wants to try Kinetra-Lab needs no compiler, dependencies or Git. A [version](#versions) is a tag whose release holds that zip, the video of the same commit and a text on what it adds, and nothing else is released; `release_text.sh` makes that text from the version's page in `docs/releases`. `package_web.sh` turns a web build into the site that GitHub Pages serves with every version: [the web page](#the-web-page).
 

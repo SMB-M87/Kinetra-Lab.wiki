@@ -1,7 +1,7 @@
-<!-- wiki_publish: tools/coverage/README.md -->
+<!-- wiki_publish: wiki:Tools-coverage.md -->
 # Coverage report
 
-*Published from [`tools/coverage/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/coverage/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Tools-coverage.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Tools-coverage.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 `coverage_report.py` reports which lines, functions and branches of Lab's logic the test suites run. The `coverage` preset builds the headless code with GCC's coverage counters and runs the logic suites; the script hands the counters to [gcovr](https://gcovr.com) and writes a table per module. CI does this on every push to `main` and on a manual run (the `coverage` entry of the `linux` job): the table goes into the run's summary, and every file's lines into the `coverage-report` artifact, which the [Site workflow](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.github/workflows/site.yml) publishes for `main` at [`/coverage/`](https://smb-m87.github.io/Kinetra-Lab/coverage/). It reports and sets no minimum, so a review sees what a change leaves untested.
 

@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/launcher-overlays.md -->
+<!-- wiki_publish: wiki:Launcher-overlays.md -->
 # Launcher and overlays
 
-*Published from [`docs/launcher-overlays.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/docs/launcher-overlays.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Launcher-overlays.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Launcher-overlays.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 How Lab composes Kinetra's launcher, session requests and settings overlay into one program, and which overlay policy every Lab application shares. The mechanisms themselves (menu, `SessionHost`, `run_launcher`, `SettingsOverlay`, `DebugMenu`) are Kinetra's; their contracts are in [launcher, sessions and overlays](https://github.com/SMB-M87/Kinetra/wiki/Engine-launcher-overlays).
 

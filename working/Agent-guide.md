@@ -1,7 +1,7 @@
-<!-- wiki_publish: .agents/README.md -->
+<!-- wiki_publish: wiki:Agent-guide.md -->
 # Agent guide for Kinetra-Lab
 
-*Published from [`.agents/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/.agents/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Agent-guide.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Agent-guide.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 The detail and the reasons behind Lab's [rule kernel](https://github.com/SMB-M87/Kinetra-Lab/blob/main/AGENTS.md), read on demand: open a section when the kernel or a task names it, not at the start. [Kinetra's agent guide](https://github.com/SMB-M87/Kinetra/wiki/Work-agent-guide) applies here in full; this page adds only what is specific to Lab, and Kinetra's [routing table](https://github.com/SMB-M87/Kinetra/blob/main/AGENTS.md#read-for-your-task) and Lab's in the [kernel](https://github.com/SMB-M87/Kinetra-Lab/blob/main/AGENTS.md#read-for-your-task) say which page to read for a task. Explicit user instructions take precedence.
 

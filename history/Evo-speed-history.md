@@ -1,4 +1,7 @@
+<!-- wiki_publish: wiki:history/Evo-speed-history.md -->
 # Evo speed history
+
+*Published from [`history/Evo-speed-history.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/history/Evo-speed-history.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 *Moved from [`docs/wiki/Evo-speed-history.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/47b1e433d6290b00a6c14fe0bda5774594ca3cf5/docs/wiki/Evo-speed-history.md) at commit 47b1e43.*
 

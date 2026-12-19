@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/README.md -->
+<!-- wiki_publish: wiki:Home.md -->
 # Kinetra-Lab documentation
 
-*Published from [`docs/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/docs/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Home.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Home.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Kinetra-Lab is where the [Kinetra](https://github.com/SMB-M87/Kinetra) engine is put to work: four labs (Demo, Dotio, i4sim and Evo) and the launcher `kinetra` that starts them. New here? Read the [project overview](Project-overview) first, with its videos and quick start, then pick one lab and read its page. The guides below explain the design behind the labs; how to play a lab and where its parts come from live on the lab's own page.
 
@@ -59,7 +59,7 @@ Planning, reviews, releases and how agents and the user share the work. A newcom
 | Question | Guide |
 | --- | --- |
 | What is changing now, and why? | The open pull requests and issues labelled `now`; earlier changes under [Design documents](https://github.com/SMB-M87/Kinetra-Lab/wiki/Design-documents) |
-| Which mistakes did reviews find before? | The [review checklist](https://github.com/SMB-M87/Kinetra/wiki/Skill-pr-review-checklist); its history in Lab's [review lessons](https://github.com/SMB-M87/Kinetra-Lab/wiki/Review-lessons) and [Kinetra's](https://github.com/SMB-M87/Kinetra/wiki/Review-lessons) |
+| Which mistakes did reviews find before? | The [review checklist](https://github.com/SMB-M87/Kinetra/blob/main/.agents/skills/pr-review/checklist.md); its history in Lab's [review lessons](https://github.com/SMB-M87/Kinetra-Lab/wiki/Review-lessons) and [Kinetra's](https://github.com/SMB-M87/Kinetra/wiki/Review-lessons) |
 | What is planned next, and which ideas are waiting? | Lab's [issues](https://github.com/SMB-M87/Kinetra-Lab/issues) and [Kinetra's](https://github.com/SMB-M87/Kinetra/issues) by label (`next`, `later`, `idea`; `with-kinetra` or `with-lab` for both), milestones per version, and the [roadmap board](https://github.com/users/SMB-M87/projects/8) |
 | How do agents and the user work together, and what is Lab's own in it? | [How agents work in Lab](Agents), and Kinetra's [How agents work here](https://github.com/SMB-M87/Kinetra/wiki/Work-agents) |
 | Which file or module holds a name or a capability, in one line each? | The agent maps `docs/agent-map.md` and `external/Kinetra/docs/agent-map.md`, written at a session's start by [agent_map.py](https://github.com/SMB-M87/Kinetra/wiki/Tools#agent_mappy) |

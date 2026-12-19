@@ -1,7 +1,7 @@
-<!-- wiki_publish: labs/evo/docs/bodies-and-ecology.md -->
+<!-- wiki_publish: wiki:Evo-docs-bodies-and-ecology.md -->
 # Evo: bodies and ecology
 
-*Published from [`labs/evo/docs/bodies-and-ecology.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/evo/docs/bodies-and-ecology.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Evo-docs-bodies-and-ecology.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Evo-docs-bodies-and-ecology.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 A creature's body and the genes beside its brain, movement with momentum, where food comes from under a star, and the index that finds what is near. It is a page of [Evo's guide](Evo#options-at-a-glance), which gives each option one line; a creature's life and the core terms are there.
 

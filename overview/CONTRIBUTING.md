@@ -1,7 +1,7 @@
-<!-- wiki_publish: CONTRIBUTING.md -->
+<!-- wiki_publish: wiki:CONTRIBUTING.md -->
 # Contributing
 
-*Published from [`CONTRIBUTING.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/CONTRIBUTING.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`CONTRIBUTING.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/CONTRIBUTING.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 How a change gets into Kinetra-Lab. This page only points to the pages that hold the rules.
 

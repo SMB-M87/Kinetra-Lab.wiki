@@ -1,7 +1,7 @@
-<!-- wiki_publish: labs/evo/docs/settling.md -->
+<!-- wiki_publish: wiki:Evo-docs-settling.md -->
 # Evo: settling
 
-*Published from [`labs/evo/docs/settling.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/evo/docs/settling.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Evo-docs-settling.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Evo-docs-settling.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 A settling world in full: how a camp is founded, what each craft costs and does, industry and mining, and diligence, a trait that evolves. [Evo's guide](Evo#settling-camps-fire-and-the-crafts) has the ladder of crafts, fire and know-how.
 

@@ -1,4 +1,7 @@
+<!-- wiki_publish: wiki:history/Demo-measurement-history.md -->
 # Demo measurement history
+
+*Published from [`history/Demo-measurement-history.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/history/Demo-measurement-history.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 *Moved from [`docs/wiki/Demo-measurement-history.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/ac5778a1fa40f36620ac2b5266030adeec47c358/docs/wiki/Demo-measurement-history.md) at commit ac5778a.*
 

@@ -1,7 +1,7 @@
-<!-- wiki_publish: labs/evo/docs/minds.md -->
+<!-- wiki_publish: wiki:Evo-docs-minds.md -->
 # Evo: minds
 
-*Published from [`labs/evo/docs/minds.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/evo/docs/minds.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Evo-docs-minds.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Evo-docs-minds.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Brains that remember, attend and are rewarded, and creatures that learn within a lifetime, by imitation or from experience. It is a page of [Evo's guide](Evo#options-at-a-glance), which gives each option one line; the reflex brain and the core terms are there.
 

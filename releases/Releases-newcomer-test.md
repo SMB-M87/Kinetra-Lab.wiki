@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/releases/newcomer-test.md -->
+<!-- wiki_publish: wiki:Releases-newcomer-test.md -->
 # The newcomer test
 
-*Published from [`docs/releases/newcomer-test.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/docs/releases/newcomer-test.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Releases-newcomer-test.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Releases-newcomer-test.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Fixed questions about Evo that a fresh session, without any context, answers before every version's tag, from the game and the documentation alone: the release's text, the explain cards, the READMEs reached from the [project overview](Project-overview) and the pages beside them in `labs/<lab>/docs/`, such as the cards pages (`labs/<lab>/docs/cards.md`). A question without an answer there, or with an answer the game contradicts, is a gap; every gap is closed, or filed and named in the version's text, before the tag ([issue 790](https://github.com/SMB-M87/Kinetra-Lab/issues/790)).
 
@@ -16,7 +16,7 @@ Fixed questions about Evo that a fresh session, without any context, answers bef
 
 ## How the test runs
 
-The `release-review` skill runs it, in its review of the draft before the tag and of every version ([the newcomer test](https://github.com/SMB-M87/Kinetra/wiki/Skill-release-review-steps#the-newcomer-test)). It answers each question in a line or two, with the place where the answer stood, and names each gap as **G1**, **G2** and on under *Newcomer test* in its review. The orchestrator's release step holds the tag until every gap is closed, or filed and named in the version's text ([orchestrate, step 8](https://github.com/SMB-M87/Kinetra/wiki/Skill-orchestrate-steps#8-previews-and-the-release)).
+The `release-review` skill runs it, in its review of the draft before the tag and of every version ([the newcomer test](https://github.com/SMB-M87/Kinetra/blob/main/.agents/skills/release-review/SKILL.md#the-newcomer-test)). It answers each question in a line or two, with the place where the answer stood, and names each gap as **G1**, **G2** and on under *Newcomer test* in its review. The orchestrator's release step holds the tag until every gap is closed, or filed and named in the version's text ([orchestrate, step 8](https://github.com/SMB-M87/Kinetra/blob/main/.agents/skills/orchestrate/SKILL.md#8-previews-and-the-release)).
 
 The questions are the same for every version, so a gap shows however much else changed. They ask what Evo is, not what one version added.
 

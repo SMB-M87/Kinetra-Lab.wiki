@@ -1,7 +1,7 @@
-<!-- wiki_publish: labs/dotio/tests/README.md -->
+<!-- wiki_publish: wiki:Dotio-tests.md -->
 # Dotio tests
 
-*Published from [`labs/dotio/tests/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/dotio/tests/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Dotio-tests.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Dotio-tests.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Dotio's suites, its metamorphic relations and its experiments: what each checks, how to run it, and the latest result of each experiment. The dated measurements behind those results are in the [measurement history](https://github.com/SMB-M87/Kinetra-Lab/wiki/Dotio-measurement-history). Moved out of [Dotio's guide](Dotio) by [#842](https://github.com/SMB-M87/Kinetra-Lab/issues/842).
 

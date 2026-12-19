@@ -1,4 +1,7 @@
+<!-- wiki_publish: wiki:history/Evo-decision-log.md -->
 # Evo decision log
+
+*Published from [`history/Evo-decision-log.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/history/Evo-decision-log.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 *Moved from [`docs/wiki/Evo-decision-log.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/47b1e433d6290b00a6c14fe0bda5774594ca3cf5/docs/wiki/Evo-decision-log.md) at commit 47b1e43.*
 

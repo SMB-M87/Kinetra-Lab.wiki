@@ -1,4 +1,7 @@
+<!-- wiki_publish: wiki:history/i4sim-measurement-history.md -->
 # i4sim measurement history
+
+*Published from [`history/i4sim-measurement-history.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/history/i4sim-measurement-history.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 *Moved from [`docs/wiki/i4sim-measurement-history.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/43c6654d61ce7e763900d351d7e44498f83e074f/docs/wiki/i4sim-measurement-history.md) at commit 43c6654.*
 

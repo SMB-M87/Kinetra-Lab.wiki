@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/ci.md -->
+<!-- wiki_publish: wiki:Ci.md -->
 # Continuous integration
 
-*Published from [`docs/ci.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/docs/ci.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Ci.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Ci.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Why Lab's GitHub workflows in [.github/workflows](https://github.com/SMB-M87/Kinetra-Lab/tree/main/.github/workflows) are built the way they are. Each section takes one workflow file and gives the reasons behind its triggers, permissions, concurrency groups and steps, and the traps they avoid. What a workflow checks, and which checks a pull request needs, is in [Verification in Lab](Agent-guide#verification-in-lab). Read this page before you change a workflow, so that a fix for one run does not bring back a fault that an earlier run found.
 

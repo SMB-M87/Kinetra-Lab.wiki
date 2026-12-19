@@ -1,7 +1,7 @@
-<!-- wiki_publish: tools/math_check/README.md -->
+<!-- wiki_publish: wiki:Tools-math_check.md -->
 # Mathematics check
 
-*Published from [`tools/math_check/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/math_check/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Tools-math_check.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Tools-math_check.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 `check_math.py` keeps mathematics out of Lab's applications. Geometry, interpolation, random draws and raster functions exist once, in Kinetra ([Lab's scope](Agent-guide#scope)); the script fails a pull request that adds a case to `labs/*/src` or `labs/*/include`. The cases from before the check stand in [allowlist.txt](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/math_check/allowlist.txt), which empties as the [refactor program](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-11-30-refactor-program) moves them to Kinetra.
 

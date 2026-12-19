@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/scenes.md -->
+<!-- wiki_publish: wiki:Scenes.md -->
 # Your own scenes
 
-*Published from [`docs/scenes.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/docs/scenes.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Scenes.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Scenes.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 How to change a Demo scene in a text editor and run it, without a build (#502). A scene file is a JSON file that holds walls, the player's start and the agents with their script. The built-in scenes stay as they are; a file is your variant of one. Dotio has no scene files: you pick a difficulty and play (#941).
 

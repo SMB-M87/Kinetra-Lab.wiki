@@ -1,4 +1,7 @@
+<!-- wiki_publish: wiki:history/Performance-log.md -->
 # Performance log
+
+*Published from [`history/Performance-log.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/history/Performance-log.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 *Moved from [`docs/wiki/Performance-log.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/053389ea082922c5bf76d7cd47861bcb477f57f9/docs/wiki/Performance-log.md) at commit 053389e.*
 

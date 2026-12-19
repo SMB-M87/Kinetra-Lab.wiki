@@ -1,7 +1,7 @@
-<!-- wiki_publish: labs/evo/README.md -->
+<!-- wiki_publish: wiki:Evo.md -->
 # Evo
 
-*Published from [`labs/evo/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/evo/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Evo.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Evo.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Evo is an artificial-life lab. Small creatures, each steered by a tiny neural network, first learn to move by copying the AI of the other labs: Demo's agents, Dotio's enemies and i4sim's movers.
 

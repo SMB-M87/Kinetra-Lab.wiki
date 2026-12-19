@@ -1,7 +1,7 @@
-<!-- wiki_publish: tools/ci/README.md -->
+<!-- wiki_publish: wiki:Tools-ci.md -->
 # CI tools
 
-*Published from [`tools/ci/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/ci/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Tools-ci.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Tools-ci.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 `windows_watch.py` watches every CI run of `main`. Every pull request runs both entries of CI's `windows` job (SMB-M87/Kinetra-Lab#1000), but none of the `linux` entries `sanitizers`, `fuzz` and `coverage` or the soak and slow tests; `main` runs them all. So the watch (SMB-M87/Kinetra-Lab#504, widened from the Windows entries to every job by SMB-M87/Kinetra#429) catches a break of `main` that no pull request's run showed: one that only those jobs show, or a compiler that MSYS2 updated after the last pull request. The script turns that red run into one issue, `CI red on main`, and closes the issue again at the next green run. While it is open, Kinetra's [merge_pr.py](https://github.com/SMB-M87/Kinetra/wiki/Tools#merge_prpy) merges only its repair, docs-only and pointer-only pull requests.
 

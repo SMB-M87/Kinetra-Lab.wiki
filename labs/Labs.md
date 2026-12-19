@@ -1,7 +1,7 @@
-<!-- wiki_publish: labs/README.md -->
+<!-- wiki_publish: wiki:Labs.md -->
 # Labs
 
-*Published from [`labs/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Labs.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Labs.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Applications and experiments built on the public Kinetra APIs. Each lab owns its application logic, presentation and tests; reusable engine functionality belongs in Kinetra. The [applications table](Project-overview#applications) lists their targets.
 

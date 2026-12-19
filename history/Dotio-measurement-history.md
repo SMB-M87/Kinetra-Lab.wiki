@@ -1,4 +1,7 @@
+<!-- wiki_publish: wiki:history/Dotio-measurement-history.md -->
 # Dotio measurement history
+
+*Published from [`history/Dotio-measurement-history.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/history/Dotio-measurement-history.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 *Moved from [`docs/wiki/Dotio-measurement-history.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/323841cca0a6c41930863f4c01847915b508992a/docs/wiki/Dotio-measurement-history.md) at commit 323841c.*
 

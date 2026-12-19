@@ -1,7 +1,7 @@
-<!-- wiki_publish: tools/capture/releases/v0_2_0/README.md -->
+<!-- wiki_publish: wiki:Tools-capture-releases-v0_2_0.md -->
 # The v0.2.0 video
 
-*Published from [`tools/capture/releases/v0_2_0/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/capture/releases/v0_2_0/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Tools-capture-releases-v0_2_0.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Tools-capture-releases-v0_2_0.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 The video of version `v0.2.0`: about seven minutes that pitch what is new in Evo, told by Kinetra as one story. Its thread is the question of the version: *can these creatures build something that outlives them?*
 

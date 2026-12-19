@@ -1,7 +1,7 @@
-<!-- wiki_publish: tools/bench/history/README.md -->
+<!-- wiki_publish: wiki:Tools-bench-history.md -->
 # Experiment history
 
-*Published from [`tools/bench/history/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/tools/bench/history/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Tools-bench-history.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Tools-bench-history.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 The results of the [experiment harness](Tools-bench) per commit of `main`, charted on the Pages site at [`/bench/`](https://smb-m87.github.io/Kinetra-Lab/bench/) ([#531](https://github.com/SMB-M87/Kinetra-Lab/issues/531)). Without it, a change that makes a lab worse shows only when someone runs `compare_with_main.sh` by hand; here it shows as a step in a line. CI runs each lab's standard experiment after a push to `main`, the Site workflow appends the result to the data branch `bench-data`, and draws the page from it.
 

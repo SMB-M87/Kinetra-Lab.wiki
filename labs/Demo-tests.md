@@ -1,7 +1,7 @@
-<!-- wiki_publish: labs/demo/tests/README.md -->
+<!-- wiki_publish: wiki:Demo-tests.md -->
 # Demo tests
 
-*Published from [`labs/demo/tests/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/labs/demo/tests/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Demo-tests.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/Demo-tests.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Demo's suites, its metamorphic relations and its experiments: what each checks, how to run it, and the latest result of each experiment. The dated measurements behind those results are in the [measurement history](https://github.com/SMB-M87/Kinetra-Lab/wiki/Demo-measurement-history). Moved out of [Demo's guide](Demo) by [#842](https://github.com/SMB-M87/Kinetra-Lab/issues/842).
 
