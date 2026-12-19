@@ -5,6 +5,7 @@
 
 ## [2026-12-19](Design-2026-12-19)
 
+- [docs(dotio): the killcam and run_frame (#1116)](2026-12-19-kinetra-lab-1118-docs-dotio-the-killcam-and-run-frame-1116) · [#1118](https://github.com/SMB-M87/Kinetra-Lab/pull/1118)
 - [feat(dotio): a killcam of the last five seconds in the end card](2026-12-19-kinetra-lab-1116-feat-dotio-a-killcam-of-the-last-five-seconds-in) · [#1116](https://github.com/SMB-M87/Kinetra-Lab/pull/1116)
 - [docs(diagnostics): run records, --record and --replay to a tick (#1114)](2026-12-19-kinetra-lab-1115-docs-diagnostics-run-records-record-and-replay-t) · [#1115](https://github.com/SMB-M87/Kinetra-Lab/pull/1115)
 - [feat(labs): --record and --replay with a recorded run per lab](2026-12-19-kinetra-lab-1114-feat-labs-record-and-replay-with-a-recorded-run) · [#1114](https://github.com/SMB-M87/Kinetra-Lab/pull/1114)
