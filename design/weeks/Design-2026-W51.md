@@ -5,6 +5,7 @@
 
 ## [2026-12-19](Design-2026-12-19)
 
+- [docs: point the tracing link at Kinetra's Work-usage](2026-12-19-kinetra-lab-1076-docs-point-the-tracing-link-at-kinetra-s-work-us) · [#1076](https://github.com/SMB-M87/Kinetra-Lab/pull/1076)
 - [docs(agents): the writer in Lab (#1068)](2026-12-19-kinetra-lab-1069-docs-agents-the-writer-in-lab-1068) · [#1069](https://github.com/SMB-M87/Kinetra-Lab/pull/1069)
 - [chore: no comments in Lab's own source, by script (#1002 step 2)](2026-12-19-kinetra-lab-1066-chore-no-comments-in-lab-s-own-source-by-script) · [#1066](https://github.com/SMB-M87/Kinetra-Lab/pull/1066)
 - [feat(demo,dotio): store and restore the whole state as a Kinetra snapshot (#426 step 5b)](2026-12-19-kinetra-lab-1065-feat-demo-dotio-store-and-restore-the-whole-stat) · [#1065](https://github.com/SMB-M87/Kinetra-Lab/pull/1065)
