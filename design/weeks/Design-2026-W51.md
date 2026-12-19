@@ -5,6 +5,7 @@
 
 ## [2026-12-19](Design-2026-12-19)
 
+- [docs(agent-guide): Lab's pages on the wiki branch (#1078)](2026-12-19-kinetra-lab-1081-docs-agent-guide-lab-s-pages-on-the-wiki-branch) · [#1081](https://github.com/SMB-M87/Kinetra-Lab/pull/1081)
 - [docs(evo): phone layout in the reference, decisions and tests pages (#1074)](2026-12-19-kinetra-lab-1080-docs-evo-phone-layout-in-the-reference-decisions) · [#1080](https://github.com/SMB-M87/Kinetra-Lab/pull/1080)
 - [docs: Lab's explaining pages move to the wiki branch](2026-12-19-kinetra-lab-1078-docs-lab-s-explaining-pages-move-to-the-wiki-bra) · [#1078](https://github.com/SMB-M87/Kinetra-Lab/pull/1078)
 - [docs: point the tracing link at Kinetra's Work-usage](2026-12-19-kinetra-lab-1076-docs-point-the-tracing-link-at-kinetra-s-work-us) · [#1076](https://github.com/SMB-M87/Kinetra-Lab/pull/1076)
