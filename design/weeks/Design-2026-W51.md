@@ -10,6 +10,7 @@
 - [docs: Lab's explaining pages move to the wiki branch](2026-12-19-kinetra-lab-1078-docs-lab-s-explaining-pages-move-to-the-wiki-bra) · [#1078](https://github.com/SMB-M87/Kinetra-Lab/pull/1078)
 - [docs: point the tracing link at Kinetra's Work-usage](2026-12-19-kinetra-lab-1076-docs-point-the-tracing-link-at-kinetra-s-work-us) · [#1076](https://github.com/SMB-M87/Kinetra-Lab/pull/1076)
 - [feat(evo): phone layout: the buttons are the hand, a half-width map, statistics on a folding panel](2026-12-19-kinetra-lab-1074-feat-evo-phone-layout-the-buttons-are-the-hand-a) · [#1074](https://github.com/SMB-M87/Kinetra-Lab/pull/1074)
+- [fix(dotio): the FIRE stick shoots where the thumb points, at once (#1072)](2026-12-19-kinetra-lab-1073-fix-dotio-the-fire-stick-shoots-where-the-thumb) · [#1073](https://github.com/SMB-M87/Kinetra-Lab/pull/1073)
 - [docs(agents): the writer in Lab (#1068)](2026-12-19-kinetra-lab-1069-docs-agents-the-writer-in-lab-1068) · [#1069](https://github.com/SMB-M87/Kinetra-Lab/pull/1069)
 - [chore: no comments in Lab's own source, by script (#1002 step 2)](2026-12-19-kinetra-lab-1066-chore-no-comments-in-lab-s-own-source-by-script) · [#1066](https://github.com/SMB-M87/Kinetra-Lab/pull/1066)
 - [feat(demo,dotio): store and restore the whole state as a Kinetra snapshot (#426 step 5b)](2026-12-19-kinetra-lab-1065-feat-demo-dotio-store-and-restore-the-whole-stat) · [#1065](https://github.com/SMB-M87/Kinetra-Lab/pull/1065)
