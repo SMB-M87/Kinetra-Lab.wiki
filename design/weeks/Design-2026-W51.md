@@ -5,6 +5,7 @@
 
 ## [2026-12-19](Design-2026-12-19)
 
+- [docs(wiki): Demo pages reviewed and redrawn (#1003, step 3)](2026-12-19-kinetra-lab-1093-docs-wiki-demo-pages-reviewed-and-redrawn-1003-s) · [#1093](https://github.com/SMB-M87/Kinetra-Lab/pull/1093)
 - [docs(wiki): shared code and launcher pages, step 2 of #1003](2026-12-19-kinetra-lab-1092-docs-wiki-shared-code-and-launcher-pages-step-2) · [#1092](https://github.com/SMB-M87/Kinetra-Lab/pull/1092)
 - [docs(evo, i4sim, labs): pointer-only camera, a left drag pans and a still click keeps its meaning (#1082)](2026-12-19-kinetra-lab-1091-docs-evo-i4sim-labs-pointer-only-camera-a-left-d) · [#1091](https://github.com/SMB-M87/Kinetra-Lab/pull/1091)
 - [docs(ci): the Pages gate of After CI and the PyYAML guard (#1089)](2026-12-19-kinetra-lab-1090-docs-ci-the-pages-gate-of-after-ci-and-the-pyyam) · [#1090](https://github.com/SMB-M87/Kinetra-Lab/pull/1090)
