@@ -5,6 +5,7 @@
 
 ## [2026-12-20](Design-2026-12-20)
 
+- [docs(evo-tests): the OS cursor lock of Evo's graphics tests (#1208)](2026-12-20-kinetra-lab-1210-docs-evo-tests-the-os-cursor-lock-of-evo-s-graph) · [#1210](https://github.com/SMB-M87/Kinetra-Lab/pull/1210)
 - [test(evo): keep the real OS cursor out of the hand-ring tests' race](2026-12-20-kinetra-lab-1208-test-evo-keep-the-real-os-cursor-out-of-the-hand) · [#1208](https://github.com/SMB-M87/Kinetra-Lab/pull/1208)
 - [docs(dotio): the agent channel steers, observes and ends an episode (#1196)](2026-12-20-kinetra-lab-1207-docs-dotio-the-agent-channel-steers-observes-and) · [#1207](https://github.com/SMB-M87/Kinetra-Lab/pull/1207)
 - [docs(evo): direction C, PLAY and LAB in one large world (#1195)](2026-12-20-kinetra-lab-1197-docs-evo-direction-c-play-and-lab-in-one-large-w) · [#1197](https://github.com/SMB-M87/Kinetra-Lab/pull/1197)
