@@ -5,6 +5,7 @@
 
 ## [2026-12-20](Design-2026-12-20)
 
+- [Evo: requirements and an overhaul, direction C with one large world (#1174)](2026-12-20-kinetra-lab-1195-evo-requirements-and-an-overhaul-direction-c-wit) · [#1195](https://github.com/SMB-M87/Kinetra-Lab/pull/1195)
 - [docs(dotio): end screen buttons as one centred row (#1190)](2026-12-20-kinetra-lab-1192-docs-dotio-end-screen-buttons-as-one-centred-row) · [#1192](https://github.com/SMB-M87/Kinetra-Lab/pull/1192)
 - [fix(dotio): the death overview's buttons on one centred row](2026-12-20-kinetra-lab-1190-fix-dotio-the-death-overview-s-buttons-on-one-ce) · [#1190](https://github.com/SMB-M87/Kinetra-Lab/pull/1190)
 - [refactor(launcher): one table for the --variant names](2026-12-20-kinetra-lab-1184-refactor-launcher-one-table-for-the-variant-name) · [#1184](https://github.com/SMB-M87/Kinetra-Lab/pull/1184)
