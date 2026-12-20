@@ -5,6 +5,7 @@
 
 ## [2026-12-20](Design-2026-12-20)
 
+- [fix(launcher): on the web every EXIT and Evo's Escape return to the launcher menu](2026-12-20-kinetra-lab-1158-fix-launcher-on-the-web-every-exit-and-evo-s-esc) · [#1158](https://github.com/SMB-M87/Kinetra-Lab/pull/1158)
 - [docs(shared): the ? button's finger target in the guide (#1153)](2026-12-20-kinetra-lab-1154-docs-shared-the-button-s-finger-target-in-the-gu) · [#1154](https://github.com/SMB-M87/Kinetra-Lab/pull/1154)
 - [fix(ui): a tap beside the small ? button on a phone reaches it](2026-12-20-kinetra-lab-1153-fix-ui-a-tap-beside-the-small-button-on-a-phone) · [#1153](https://github.com/SMB-M87/Kinetra-Lab/pull/1153)
 - [docs(evo): hunger before the way across, its measurement and the hand's ring (#1139)](2026-12-20-kinetra-lab-1152-docs-evo-hunger-before-the-way-across-its-measur) · [#1152](https://github.com/SMB-M87/Kinetra-Lab/pull/1152)
