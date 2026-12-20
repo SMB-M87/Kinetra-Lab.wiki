@@ -5,6 +5,7 @@
 
 ## [2026-12-20](Design-2026-12-20)
 
+- [Evo: every card starts at once; the eight school cards leave the launcher](2026-12-20-kinetra-lab-1212-evo-every-card-starts-at-once-the-eight-school-c) · [#1212](https://github.com/SMB-M87/Kinetra-Lab/pull/1212)
 - [docs(i4sim): a closed aisle and a rush order as disruptions (#1188)](2026-12-20-kinetra-lab-1211-docs-i4sim-a-closed-aisle-and-a-rush-order-as-di) · [#1211](https://github.com/SMB-M87/Kinetra-Lab/pull/1211)
 - [docs(evo-tests): the OS cursor lock of Evo's graphics tests (#1208)](2026-12-20-kinetra-lab-1210-docs-evo-tests-the-os-cursor-lock-of-evo-s-graph) · [#1210](https://github.com/SMB-M87/Kinetra-Lab/pull/1210)
 - [test(evo): keep the real OS cursor out of the hand-ring tests' race](2026-12-20-kinetra-lab-1208-test-evo-keep-the-real-os-cursor-out-of-the-hand) · [#1208](https://github.com/SMB-M87/Kinetra-Lab/pull/1208)
