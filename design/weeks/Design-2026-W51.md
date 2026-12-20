@@ -5,6 +5,7 @@
 
 ## [2026-12-20](Design-2026-12-20)
 
+- [docs(evo): the statistics sheet behind STATS (#1213)](2026-12-20-kinetra-lab-1216-docs-evo-the-statistics-sheet-behind-stats-1213) · [#1216](https://github.com/SMB-M87/Kinetra-Lab/pull/1216)
 - [docs(dotio): the agent player (#1209)](2026-12-20-kinetra-lab-1215-docs-dotio-the-agent-player-1209) · [#1215](https://github.com/SMB-M87/Kinetra-Lab/pull/1215)
 - [docs(launcher, evo): three Evo cards, no school wait (#1212)](2026-12-20-kinetra-lab-1214-docs-launcher-evo-three-evo-cards-no-school-wait) · [#1214](https://github.com/SMB-M87/Kinetra-Lab/pull/1214)
 - [feat(evo): statistics leave the play screen; STATS opens them as a sheet](2026-12-20-kinetra-lab-1213-feat-evo-statistics-leave-the-play-screen-stats) · [#1213](https://github.com/SMB-M87/Kinetra-Lab/pull/1213)
