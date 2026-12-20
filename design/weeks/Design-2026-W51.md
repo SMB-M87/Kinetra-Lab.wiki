@@ -5,6 +5,7 @@
 
 ## [2026-12-20](Design-2026-12-20)
 
+- [docs(dotio): the agent player (#1209)](2026-12-20-kinetra-lab-1215-docs-dotio-the-agent-player-1209) · [#1215](https://github.com/SMB-M87/Kinetra-Lab/pull/1215)
 - [docs(launcher, evo): three Evo cards, no school wait (#1212)](2026-12-20-kinetra-lab-1214-docs-launcher-evo-three-evo-cards-no-school-wait) · [#1214](https://github.com/SMB-M87/Kinetra-Lab/pull/1214)
 - [Evo: every card starts at once; the eight school cards leave the launcher](2026-12-20-kinetra-lab-1212-evo-every-card-starts-at-once-the-eight-school-c) · [#1212](https://github.com/SMB-M87/Kinetra-Lab/pull/1212)
 - [docs(i4sim): a closed aisle and a rush order as disruptions (#1188)](2026-12-20-kinetra-lab-1211-docs-i4sim-a-closed-aisle-and-a-rush-order-as-di) · [#1211](https://github.com/SMB-M87/Kinetra-Lab/pull/1211)
