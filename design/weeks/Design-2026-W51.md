@@ -5,6 +5,7 @@
 
 ## [2026-12-20](Design-2026-12-20)
 
+- [feat(motion): Lab uses the motion mechanism](2026-12-20-kinetra-lab-1163-feat-motion-lab-uses-the-motion-mechanism) · [#1163](https://github.com/SMB-M87/Kinetra-Lab/pull/1163)
 - [docs(Tools-web): the web smoke's exit check (#1161)](2026-12-20-kinetra-lab-1162-docs-tools-web-the-web-smoke-s-exit-check-1161) · [#1162](https://github.com/SMB-M87/Kinetra-Lab/pull/1162)
 - [fix(web): the exit smoke finds EXIT by state, not a fragile pixel run](2026-12-20-kinetra-lab-1161-fix-web-the-exit-smoke-finds-exit-by-state-not-a) · [#1161](https://github.com/SMB-M87/Kinetra-Lab/pull/1161)
 - [docs(launcher): EXIT on the web returns to the menu (#1158)](2026-12-20-kinetra-lab-1160-docs-launcher-exit-on-the-web-returns-to-the-men) · [#1160](https://github.com/SMB-M87/Kinetra-Lab/pull/1160)
