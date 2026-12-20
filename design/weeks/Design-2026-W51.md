@@ -5,6 +5,7 @@
 
 ## [2026-12-20](Design-2026-12-20)
 
+- [docs(i4sim): side by side on one seed (#1165)](2026-12-20-kinetra-lab-1183-docs-i4sim-side-by-side-on-one-seed-1165) · [#1183](https://github.com/SMB-M87/Kinetra-Lab/pull/1183)
 - [docs(i4sim): live disruptions, the chip, recovery and the scripted scenario (#1166)](2026-12-20-kinetra-lab-1182-docs-i4sim-live-disruptions-the-chip-recovery-an) · [#1182](https://github.com/SMB-M87/Kinetra-Lab/pull/1182)
 - [chore(kinetra): record Kinetra main 9d37164 (Key::b, settings panel finger taps)](2026-12-20-kinetra-lab-1181-chore-kinetra-record-kinetra-main-9d37164-key-b) · [#1181](https://github.com/SMB-M87/Kinetra-Lab/pull/1181)
 - [docs(labs): the guide keeps the card clear of the touch controls, a menu key hides them (#1157)](2026-12-20-kinetra-lab-1180-docs-labs-the-guide-keeps-the-card-clear-of-the) · [#1180](https://github.com/SMB-M87/Kinetra-Lab/pull/1180)
