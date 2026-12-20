@@ -11,6 +11,7 @@
 - [fix(hud): the touch HUD keeps its start when a statistic changes width](2026-12-20-kinetra-lab-1178-fix-hud-the-touch-hud-keeps-its-start-when-a-sta) · [#1178](https://github.com/SMB-M87/Kinetra-Lab/pull/1178)
 - [docs(dotio): the end card's fit on a phone (#1176)](2026-12-20-kinetra-lab-1177-docs-dotio-the-end-card-s-fit-on-a-phone-1176) · [#1177](https://github.com/SMB-M87/Kinetra-Lab/pull/1177)
 - [fix(dotio): the death overview on a phone shows the killcam and every button](2026-12-20-kinetra-lab-1176-fix-dotio-the-death-overview-on-a-phone-shows-th) · [#1176](https://github.com/SMB-M87/Kinetra-Lab/pull/1176)
+- [feat(i4sim): live disruptions, a chip to break a mover or stop a producer (#493)](2026-12-20-kinetra-lab-1166-feat-i4sim-live-disruptions-a-chip-to-break-a-mo) · [#1166](https://github.com/SMB-M87/Kinetra-Lab/pull/1166)
 - [docs: calm mode through the launcher, Demo sparks and shake (#1163)](2026-12-20-kinetra-lab-1164-docs-calm-mode-through-the-launcher-demo-sparks) · [#1164](https://github.com/SMB-M87/Kinetra-Lab/pull/1164)
 - [feat(motion): Lab uses the motion mechanism](2026-12-20-kinetra-lab-1163-feat-motion-lab-uses-the-motion-mechanism) · [#1163](https://github.com/SMB-M87/Kinetra-Lab/pull/1163)
 - [docs(Tools-web): the web smoke's exit check (#1161)](2026-12-20-kinetra-lab-1162-docs-tools-web-the-web-smoke-s-exit-check-1161) · [#1162](https://github.com/SMB-M87/Kinetra-Lab/pull/1162)
