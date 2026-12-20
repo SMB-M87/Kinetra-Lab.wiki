@@ -5,6 +5,7 @@
 
 ## [2026-12-20](Design-2026-12-20)
 
+- [docs(dotio): the killcam fades in with the end card (#1124)](2026-12-20-kinetra-lab-1125-docs-dotio-the-killcam-fades-in-with-the-end-car) · [#1125](https://github.com/SMB-M87/Kinetra-Lab/pull/1125)
 - [fix(dotio): the killcam fades in with the end card](2026-12-20-kinetra-lab-1124-fix-dotio-the-killcam-fades-in-with-the-end-card) · [#1124](https://github.com/SMB-M87/Kinetra-Lab/pull/1124)
 
 ## [2026-12-19](Design-2026-12-19)
