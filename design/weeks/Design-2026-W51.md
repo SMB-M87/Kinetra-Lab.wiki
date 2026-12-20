@@ -5,6 +5,7 @@
 
 ## [2026-12-20](Design-2026-12-20)
 
+- [docs(i4sim): the run report (#1140)](2026-12-20-kinetra-lab-1151-docs-i4sim-the-run-report-1140) · [#1151](https://github.com/SMB-M87/Kinetra-Lab/pull/1151)
 - [docs(coverage): the gate label, Evo out of the preset and the step's margin (#1143)](2026-12-20-kinetra-lab-1146-docs-coverage-the-gate-label-evo-out-of-the-pres) · [#1146](https://github.com/SMB-M87/Kinetra-Lab/pull/1146)
 - [docs(saved data): the Linux downloads folder from user-dirs.dirs (#1135)](2026-12-20-kinetra-lab-1145-docs-saved-data-the-linux-downloads-folder-from) · [#1145](https://github.com/SMB-M87/Kinetra-Lab/pull/1145)
 - [ci(coverage): leave the gates and Evo's suites out of the coverage preset, and report the step's margin](2026-12-20-kinetra-lab-1143-ci-coverage-leave-the-gates-and-evo-s-suites-out) · [#1143](https://github.com/SMB-M87/Kinetra-Lab/pull/1143)
