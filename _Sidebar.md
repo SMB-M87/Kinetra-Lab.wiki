@@ -10,15 +10,23 @@
 </details>
 
 <details open>
-<summary><b>Labs</b> (13)</summary>
+<summary><b>Labs</b> (21)</summary>
 
 - [Labs](Labs)
 - [System architecture](Shared-architecture)
-- [Saved data](Shared-saved-data)
+- [Overview](Shared-saved-data)
+- [Documents and large files](Shared-saved-data-documents)
+- [Saved settings](Shared-saved-data-settings)
+- [Scene files](Shared-saved-data-scenes)
+- [Moving your data](Shared-saved-data-moving)
 - [Diagnostics](Shared-diagnostics)
 - [External dependencies](Shared-external)
 - [Performance](Shared-performance)
 - [Windows](Shared-windows)
+- [Shared code](Shared-code)
+- [Explain cards](Shared-cards)
+- [Look and sound](Shared-look)
+- [Touch and pointer](Shared-controls)
 - [Demo cards](Demo-docs-cards)
 - [Dotio cards](Dotio-docs-cards)
 - [Evo cards](Evo-docs-cards)
@@ -71,9 +79,11 @@
 </details>
 
 <details>
-<summary><b>Releases</b> (8)</summary>
+<summary><b>Releases</b> (10)</summary>
 
 - [Overview](Releases)
+- [Making a version](Releases-making)
+- [When and what](Releases-rules)
 - [The newcomer test](Releases-newcomer-test)
 - [Kinetra-Lab v0.1.0](Releases-v0.1.0)
 - [Kinetra-Lab v0.2.0 — Evo gets a world of its own](Releases-v0.2.0)
@@ -85,12 +95,10 @@
 </details>
 
 <details open>
-<summary><b>Way of working</b> (10)</summary>
+<summary><b>Way of working</b> (8)</summary>
 
 - [Overview](Work)
-- [Contributing](Work-contributing)
 - [Agent guide for Kinetra-Lab](Work-agent-guide)
-- [How agents work in Lab](Work-agents)
 - [Overview](Work-ci)
 - [What a pull request must pass](Work-ci-gate)
 - [The build jobs](Work-ci-jobs)
@@ -239,9 +247,12 @@
 </details>
 
 <details open>
-<summary><b>Launcher</b> (2)</summary>
+<summary><b>Launcher</b> (5)</summary>
 
 - [Overview](Launcher)
+- [Launcher options](Launcher-options)
+- [Scenes and data](Launcher-files)
+- [Launcher code](Launcher-code)
 - [Launcher and overlays](Launcher-overlays)
 
 </details>
