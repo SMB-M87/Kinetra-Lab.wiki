@@ -5,6 +5,7 @@
 
 ## [2026-12-21](Design-2026-12-21)
 
+- [refactor(lab): logic writes no files, and a check keeps it so (#475 step 1)](2026-12-21-kinetra-lab-1226-refactor-lab-logic-writes-no-files-and-a-check-k) · [#1226](https://github.com/SMB-M87/Kinetra-Lab/pull/1226)
 - [fix(inspector): a finger drag scrolls the inspection card on a phone](2026-12-21-kinetra-lab-1224-fix-inspector-a-finger-drag-scrolls-the-inspecti) · [#1224](https://github.com/SMB-M87/Kinetra-Lab/pull/1224)
 - [docs(dotio): the agent's training, its table and how to watch its round (#1218)](2026-12-21-kinetra-lab-1222-docs-dotio-the-agent-s-training-its-table-and-ho) · [#1222](https://github.com/SMB-M87/Kinetra-Lab/pull/1222)
 - [docs(evo): a phone's statistics behind STATS, not a folding panel (#1213)](2026-12-21-kinetra-lab-1220-docs-evo-a-phone-s-statistics-behind-stats-not-a) · [#1220](https://github.com/SMB-M87/Kinetra-Lab/pull/1220)
