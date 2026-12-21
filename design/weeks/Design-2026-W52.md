@@ -5,6 +5,7 @@
 
 ## [2026-12-21](Design-2026-12-21)
 
+- [refactor(shared): read the window default from Kinetra](2026-12-21-kinetra-lab-1228-refactor-shared-read-the-window-default-from-kin) · [#1228](https://github.com/SMB-M87/Kinetra-Lab/pull/1228)
 - [docs(tools, saved data, evo, i4sim): logic file access check and line files (#1226)](2026-12-21-kinetra-lab-1227-docs-tools-saved-data-evo-i4sim-logic-file-acces) · [#1227](https://github.com/SMB-M87/Kinetra-Lab/pull/1227)
 - [refactor(lab): logic writes no files, and a check keeps it so (#475 step 1)](2026-12-21-kinetra-lab-1226-refactor-lab-logic-writes-no-files-and-a-check-k) · [#1226](https://github.com/SMB-M87/Kinetra-Lab/pull/1226)
 - [fix(inspector): a finger drag scrolls the inspection card on a phone](2026-12-21-kinetra-lab-1224-fix-inspector-a-finger-drag-scrolls-the-inspecti) · [#1224](https://github.com/SMB-M87/Kinetra-Lab/pull/1224)
