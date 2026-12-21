@@ -5,6 +5,7 @@
 
 ## [2026-12-21](Design-2026-12-21)
 
+- [docs(i4sim): the UPS meter under the statistics line (#1233)](2026-12-21-kinetra-lab-1234-docs-i4sim-the-ups-meter-under-the-statistics-li) · [#1234](https://github.com/SMB-M87/Kinetra-Lab/pull/1234)
 - [feat(i4sim): a meter under the UPS number](2026-12-21-kinetra-lab-1233-feat-i4sim-a-meter-under-the-ups-number) · [#1233](https://github.com/SMB-M87/Kinetra-Lab/pull/1233)
 - [docs(i4sim): restart from the RESTART FLOOR row, no touch button (#1231)](2026-12-21-kinetra-lab-1232-docs-i4sim-restart-from-the-restart-floor-row-no) · [#1232](https://github.com/SMB-M87/Kinetra-Lab/pull/1232)
 - [feat(i4sim): restart from a RESTART FLOOR row in the debug menu](2026-12-21-kinetra-lab-1231-feat-i4sim-restart-from-a-restart-floor-row-in-t) · [#1231](https://github.com/SMB-M87/Kinetra-Lab/pull/1231)
