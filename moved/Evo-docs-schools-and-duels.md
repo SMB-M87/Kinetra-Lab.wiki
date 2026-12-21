@@ -11,7 +11,7 @@ Now at [Evo-schools-and-duels: Table of contents](Evo-schools-and-duels#table-of
 
 ## Concepts
 
-Now at [Evo-schools-and-duels: Concepts](Evo-schools-and-duels#concepts).
+Now at [Evo-schools-and-duels: Concepts](Evo-schools-and-duels).
 
 ## The labs' schools
 

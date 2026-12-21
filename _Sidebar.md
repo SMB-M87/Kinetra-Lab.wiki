@@ -136,10 +136,22 @@
 </details>
 
 <details open>
-<summary><b>Evo</b> (28)</summary>
+<summary><b>Evo</b> (41)</summary>
 
 - [Overview](Evo)
-- [Reference](Evo-reference)
+- [Playing Evo](Evo-playing)
+- [The hand](Evo-hand)
+- [Reading the world](Evo-window)
+- [Statistics and map](Evo-panels)
+- [The life of a creature](Evo-creature)
+- [How the code is laid out](Evo-structure)
+- [What must stay true](Evo-contracts)
+- [Changing Evo](Evo-changing)
+- [Overview](Evo-reference)
+- [Options for a world](Evo-reference-world)
+- [Options for a run](Evo-reference-runs)
+- [Stored generations and worlds](Evo-reference-files)
+- [Observed runs](Evo-reference-observed)
 - [Bodies and ecology](Evo-bodies-and-ecology)
 - [Redesign: one line, from a creature to a village](Evo-redesign)
 - [Settling](Evo-settling)
@@ -166,6 +178,7 @@
 - [Testing camps, one line, night and river](Evo-tests-settling)
 - [Testing files, replays and the program](Evo-tests-storage)
 - [Testing the window and the hand](Evo-tests-window)
+- [What is still open in Evo](Evo-open)
 
 </details>
 
