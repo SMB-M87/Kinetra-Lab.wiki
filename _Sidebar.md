@@ -29,7 +29,7 @@
 </details>
 
 <details>
-<summary><b>Tools</b> (19)</summary>
+<summary><b>Tools</b> (20)</summary>
 
 - [Overview](Tools)
 - [Experiment harness](Tools-bench)
@@ -44,6 +44,7 @@
 - [Observing Evo on many seeds](Tools-evo_observe)
 - [The v0.3.0 measurement batch](Tools-evo_observe-examples-v0_3_0)
 - [Mathematics check](Tools-math_check)
+- [Logic file access check](Tools-logic_io)
 - [Progress page](Tools-progress)
 - [Windows release and web page](Tools-release)
 - [clang-tidy on changed files](Tools-tidy)
@@ -86,10 +87,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (621)</summary>
+<summary><b>Design documents</b> (622)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (504)
+- [December 2026](Design-2026-12) (505)
 - [November 2026](Design-2026-11) (117)
 
 </details>
