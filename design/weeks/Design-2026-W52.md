@@ -5,6 +5,7 @@
 
 ## [2026-12-21](Design-2026-12-21)
 
+- [feat(demo): a ring at each action and the neutral shake](2026-12-21-kinetra-lab-1254-feat-demo-a-ring-at-each-action-and-the-neutral) · [#1254](https://github.com/SMB-M87/Kinetra-Lab/pull/1254)
 - [feat(i4sim): a calm status strip and a fading message card](2026-12-21-kinetra-lab-1236-feat-i4sim-a-calm-status-strip-and-a-fading-mess) · [#1236](https://github.com/SMB-M87/Kinetra-Lab/pull/1236)
 - [feat(i4sim): a meter under the UPS number](2026-12-21-kinetra-lab-1233-feat-i4sim-a-meter-under-the-ups-number) · [#1233](https://github.com/SMB-M87/Kinetra-Lab/pull/1233)
 - [feat(i4sim): restart from a RESTART FLOOR row in the debug menu](2026-12-21-kinetra-lab-1231-feat-i4sim-restart-from-a-restart-floor-row-in-t) · [#1231](https://github.com/SMB-M87/Kinetra-Lab/pull/1231)
