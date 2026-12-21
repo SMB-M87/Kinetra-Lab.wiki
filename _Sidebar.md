@@ -123,9 +123,16 @@
 </details>
 
 <details open>
-<summary><b>Dotio</b> (2)</summary>
+<summary><b>Dotio</b> (9)</summary>
 
 - [Overview](Dotio)
+- [Playing Dotio](Dotio-playing)
+- [How an enemy decides](Dotio-enemies)
+- [The endless maze](Dotio-maze)
+- [When you die](Dotio-rounds)
+- [One seed, one run](Dotio-ticks)
+- [An agent that plays Dotio](Dotio-agent)
+- [Changing Dotio](Dotio-code)
 - [Tests](Dotio-tests)
 
 </details>
