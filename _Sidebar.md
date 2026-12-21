@@ -29,12 +29,23 @@
 </details>
 
 <details>
-<summary><b>Tools</b> (18)</summary>
+<summary><b>Tools</b> (29)</summary>
 
 - [Overview](Tools)
-- [Experiment harness](Tools-bench)
+- [Overview](Tools-bench)
+- [Running an experiment](Tools-bench-run)
+- [Comparing and the verdict](Tools-bench-compare)
+- [Gates](Tools-bench-gates)
+- [Metamorphic relations](Tools-bench-relations)
+- [Tuning a variant](Tools-bench-tuning)
+- [Changing the harness](Tools-bench-change)
+- [Experiment history](Tools-bench-history)
 - [Overview](Tools-capture)
+- [How a scene is filmed](Tools-capture-scenes)
+- [A version's video](Tools-capture-video)
+- [Changing the captures](Tools-capture-change)
 - [Shorts](Tools-capture-shorts)
+- [Writing a short](Tools-capture-shorts-script)
 - [The v0.2.0 video](Tools-capture-releases-v0_2_0)
 - [The v0.3.0 video](Tools-capture-releases-v0_3_0)
 - [Shorts of v0.2.0](Tools-capture-shorts-v0_2_0)
@@ -74,13 +85,18 @@
 </details>
 
 <details open>
-<summary><b>Way of working</b> (5)</summary>
+<summary><b>Way of working</b> (10)</summary>
 
 - [Overview](Work)
 - [Contributing](Work-contributing)
 - [Agent guide for Kinetra-Lab](Work-agent-guide)
 - [How agents work in Lab](Work-agents)
-- [Continuous integration](Work-ci)
+- [Overview](Work-ci)
+- [What a pull request must pass](Work-ci-gate)
+- [The build jobs](Work-ci-jobs)
+- [After a merge](Work-ci-site)
+- [Release and video workflows](Work-ci-release)
+- [Housekeeping workflows](Work-ci-housekeeping)
 
 </details>
 
@@ -112,10 +128,20 @@
 </details>
 
 <details open>
-<summary><b>Demo</b> (3)</summary>
+<summary><b>Demo</b> (13)</summary>
 
 - [Overview](Demo)
-- [Tests](Demo-tests)
+- [Playing Demo](Demo-playing)
+- [A world that follows the player](Demo-streaming)
+- [What the agents do](Demo-agents)
+- [One tick of Demo](Demo-tick)
+- [How Demo is built](Demo-architecture)
+- [Changing Demo](Demo-changing)
+- [Overview](Demo-tests)
+- [Scenes turned, moved and reordered](Demo-tests-metamorphic)
+- [Running Demo's experiments](Demo-tests-experiments)
+- [Convergence, the guarantee and tuning](Demo-tests-checks)
+- [Smoother paths and shared routes](Demo-tests-paths)
 - [Your own scenes](Demo-scenes)
 
 </details>
@@ -183,11 +209,32 @@
 </details>
 
 <details open>
-<summary><b>i4sim</b> (3)</summary>
+<summary><b>i4sim</b> (24)</summary>
 
 - [Overview](I4sim)
+- [Playing i4sim](I4sim-playing)
+- [Running i4sim from the command line](I4sim-command-line)
+- [The run report](I4sim-run-report)
+- [Breaking things on purpose](I4sim-disruptions)
+- [Two runs side by side](I4sim-comparison)
+- [How a mover moves](I4sim-motion)
+- [Keeping movers apart](I4sim-safety)
 - [Factory simulation architecture](I4sim-architecture)
-- [Tests](I4sim-tests)
+- [From order to product](I4sim-production)
+- [Traffic policies](I4sim-traffic)
+- [Parking and leaving](I4sim-parking)
+- [When a mover gets stuck](I4sim-stalls)
+- [Passing head-on](I4sim-passing)
+- [Changing i4sim](I4sim-changing)
+- [Differences and open points](I4sim-differences)
+- [Overview](I4sim-tests)
+- [What i4sim's suites cover](I4sim-tests-suites)
+- [Runs pinned to one line](I4sim-tests-golden)
+- [A factory turned, moved and relabeled](I4sim-tests-metamorphic)
+- [Running i4sim's experiments](I4sim-tests-experiments)
+- [What a run measures](I4sim-tests-metrics)
+- [The standing checks](I4sim-tests-checks)
+- [Fuzzing blueprints](I4sim-tests-fuzzing)
 
 </details>
 
