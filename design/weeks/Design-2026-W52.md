@@ -9,6 +9,7 @@
 - [feat(dotio): the PLAN layer draws which enemies hunt together and what they expect](2026-12-22-kinetra-lab-1470-feat-dotio-the-plan-layer-draws-which-enemies-hu) · [#1470](https://github.com/SMB-M87/Kinetra-Lab/pull/1470)
 - [fix(labs): a press on the toolbar above an end screen stays with it](2026-12-22-kinetra-lab-1469-fix-labs-a-press-on-the-toolbar-above-an-end-scr) · [#1469](https://github.com/SMB-M87/Kinetra-Lab/pull/1469)
 - [refactor(labs): the scrub round, part two: the HUD from the engine, cards from the labels](2026-12-22-kinetra-lab-1466-refactor-labs-the-scrub-round-part-two-the-hud-f) · [#1466](https://github.com/SMB-M87/Kinetra-Lab/pull/1466)
+- [feat(skatepark): materials, murals, surroundings and the hour of the day](2026-12-22-kinetra-lab-1463-feat-skatepark-materials-murals-surroundings-and) · [#1463](https://github.com/SMB-M87/Kinetra-Lab/pull/1463)
 - [feat(i4sim): let routes break ties by the direction of travel (#380)](2026-12-22-kinetra-lab-1461-feat-i4sim-let-routes-break-ties-by-the-directio) · [#1461](https://github.com/SMB-M87/Kinetra-Lab/pull/1461)
 - [test(i4sim): measure how paths look and gate them in paths.json (#247)](2026-12-22-kinetra-lab-1459-test-i4sim-measure-how-paths-look-and-gate-them) · [#1459](https://github.com/SMB-M87/Kinetra-Lab/pull/1459)
 - [refactor(labs): derive a debug row's explain card from its label](2026-12-22-kinetra-lab-1457-refactor-labs-derive-a-debug-row-s-explain-card) · [#1457](https://github.com/SMB-M87/Kinetra-Lab/pull/1457)
