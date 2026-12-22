@@ -5,6 +5,7 @@
 
 ## [2026-12-22](Design-2026-12-22)
 
+- [feat(evo): the family in one bar, and a line that learns its ford](2026-12-22-kinetra-lab-1477-feat-evo-the-family-in-one-bar-and-a-line-that-l) · [#1477](https://github.com/SMB-M87/Kinetra-Lab/pull/1477)
 - [fix(skatepark): a rider who holds a thin lip between the wheels falls](2026-12-22-kinetra-lab-1475-fix-skatepark-a-rider-who-holds-a-thin-lip-betwe) · [#1475](https://github.com/SMB-M87/Kinetra-Lab/pull/1475)
 - [feat(dotio): the PLAN layer draws which enemies hunt together and what they expect](2026-12-22-kinetra-lab-1470-feat-dotio-the-plan-layer-draws-which-enemies-hu) · [#1470](https://github.com/SMB-M87/Kinetra-Lab/pull/1470)
 - [fix(labs): a press on the toolbar above an end screen stays with it](2026-12-22-kinetra-lab-1469-fix-labs-a-press-on-the-toolbar-above-an-end-scr) · [#1469](https://github.com/SMB-M87/Kinetra-Lab/pull/1469)
