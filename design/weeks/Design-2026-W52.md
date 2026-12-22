@@ -12,6 +12,7 @@
 - [fix(dotio): the REPLAYS buttons take two rows where a label would not fit](2026-12-22-kinetra-lab-1395-fix-dotio-the-replays-buttons-take-two-rows-wher) · [#1395](https://github.com/SMB-M87/Kinetra-Lab/pull/1395)
 - [test: repair six empty checks in Evo, i4sim and Demo](2026-12-22-kinetra-lab-1393-test-repair-six-empty-checks-in-evo-i4sim-and-de) · [#1393](https://github.com/SMB-M87/Kinetra-Lab/pull/1393)
 - [fix(i4sim): keep contact times right when STEP changes](2026-12-22-kinetra-lab-1391-fix-i4sim-keep-contact-times-right-when-step-cha) · [#1391](https://github.com/SMB-M87/Kinetra-Lab/pull/1391)
+- [feat(reversi): take back a move, and see where a game was lost](2026-12-22-kinetra-lab-1389-feat-reversi-take-back-a-move-and-see-where-a-ga) · [#1389](https://github.com/SMB-M87/Kinetra-Lab/pull/1389)
 - [feat(evo): one large world with four starting places, and an end to a run (train of 4)](2026-12-22-kinetra-lab-1385-feat-evo-one-large-world-with-four-starting-plac) · [#1385](https://github.com/SMB-M87/Kinetra-Lab/pull/1385)
 - [feat(reversi): your games, with chart and history](2026-12-22-kinetra-lab-1379-feat-reversi-your-games-with-chart-and-history) · [#1379](https://github.com/SMB-M87/Kinetra-Lab/pull/1379)
 - [feat(lab): choose 2D, 2.5D or 3D in the settings panel, with overlays on top of the bodies](2026-12-22-kinetra-lab-1378-feat-lab-choose-2d-2-5d-or-3d-in-the-settings-pa) · [#1378](https://github.com/SMB-M87/Kinetra-Lab/pull/1378)
