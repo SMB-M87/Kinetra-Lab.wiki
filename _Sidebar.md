@@ -169,7 +169,7 @@
 </details>
 
 <details>
-<summary><b>Releases</b> (10)</summary>
+<summary><b>Releases</b> (11)</summary>
 
 - [Releases and videos of Kinetra-Lab](Releases)
 - [Making a version of Kinetra-Lab](Releases-making)
@@ -181,6 +181,7 @@
 - [Kinetra-Lab v0.2.2 — Every lab explains itself, and plays by touch](Releases-v0.2.2)
 - [Kinetra-Lab v0.2.3: test script](Releases-v0.2.3-test-script)
 - [Kinetra-Lab v0.2.3 — Pause, sound and a map, and settings that stay](Releases-v0.2.3)
+- [Kinetra-Lab v0.3.0](Releases-v0.3.0)
 
 </details>
 
@@ -206,10 +207,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (598)</summary>
+<summary><b>Design documents</b> (599)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (481)
+- [December 2026](Design-2026-12) (482)
 - [November 2026](Design-2026-11) (117)
 
 </details>
