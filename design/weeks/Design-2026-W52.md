@@ -5,6 +5,7 @@
 
 ## [2026-12-22](Design-2026-12-22)
 
+- [chore(external): record Kinetra main at e5a28db](2026-12-22-kinetra-lab-1351-chore-external-record-kinetra-main-at-e5a28db) · [#1351](https://github.com/SMB-M87/Kinetra-Lab/pull/1351)
 - [fix(evo): a stored world goes on in the web build as in the native one](2026-12-22-kinetra-lab-1344-fix-evo-a-stored-world-goes-on-in-the-web-build) · [#1344](https://github.com/SMB-M87/Kinetra-Lab/pull/1344)
 - [fix(labs): scrub train 1, three steps of the v0.3.0 round](2026-12-22-kinetra-lab-1340-fix-labs-scrub-train-1-three-steps-of-the-v0-3-0) · [#1340](https://github.com/SMB-M87/Kinetra-Lab/pull/1340)
 - [chore(external): record Kinetra main at e1c7757](2026-12-22-kinetra-lab-1338-chore-external-record-kinetra-main-at-e1c7757) · [#1338](https://github.com/SMB-M87/Kinetra-Lab/pull/1338)
