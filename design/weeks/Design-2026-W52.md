@@ -5,9 +5,14 @@
 
 ## [2026-12-22](Design-2026-12-22)
 
+- [feat(demo): start Swarm apart under the guarantee and gate legs at 10 % (#245, step 8a)](2026-12-22-kinetra-lab-1445-feat-demo-start-swarm-apart-under-the-guarantee) · [#1445](https://github.com/SMB-M87/Kinetra-Lab/pull/1445)
+- [ci(bench): run long experiments on a runner](2026-12-22-kinetra-lab-1440-ci-bench-run-long-experiments-on-a-runner) · [#1440](https://github.com/SMB-M87/Kinetra-Lab/pull/1440)
+- [fix(dotio): keep spawning when the enemy table is full](2026-12-22-kinetra-lab-1437-fix-dotio-keep-spawning-when-the-enemy-table-is) · [#1437](https://github.com/SMB-M87/Kinetra-Lab/pull/1437)
 - [ci: split the sanitizers job in two and let its compiler cache fit](2026-12-22-kinetra-lab-1421-ci-split-the-sanitizers-job-in-two-and-let-its-c) · [#1421](https://github.com/SMB-M87/Kinetra-Lab/pull/1421)
+- [feat(skatepark): tricks and grinding in the logic (#262, L6a)](2026-12-22-kinetra-lab-1419-feat-skatepark-tricks-and-grinding-in-the-logic) · [#1419](https://github.com/SMB-M87/Kinetra-Lab/pull/1419)
 - [fix(verify): select only suites an impact row builds](2026-12-22-kinetra-lab-1417-fix-verify-select-only-suites-an-impact-row-buil) · [#1417](https://github.com/SMB-M87/Kinetra-Lab/pull/1417)
 - [refactor(labs): the scrub round, part one: honest tests, strict Evo options, one GIF writer](2026-12-22-kinetra-lab-1415-refactor-labs-the-scrub-round-part-one-honest-te) · [#1415](https://github.com/SMB-M87/Kinetra-Lab/pull/1415)
+- [feat(skatepark): keep a park in a file and read it back](2026-12-22-kinetra-lab-1410-feat-skatepark-keep-a-park-in-a-file-and-read-it) · [#1410](https://github.com/SMB-M87/Kinetra-Lab/pull/1410)
 - [test(dotio): the longest REPLAYS notes are whole and inside the panel at 360x640](2026-12-22-kinetra-lab-1405-test-dotio-the-longest-replays-notes-are-whole-a) · [#1405](https://github.com/SMB-M87/Kinetra-Lab/pull/1405)
 - [test(shared): keep the explain suites' helpers in one header](2026-12-22-kinetra-lab-1404-test-shared-keep-the-explain-suites-helpers-in-o) · [#1404](https://github.com/SMB-M87/Kinetra-Lab/pull/1404)
 - [refactor(evo): the train of Evo's small issues (#1265)](2026-12-22-kinetra-lab-1401-refactor-evo-the-train-of-evo-s-small-issues-126) · [#1401](https://github.com/SMB-M87/Kinetra-Lab/pull/1401)
