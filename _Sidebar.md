@@ -10,7 +10,7 @@
 </details>
 
 <details open>
-<summary><b>Labs</b> (21)</summary>
+<summary><b>Labs</b> (22)</summary>
 
 - [Labs](Labs)
 - [System architecture](Shared-architecture)
@@ -33,6 +33,7 @@
 - [UI study: what works in the other labs](Evo-docs-ui-study)
 - [Blueprints](I4sim-blueprints)
 - [i4sim cards](I4sim-docs-cards)
+- [Reversi cards](Reversi-docs-cards)
 
 </details>
 
@@ -109,10 +110,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (549)</summary>
+<summary><b>Design documents</b> (550)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (432)
+- [December 2026](Design-2026-12) (433)
 - [November 2026](Design-2026-11) (117)
 
 </details>
