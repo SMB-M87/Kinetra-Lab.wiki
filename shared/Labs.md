@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:shared/Labs.md -->
-# Labs
+# What the labs have in common
 
 *Published from [`shared/Labs.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/shared/Labs.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

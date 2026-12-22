@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:way-of-working/Work.md -->
-# Way of working
+# How Kinetra-Lab is made
 
 *Published from [`way-of-working/Work.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/way-of-working/Work.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

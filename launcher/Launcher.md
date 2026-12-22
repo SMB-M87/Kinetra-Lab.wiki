@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:launcher/Launcher.md -->
-# Bundled launcher
+# The launcher: one program that starts every lab
 
 *Published from [`launcher/Launcher.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/launcher/Launcher.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:reversi/Reversi.md -->
-# Reversi
+# Reversi: a board game against the computer
 
 *Published from [`reversi/Reversi.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/reversi/Reversi.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

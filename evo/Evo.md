@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:evo/Evo.md -->
-# Evo
+# Evo: a small world of artificial life
 
 *Published from [`evo/Evo.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/evo/Evo.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

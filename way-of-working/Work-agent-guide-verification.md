@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:way-of-working/Work-agent-guide-verification.md -->
-# Verification in detail
+# Running Lab's checks by hand
 
 *Published from [`way-of-working/Work-agent-guide-verification.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/way-of-working/Work-agent-guide-verification.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

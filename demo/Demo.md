@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:demo/Demo.md -->
-# Demo
+# Demo: a playground for crowds
 
 *Published from [`demo/Demo.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/demo/Demo.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

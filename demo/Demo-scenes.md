@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:demo/Demo-scenes.md -->
-# Your own scenes
+# Making your own scenes for Demo
 
 *Published from [`demo/Demo-scenes.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/demo/Demo-scenes.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

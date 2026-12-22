@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:tools/Tools.md -->
-# Tools
+# The tools around the labs
 
 *Published from [`tools/Tools.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/tools/Tools.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

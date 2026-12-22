@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:i4sim/I4sim-differences.md -->
-# Differences and open points
+# How i4sim differs from its original, and open points
 
 *Published from [`i4sim/I4sim-differences.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/i4sim/I4sim-differences.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

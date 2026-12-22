@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:dotio/Dotio-ticks.md -->
-# One seed, one run
+# One seed, one run: how Dotio repeats a round
 
 *Published from [`dotio/Dotio-ticks.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/dotio/Dotio-ticks.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

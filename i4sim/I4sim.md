@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:i4sim/I4sim.md -->
-# i4sim
+# i4sim: a factory full of moving vehicles
 
 *Published from [`i4sim/I4sim.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/i4sim/I4sim.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

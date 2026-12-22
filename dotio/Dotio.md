@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:dotio/Dotio.md -->
-# Dotio
+# Dotio: staying alive in an endless maze
 
 *Published from [`dotio/Dotio.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/dotio/Dotio.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

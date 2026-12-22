@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:i4sim/I4sim-production.md -->
-# From order to product
+# From order to product in i4sim
 
 *Published from [`i4sim/I4sim-production.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/i4sim/I4sim-production.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

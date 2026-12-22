@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:demo/Demo-streaming.md -->
-# A world that follows the player
+# Demo's endless world, made around you as you walk
 
 *Published from [`demo/Demo-streaming.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/demo/Demo-streaming.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

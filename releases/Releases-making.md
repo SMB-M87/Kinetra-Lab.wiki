@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:releases/Releases-making.md -->
-# Making a version
+# Making a version of Kinetra-Lab
 
 *Published from [`releases/Releases-making.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/releases/Releases-making.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

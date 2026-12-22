@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:releases/Releases-rules.md -->
-# When and what
+# When there is a new version, and what it holds
 
 *Published from [`releases/Releases-rules.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/releases/Releases-rules.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

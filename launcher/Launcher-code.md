@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:launcher/Launcher-code.md -->
-# Launcher code
+# Changing the launcher's code
 
 *Published from [`launcher/Launcher-code.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/launcher/Launcher-code.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

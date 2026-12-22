@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:releases/Releases.md -->
-# Releases and videos
+# Releases and videos of Kinetra-Lab
 
 *Published from [`releases/Releases.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/releases/Releases.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

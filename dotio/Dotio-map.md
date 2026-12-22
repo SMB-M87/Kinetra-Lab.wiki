@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:dotio/Dotio-map.md -->
-# The map
+# How Dotio's map works
 
 *Published from [`dotio/Dotio-map.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/dotio/Dotio-map.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:launcher/Launcher-files.md -->
-# Scenes and data
+# Your own scenes and data in the launcher
 
 *Published from [`launcher/Launcher-files.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/launcher/Launcher-files.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

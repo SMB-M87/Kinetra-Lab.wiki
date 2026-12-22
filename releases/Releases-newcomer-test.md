@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:releases/Releases-newcomer-test.md -->
-# The newcomer test
+# The newcomer test before a release
 
 *Published from [`releases/Releases-newcomer-test.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/releases/Releases-newcomer-test.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

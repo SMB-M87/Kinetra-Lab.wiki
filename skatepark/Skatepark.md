@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:skatepark/Skatepark.md -->
-# Skatepark
+# Skatepark: a park of ramps, rails and stairs
 
 *Published from [`skatepark/Skatepark.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/skatepark/Skatepark.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
