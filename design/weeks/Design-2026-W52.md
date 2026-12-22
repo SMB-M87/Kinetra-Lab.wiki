@@ -5,6 +5,8 @@
 
 ## [2026-12-22](Design-2026-12-22)
 
+- [test(dotio): the longest REPLAYS notes are whole and inside the panel at 360x640](2026-12-22-kinetra-lab-1405-test-dotio-the-longest-replays-notes-are-whole-a) · [#1405](https://github.com/SMB-M87/Kinetra-Lab/pull/1405)
+- [test(shared): keep the explain suites' helpers in one header](2026-12-22-kinetra-lab-1404-test-shared-keep-the-explain-suites-helpers-in-o) · [#1404](https://github.com/SMB-M87/Kinetra-Lab/pull/1404)
 - [refactor(evo): the train of Evo's small issues (#1265)](2026-12-22-kinetra-lab-1401-refactor-evo-the-train-of-evo-s-small-issues-126) · [#1401](https://github.com/SMB-M87/Kinetra-Lab/pull/1401)
 - [refactor(evo): record through the engine's GIF writer](2026-12-22-kinetra-lab-1399-refactor-evo-record-through-the-engine-s-gif-wri) · [#1399](https://github.com/SMB-M87/Kinetra-Lab/pull/1399)
 - [fix(evo): each mode refuses the options it does not take](2026-12-22-kinetra-lab-1398-fix-evo-each-mode-refuses-the-options-it-does-no) · [#1398](https://github.com/SMB-M87/Kinetra-Lab/pull/1398)
