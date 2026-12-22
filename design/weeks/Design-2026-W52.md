@@ -5,6 +5,7 @@
 
 ## [2026-12-22](Design-2026-12-22)
 
+- [feat(evo): one large world with four starting places, and an end to a run (train of 4)](2026-12-22-kinetra-lab-1385-feat-evo-one-large-world-with-four-starting-plac) · [#1385](https://github.com/SMB-M87/Kinetra-Lab/pull/1385)
 - [feat(reversi): your games, with chart and history](2026-12-22-kinetra-lab-1379-feat-reversi-your-games-with-chart-and-history) · [#1379](https://github.com/SMB-M87/Kinetra-Lab/pull/1379)
 - [feat(evo): a run ends with a card, won or lost (#1206)](2026-12-22-kinetra-lab-1376-feat-evo-a-run-ends-with-a-card-won-or-lost-1206) · [#1376](https://github.com/SMB-M87/Kinetra-Lab/pull/1376)
 - [feat(launcher): four cards start Evo's one large world, and its map names the places (#1204)](2026-12-22-kinetra-lab-1372-feat-launcher-four-cards-start-evo-s-one-large-w) · [#1372](https://github.com/SMB-M87/Kinetra-Lab/pull/1372)
