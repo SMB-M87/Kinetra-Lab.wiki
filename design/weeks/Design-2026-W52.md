@@ -5,9 +5,11 @@
 
 ## [2026-12-22](Design-2026-12-22)
 
+- [refactor(i4sim): read and write the whole snapshot with the engine's state text](2026-12-22-kinetra-lab-1364-refactor-i4sim-read-and-write-the-whole-snapshot) · [#1364](https://github.com/SMB-M87/Kinetra-Lab/pull/1364)
 - [ci: a pull request into an integration branch runs the light checks only](2026-12-22-kinetra-lab-1353-ci-a-pull-request-into-an-integration-branch-run) · [#1353](https://github.com/SMB-M87/Kinetra-Lab/pull/1353)
 - [chore(external): record Kinetra main at e5a28db](2026-12-22-kinetra-lab-1351-chore-external-record-kinetra-main-at-e5a28db) · [#1351](https://github.com/SMB-M87/Kinetra-Lab/pull/1351)
 - [feat(demo): draw and click in 2D, 2.5D and 3D](2026-12-22-kinetra-lab-1346-feat-demo-draw-and-click-in-2d-2-5d-and-3d) · [#1346](https://github.com/SMB-M87/Kinetra-Lab/pull/1346)
+- [feat(evo): one large world with the meadow, the maze, the rift and the river (#1204, part 2)](2026-12-22-kinetra-lab-1345-feat-evo-one-large-world-with-the-meadow-the-maz) · [#1345](https://github.com/SMB-M87/Kinetra-Lab/pull/1345)
 - [fix(evo): a stored world goes on in the web build as in the native one](2026-12-22-kinetra-lab-1344-fix-evo-a-stored-world-goes-on-in-the-web-build) · [#1344](https://github.com/SMB-M87/Kinetra-Lab/pull/1344)
 - [feat(i4sim): draw, click and drag the factory in 2D, 2.5D and 3D](2026-12-22-kinetra-lab-1341-feat-i4sim-draw-click-and-drag-the-factory-in-2d) · [#1341](https://github.com/SMB-M87/Kinetra-Lab/pull/1341)
 - [fix(labs): scrub train 1, three steps of the v0.3.0 round](2026-12-22-kinetra-lab-1340-fix-labs-scrub-train-1-three-steps-of-the-v0-3-0) · [#1340](https://github.com/SMB-M87/Kinetra-Lab/pull/1340)
