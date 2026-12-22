@@ -10,7 +10,7 @@
 </details>
 
 <details open>
-<summary><b>Labs</b> (31)</summary>
+<summary><b>Labs</b> (32)</summary>
 
 - [What the labs have in common](Labs)
 
@@ -26,10 +26,11 @@
 </details>
 
 <details>
-<summary>Look, sound and controls (3)</summary>
+<summary>Look, sound and controls (4)</summary>
 
 - [Look and sound of the labs](Shared-look)
 - [Playing the labs by mouse, gamepad or touch](Shared-controls)
+- [Seeing a lab in 2D, 2.5D or 3D](Shared-views)
 - [Explain cards: how a lab explains itself](Shared-cards)
 
 </details>
@@ -205,10 +206,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (597)</summary>
+<summary><b>Design documents</b> (598)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (480)
+- [December 2026](Design-2026-12) (481)
 - [November 2026](Design-2026-11) (117)
 
 </details>

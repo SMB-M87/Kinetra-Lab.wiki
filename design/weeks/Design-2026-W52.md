@@ -10,6 +10,7 @@
 - [ci(bench): run long experiments on a runner](2026-12-22-kinetra-lab-1440-ci-bench-run-long-experiments-on-a-runner) · [#1440](https://github.com/SMB-M87/Kinetra-Lab/pull/1440)
 - [fix(dotio): keep spawning when the enemy table is full](2026-12-22-kinetra-lab-1437-fix-dotio-keep-spawning-when-the-enemy-table-is) · [#1437](https://github.com/SMB-M87/Kinetra-Lab/pull/1437)
 - [fix(i4sim): wrap a showcase's description in a narrow window](2026-12-22-kinetra-lab-1435-fix-i4sim-wrap-a-showcase-s-description-in-a-nar) · [#1435](https://github.com/SMB-M87/Kinetra-Lab/pull/1435)
+- [feat(skatepark): ride in 3D behind our own skateboard, in the launcher](2026-12-22-kinetra-lab-1426-feat-skatepark-ride-in-3d-behind-our-own-skatebo) · [#1426](https://github.com/SMB-M87/Kinetra-Lab/pull/1426)
 - [ci: split the sanitizers job in two and let its compiler cache fit](2026-12-22-kinetra-lab-1421-ci-split-the-sanitizers-job-in-two-and-let-its-c) · [#1421](https://github.com/SMB-M87/Kinetra-Lab/pull/1421)
 - [feat(skatepark): the rider's pose, headless (L5a)](2026-12-22-kinetra-lab-1420-feat-skatepark-the-rider-s-pose-headless-l5a) · [#1420](https://github.com/SMB-M87/Kinetra-Lab/pull/1420)
 - [feat(skatepark): tricks and grinding in the logic (#262, L6a)](2026-12-22-kinetra-lab-1419-feat-skatepark-tricks-and-grinding-in-the-logic) · [#1419](https://github.com/SMB-M87/Kinetra-Lab/pull/1419)
