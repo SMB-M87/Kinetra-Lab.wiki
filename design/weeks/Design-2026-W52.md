@@ -5,6 +5,7 @@
 
 ## [2026-12-22](Design-2026-12-22)
 
+- [fix(site): a green rerun of a main CI run publishes the site](2026-12-22-kinetra-lab-1272-fix-site-a-green-rerun-of-a-main-ci-run-publishe) · [#1272](https://github.com/SMB-M87/Kinetra-Lab/pull/1272)
 - [feat(progress): the version in the making, the videos and the changes by day](2026-12-22-kinetra-lab-1269-feat-progress-the-version-in-the-making-the-vide) · [#1269](https://github.com/SMB-M87/Kinetra-Lab/pull/1269)
 - [feat(i4sim): a ring at a blocked, freed or finished robot](2026-12-22-kinetra-lab-1258-feat-i4sim-a-ring-at-a-blocked-freed-or-finished) · [#1258](https://github.com/SMB-M87/Kinetra-Lab/pull/1258)
 - [feat(evo): move the desktop hand to the bottom right, riding on the STATS sheet](2026-12-22-kinetra-lab-1251-feat-evo-move-the-desktop-hand-to-the-bottom-rig) · [#1251](https://github.com/SMB-M87/Kinetra-Lab/pull/1251)
