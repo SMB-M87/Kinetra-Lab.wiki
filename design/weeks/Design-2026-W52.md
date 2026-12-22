@@ -11,6 +11,7 @@
 - [chore(external): record Kinetra main at e1c7757](2026-12-22-kinetra-lab-1338-chore-external-record-kinetra-main-at-e1c7757) · [#1338](https://github.com/SMB-M87/Kinetra-Lab/pull/1338)
 - [fix(i4sim): keep the shown times right when STEP changes](2026-12-22-kinetra-lab-1336-fix-i4sim-keep-the-shown-times-right-when-step-c) · [#1336](https://github.com/SMB-M87/Kinetra-Lab/pull/1336)
 - [fix(demo,dotio): restore a snapshot with chaikin or fillet routes](2026-12-22-kinetra-lab-1334-fix-demo-dotio-restore-a-snapshot-with-chaikin-o) · [#1334](https://github.com/SMB-M87/Kinetra-Lab/pull/1334)
+- [feat(evo): show the statistics on the calm strip with a UPS meter (#1237)](2026-12-22-kinetra-lab-1332-feat-evo-show-the-statistics-on-the-calm-strip-w) · [#1332](https://github.com/SMB-M87/Kinetra-Lab/pull/1332)
 - [refactor(i4sim): the layers use the engine's LayerSet](2026-12-22-kinetra-lab-1328-refactor-i4sim-the-layers-use-the-engine-s-layer) · [#1328](https://github.com/SMB-M87/Kinetra-Lab/pull/1328)
 - [feat(reversi): play a whole game against Random by mouse and tap](2026-12-22-kinetra-lab-1325-feat-reversi-play-a-whole-game-against-random-by) · [#1325](https://github.com/SMB-M87/Kinetra-Lab/pull/1325)
 - [feat(evo): change the world's rules live in LAB, recorded so a run replays](2026-12-22-kinetra-lab-1324-feat-evo-change-the-world-s-rules-live-in-lab-re) · [#1324](https://github.com/SMB-M87/Kinetra-Lab/pull/1324)
