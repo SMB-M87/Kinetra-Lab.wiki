@@ -9,6 +9,7 @@
 - [chore(external): record Kinetra main at 27bcd99](2026-12-22-kinetra-lab-1319-chore-external-record-kinetra-main-at-27bcd99) · [#1319](https://github.com/SMB-M87/Kinetra-Lab/pull/1319)
 - [fix(site): publish a green run newer than the site while main moves on](2026-12-22-kinetra-lab-1315-fix-site-publish-a-green-run-newer-than-the-site) · [#1315](https://github.com/SMB-M87/Kinetra-Lab/pull/1315)
 - [feat(reversi): the rules as headless logic](2026-12-22-kinetra-lab-1314-feat-reversi-the-rules-as-headless-logic) · [#1314](https://github.com/SMB-M87/Kinetra-Lab/pull/1314)
+- [feat(dotio): zoom out and switch the debug view on in a replay, by touch too](2026-12-22-kinetra-lab-1313-feat-dotio-zoom-out-and-switch-the-debug-view-on) · [#1313](https://github.com/SMB-M87/Kinetra-Lab/pull/1313)
 - [feat(skatepark): the park as data, seen from above](2026-12-22-kinetra-lab-1312-feat-skatepark-the-park-as-data-seen-from-above) · [#1312](https://github.com/SMB-M87/Kinetra-Lab/pull/1312)
 - [chore(capture): remove the finished look studies](2026-12-22-kinetra-lab-1299-chore-capture-remove-the-finished-look-studies) · [#1299](https://github.com/SMB-M87/Kinetra-Lab/pull/1299)
 - [feat(capture): the tour shows the switch fade and the card overlay animation](2026-12-22-kinetra-lab-1294-feat-capture-the-tour-shows-the-switch-fade-and) · [#1294](https://github.com/SMB-M87/Kinetra-Lab/pull/1294)
