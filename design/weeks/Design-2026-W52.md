@@ -5,6 +5,7 @@
 
 ## [2026-12-22](Design-2026-12-22)
 
+- [feat(progress): the version in the making, the videos and the changes by day](2026-12-22-kinetra-lab-1269-feat-progress-the-version-in-the-making-the-vide) · [#1269](https://github.com/SMB-M87/Kinetra-Lab/pull/1269)
 - [feat(i4sim): a ring at a blocked, freed or finished robot](2026-12-22-kinetra-lab-1258-feat-i4sim-a-ring-at-a-blocked-freed-or-finished) · [#1258](https://github.com/SMB-M87/Kinetra-Lab/pull/1258)
 
 ## [2026-12-21](Design-2026-12-21)
