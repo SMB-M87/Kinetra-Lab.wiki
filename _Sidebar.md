@@ -316,7 +316,7 @@
 </details>
 
 <details open>
-<summary><b>Evo</b> (53)</summary>
+<summary><b>Evo</b> (54)</summary>
 
 - [Evo: a small world of artificial life](Evo)
 - [Where Evo is going](Evo-redesign)
@@ -381,7 +381,7 @@
 </details>
 
 <details>
-<summary>Decisions (7)</summary>
+<summary>Decisions (8)</summary>
 
 - [Why Evo is built the way it is](Evo-decisions)
 - [Why Evo's brains and schools work this way](Evo-decisions-minds)
@@ -390,6 +390,7 @@
 - [Why Evo's files and codes look as they do](Evo-decisions-formats)
 - [Why Evo has one large world, and an end to a run](Evo-decisions-line)
 - [Why Evo's screen and hand work this way](Evo-decisions-window)
+- [Why Evo's statistics are one bar](Evo-decisions-window-statistics)
 
 </details>
 
