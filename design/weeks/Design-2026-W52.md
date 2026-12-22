@@ -5,6 +5,7 @@
 
 ## [2026-12-22](Design-2026-12-22)
 
+- [chore(capture): remove the finished look studies](2026-12-22-kinetra-lab-1299-chore-capture-remove-the-finished-look-studies) · [#1299](https://github.com/SMB-M87/Kinetra-Lab/pull/1299)
 - [feat(capture): the tour shows the switch fade and the card overlay animation](2026-12-22-kinetra-lab-1294-feat-capture-the-tour-shows-the-switch-fade-and) · [#1294](https://github.com/SMB-M87/Kinetra-Lab/pull/1294)
 - [fix(site): a green rerun of a main CI run publishes the site](2026-12-22-kinetra-lab-1272-fix-site-a-green-rerun-of-a-main-ci-run-publishe) · [#1272](https://github.com/SMB-M87/Kinetra-Lab/pull/1272)
 - [feat(progress): the version in the making, the videos and the changes by day](2026-12-22-kinetra-lab-1269-feat-progress-the-version-in-the-making-the-vide) · [#1269](https://github.com/SMB-M87/Kinetra-Lab/pull/1269)
