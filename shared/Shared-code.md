@@ -3,7 +3,7 @@
 
 *Published from [`shared/Shared-code.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/shared/Shared-code.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
-Four labs need the same small things: read the pause key, build the same settings panel, save a file, draw a route equally wide. That code is written once, in one folder that no lab owns. This page tells what belongs there and where to look for what you need.
+The labs need the same small things: read the pause key, build the same settings panel, save a file, draw a route equally wide. That code is written once, in one folder that no lab owns. This page tells what belongs there and where to look for what you need.
 
 ## Table of contents
 

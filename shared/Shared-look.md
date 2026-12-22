@@ -3,7 +3,7 @@
 
 *Published from [`shared/Shared-look.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/shared/Shared-look.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
-The four labs look like family: the same calm panels and buttons, each with an accent color of its own. They sound alike too, and one switch silences them all. This page explains how a lab gets its look, how sound is kept out of the simulation, and which rules keep both the same everywhere.
+The labs look like family: the same calm panels and buttons, each with an accent color of its own. They sound alike too, and one switch silences them all. This page explains how a lab gets its look, how sound is kept out of the simulation, and which rules keep both the same everywhere.
 
 ## Table of contents
 
