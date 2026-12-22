@@ -5,6 +5,7 @@
 
 ## [2026-12-22](Design-2026-12-22)
 
+- [ci: split the sanitizers job in two and let its compiler cache fit](2026-12-22-kinetra-lab-1421-ci-split-the-sanitizers-job-in-two-and-let-its-c) · [#1421](https://github.com/SMB-M87/Kinetra-Lab/pull/1421)
 - [fix(verify): select only suites an impact row builds](2026-12-22-kinetra-lab-1417-fix-verify-select-only-suites-an-impact-row-buil) · [#1417](https://github.com/SMB-M87/Kinetra-Lab/pull/1417)
 - [refactor(labs): the scrub round, part one: honest tests, strict Evo options, one GIF writer](2026-12-22-kinetra-lab-1415-refactor-labs-the-scrub-round-part-one-honest-te) · [#1415](https://github.com/SMB-M87/Kinetra-Lab/pull/1415)
 - [test(dotio): the longest REPLAYS notes are whole and inside the panel at 360x640](2026-12-22-kinetra-lab-1405-test-dotio-the-longest-replays-notes-are-whole-a) · [#1405](https://github.com/SMB-M87/Kinetra-Lab/pull/1405)
