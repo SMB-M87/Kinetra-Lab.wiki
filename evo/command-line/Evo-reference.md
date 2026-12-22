@@ -3,7 +3,7 @@
 
 *Published from [`evo/command-line/Evo-reference.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/evo/command-line/Evo-reference.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
-The launcher shows three worlds of Evo. The lab also has a program of its own, which can do far more: found any world, run it for hours without a window, film it, store it, and let creatures compete. This page shows what you can ask of it, with an example for each, and where its options are listed.
+The launcher starts one large world of Evo at four places. The lab also has a program of its own, which can do far more: found any world, run it for hours without a window, film it, store it, and let creatures compete. This page shows what you can ask of it, with an example for each, and where its options are listed.
 
 ## Table of contents
 
@@ -28,7 +28,8 @@ The program is called `kinetra_evo`; [Evo](Evo#run-it) tells how to build it. Wi
 kinetra_evo --seed 1                               # a meadow
 kinetra_evo --open-world                           # the world of the release
 kinetra_evo --seed 1 --hunters demo --settle       # hunters, camps and all crafts
-kinetra_evo --graduates --settle --one-founder     # the launcher's ONE LINE
+kinetra_evo --graduates --settle --one-founder     # one line in a small meadow
+kinetra_evo --graduates --settle --one-founder --habitat regions --start maze   # the launcher's MAZE
 kinetra_evo --school demo --seed 7 --habitat rift --tools --experience
 kinetra_evo --seed 1 --patches                     # food in patches that move
 ```

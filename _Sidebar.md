@@ -314,16 +314,17 @@
 </details>
 
 <details open>
-<summary><b>Evo</b> (50)</summary>
+<summary><b>Evo</b> (53)</summary>
 
 - [Evo: a small world of artificial life](Evo)
 - [Where Evo is going](Evo-redesign)
 - [What is still open in Evo](Evo-open)
 
 <details>
-<summary>Playing and watching (5)</summary>
+<summary>Playing and watching (6)</summary>
 
 - [Playing Evo](Evo-playing)
+- [How a run of Evo ends](Evo-playing-end)
 - [Helping Evo's creatures with the hand](Evo-hand)
 - [Reading what you see in Evo's world](Evo-window)
 - [Evo's statistics and map](Evo-panels)
@@ -332,7 +333,7 @@
 </details>
 
 <details>
-<summary>Creatures and their world (8)</summary>
+<summary>Creatures and their world (9)</summary>
 
 - [The life of a creature in Evo](Evo-creature)
 - [Bodies and genes of Evo's creatures](Evo-bodies-and-ecology)
@@ -340,6 +341,7 @@
 - [Evo's habitats: meadow, maze, gate and river](Evo-habitats)
 - [Hunters, night and calls in Evo](Evo-habitats-night)
 - [Evo's river between a tribe and its stone](Evo-habitats-river)
+- [Evo's one large world and its four starts](Evo-habitats-regions)
 - [How Evo's creatures build a village](Evo-settling)
 - [The crafts a tribe in Evo can learn](Evo-settling-crafts)
 
@@ -377,13 +379,14 @@
 </details>
 
 <details>
-<summary>Decisions (6)</summary>
+<summary>Decisions (7)</summary>
 
 - [Why Evo is built the way it is](Evo-decisions)
 - [Why Evo's brains and schools work this way](Evo-decisions-minds)
 - [Why Evo's world and its bodies work this way](Evo-decisions-world)
 - [Why Evo's camps, crafts and river work this way](Evo-decisions-settling)
 - [Why Evo's files and codes look as they do](Evo-decisions-formats)
+- [Why Evo has one large world, and an end to a run](Evo-decisions-line)
 - [Why Evo's screen and hand work this way](Evo-decisions-window)
 
 </details>
@@ -466,12 +469,13 @@
 </details>
 
 <details open>
-<summary><b>Reversi</b> (5)</summary>
+<summary><b>Reversi</b> (6)</summary>
 
 - [Reversi: a board game against the computer](Reversi)
 - [The rules of Reversi](Reversi-rules)
 - [The computer opponents of Reversi](Reversi-opponents)
 - [The ladder of Reversi: your results and your color](Reversi-ladder)
+- [Your games in Reversi: stepping back through them](Reversi-games)
 - [Looking inside Reversi's opponent](Reversi-look-inside)
 
 </details>
