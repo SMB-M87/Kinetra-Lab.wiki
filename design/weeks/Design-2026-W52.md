@@ -5,6 +5,8 @@
 
 ## [2026-12-22](Design-2026-12-22)
 
+- [feat(reversi): your games, with chart and history](2026-12-22-kinetra-lab-1379-feat-reversi-your-games-with-chart-and-history) · [#1379](https://github.com/SMB-M87/Kinetra-Lab/pull/1379)
+- [feat(evo): a run ends with a card, won or lost (#1206)](2026-12-22-kinetra-lab-1376-feat-evo-a-run-ends-with-a-card-won-or-lost-1206) · [#1376](https://github.com/SMB-M87/Kinetra-Lab/pull/1376)
 - [feat(launcher): four cards start Evo's one large world, and its map names the places (#1204)](2026-12-22-kinetra-lab-1372-feat-launcher-four-cards-start-evo-s-one-large-w) · [#1372](https://github.com/SMB-M87/Kinetra-Lab/pull/1372)
 - [feat(evo): measure THEN AND NOW against a control before it is drawn](2026-12-22-kinetra-lab-1370-feat-evo-measure-then-and-now-against-a-control) · [#1370](https://github.com/SMB-M87/Kinetra-Lab/pull/1370)
 - [test(labs): a quick selection of the tests, dev-quick, for the lab job in Kinetra](2026-12-22-kinetra-lab-1367-test-labs-a-quick-selection-of-the-tests-dev-qui) · [#1367](https://github.com/SMB-M87/Kinetra-Lab/pull/1367)
