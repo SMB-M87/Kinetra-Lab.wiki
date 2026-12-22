@@ -258,6 +258,13 @@
 </details>
 
 <details open>
+<summary><b>Skatepark</b> (1)</summary>
+
+- [Overview](Skatepark)
+
+</details>
+
+<details open>
 <summary><b>Launcher</b> (5)</summary>
 
 - [Overview](Launcher)
