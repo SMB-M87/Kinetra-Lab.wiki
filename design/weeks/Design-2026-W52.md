@@ -5,6 +5,7 @@
 
 ## [2026-12-22](Design-2026-12-22)
 
+- [chore(external): record Kinetra main at 27bcd99](2026-12-22-kinetra-lab-1319-chore-external-record-kinetra-main-at-27bcd99) · [#1319](https://github.com/SMB-M87/Kinetra-Lab/pull/1319)
 - [fix(site): publish a green run newer than the site while main moves on](2026-12-22-kinetra-lab-1315-fix-site-publish-a-green-run-newer-than-the-site) · [#1315](https://github.com/SMB-M87/Kinetra-Lab/pull/1315)
 - [chore(capture): remove the finished look studies](2026-12-22-kinetra-lab-1299-chore-capture-remove-the-finished-look-studies) · [#1299](https://github.com/SMB-M87/Kinetra-Lab/pull/1299)
 - [feat(capture): the tour shows the switch fade and the card overlay animation](2026-12-22-kinetra-lab-1294-feat-capture-the-tour-shows-the-switch-fade-and) · [#1294](https://github.com/SMB-M87/Kinetra-Lab/pull/1294)
