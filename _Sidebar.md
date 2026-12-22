@@ -466,12 +466,13 @@
 </details>
 
 <details open>
-<summary><b>Reversi</b> (4)</summary>
+<summary><b>Reversi</b> (5)</summary>
 
 - [Reversi: a board game against the computer](Reversi)
 - [The rules of Reversi](Reversi-rules)
 - [The computer opponents of Reversi](Reversi-opponents)
 - [The ladder of Reversi: your results and your color](Reversi-ladder)
+- [Looking inside Reversi's opponent](Reversi-look-inside)
 
 </details>
 
