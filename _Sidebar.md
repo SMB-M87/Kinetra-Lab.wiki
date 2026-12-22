@@ -477,9 +477,10 @@
 </details>
 
 <details open>
-<summary><b>Skatepark</b> (1)</summary>
+<summary><b>Skatepark</b> (2)</summary>
 
 - [Skatepark: a park of ramps, rails and stairs](Skatepark)
+- [Riding the skatepark](Skatepark-riding)
 
 </details>
 
