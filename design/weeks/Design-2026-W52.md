@@ -7,12 +7,14 @@
 
 - [chore(external): record Kinetra main at 27bcd99](2026-12-22-kinetra-lab-1319-chore-external-record-kinetra-main-at-27bcd99) · [#1319](https://github.com/SMB-M87/Kinetra-Lab/pull/1319)
 - [fix(site): publish a green run newer than the site while main moves on](2026-12-22-kinetra-lab-1315-fix-site-publish-a-green-run-newer-than-the-site) · [#1315](https://github.com/SMB-M87/Kinetra-Lab/pull/1315)
+- [feat(reversi): the rules as headless logic](2026-12-22-kinetra-lab-1314-feat-reversi-the-rules-as-headless-logic) · [#1314](https://github.com/SMB-M87/Kinetra-Lab/pull/1314)
 - [chore(capture): remove the finished look studies](2026-12-22-kinetra-lab-1299-chore-capture-remove-the-finished-look-studies) · [#1299](https://github.com/SMB-M87/Kinetra-Lab/pull/1299)
 - [feat(capture): the tour shows the switch fade and the card overlay animation](2026-12-22-kinetra-lab-1294-feat-capture-the-tour-shows-the-switch-fade-and) · [#1294](https://github.com/SMB-M87/Kinetra-Lab/pull/1294)
 - [fix(site): a green rerun of a main CI run publishes the site](2026-12-22-kinetra-lab-1272-fix-site-a-green-rerun-of-a-main-ci-run-publishe) · [#1272](https://github.com/SMB-M87/Kinetra-Lab/pull/1272)
 - [feat(progress): the version in the making, the videos and the changes by day](2026-12-22-kinetra-lab-1269-feat-progress-the-version-in-the-making-the-vide) · [#1269](https://github.com/SMB-M87/Kinetra-Lab/pull/1269)
 - [feat(dotio): feedback for hits, kills, a cleared wave and the death](2026-12-22-kinetra-lab-1261-feat-dotio-feedback-for-hits-kills-a-cleared-wav) · [#1261](https://github.com/SMB-M87/Kinetra-Lab/pull/1261)
 - [feat(storage): hand_out gives a file away with its bytes and media type](2026-12-22-kinetra-lab-1260-feat-storage-hand-out-gives-a-file-away-with-its) · [#1260](https://github.com/SMB-M87/Kinetra-Lab/pull/1260)
+- [feat(evo): PLAY and LAB, two views of the same world](2026-12-22-kinetra-lab-1259-feat-evo-play-and-lab-two-views-of-the-same-worl) · [#1259](https://github.com/SMB-M87/Kinetra-Lab/pull/1259)
 - [feat(i4sim): a ring at a blocked, freed or finished robot](2026-12-22-kinetra-lab-1258-feat-i4sim-a-ring-at-a-blocked-freed-or-finished) · [#1258](https://github.com/SMB-M87/Kinetra-Lab/pull/1258)
 - [feat(evo): move the desktop hand to the bottom right, riding on the STATS sheet](2026-12-22-kinetra-lab-1251-feat-evo-move-the-desktop-hand-to-the-bottom-rig) · [#1251](https://github.com/SMB-M87/Kinetra-Lab/pull/1251)
 
