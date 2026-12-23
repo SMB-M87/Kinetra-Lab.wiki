@@ -5,6 +5,7 @@
 
 ## [2026-12-23](Design-2026-12-23)
 
+- [fix(verify): run the test input check on a code change as CI does](2026-12-23-kinetra-lab-1678-fix-verify-run-the-test-input-check-on-a-code-ch) · [#1678](https://github.com/SMB-M87/Kinetra-Lab/pull/1678)
 - [test(i4sim): the pressure tests find their fixtures under CTest with CCACHE_BASEDIR set](2026-12-23-kinetra-lab-1672-test-i4sim-the-pressure-tests-find-their-fixture) · [#1672](https://github.com/SMB-M87/Kinetra-Lab/pull/1672)
 - [fix(tests): give every temporary folder of a test a name of its own](2026-12-23-kinetra-lab-1666-fix-tests-give-every-temporary-folder-of-a-test) · [#1666](https://github.com/SMB-M87/Kinetra-Lab/pull/1666)
 - [fix(i4sim): paint the shipped floors' pictures only when the blueprint screen is drawn](2026-12-23-kinetra-lab-1665-fix-i4sim-paint-the-shipped-floors-pictures-only) · [#1665](https://github.com/SMB-M87/Kinetra-Lab/pull/1665)
@@ -43,6 +44,7 @@
 - [feat(dotio): the enemies follow smoothed routes by default](2026-12-23-kinetra-lab-1569-feat-dotio-the-enemies-follow-smoothed-routes-by) · [#1569](https://github.com/SMB-M87/Kinetra-Lab/pull/1569)
 - [feat(i4sim): edit the floor of a running session](2026-12-23-kinetra-lab-1568-feat-i4sim-edit-the-floor-of-a-running-session) · [#1568](https://github.com/SMB-M87/Kinetra-Lab/pull/1568)
 - [feat(evo): seasons, and places with a ground of their own (#632, step 2)](2026-12-23-kinetra-lab-1567-feat-evo-seasons-and-places-with-a-ground-of-the) · [#1567](https://github.com/SMB-M87/Kinetra-Lab/pull/1567)
+- [feat(i4sim): resolve wait-for cycles and seals when they close, behind a switch](2026-12-23-kinetra-lab-1563-feat-i4sim-resolve-wait-for-cycles-and-seals-whe) · [#1563](https://github.com/SMB-M87/Kinetra-Lab/pull/1563)
 - [feat(evo): choose 2D, 2.5D or 3D in Evo, and point at what you see (#481)](2026-12-23-kinetra-lab-1562-feat-evo-choose-2d-2-5d-or-3d-in-evo-and-point-a) · [#1562](https://github.com/SMB-M87/Kinetra-Lab/pull/1562)
 - [feat(demo): look ahead along a flow field and leave it at the own goal; fields stay off](2026-12-23-kinetra-lab-1560-feat-demo-look-ahead-along-a-flow-field-and-leav) · [#1560](https://github.com/SMB-M87/Kinetra-Lab/pull/1560)
 - [fix(dotio): the speed gate limits the search, not a ratio that a faster game breaks](2026-12-23-kinetra-lab-1559-fix-dotio-the-speed-gate-limits-the-search-not-a) · [#1559](https://github.com/SMB-M87/Kinetra-Lab/pull/1559)
