@@ -5,6 +5,7 @@
 
 ## [2026-12-23](Design-2026-12-23)
 
+- [fix(i4sim): keep the theme alive while a floor is renamed](2026-12-23-kinetra-lab-1654-fix-i4sim-keep-the-theme-alive-while-a-floor-is) · [#1654](https://github.com/SMB-M87/Kinetra-Lab/pull/1654)
 - [fix(verify): build the graphics rows only with --graphics](2026-12-23-kinetra-lab-1653-fix-verify-build-the-graphics-rows-only-with-gra) · [#1653](https://github.com/SMB-M87/Kinetra-Lab/pull/1653)
 - [feat(skatepark): riders to watch, a park you did not save is kept, and a DETAIL setting](2026-12-23-kinetra-lab-1648-feat-skatepark-riders-to-watch-a-park-you-did-no) · [#1648](https://github.com/SMB-M87/Kinetra-Lab/pull/1648)
 - [test(evo): keep the theme of two explain cases alive](2026-12-23-kinetra-lab-1646-test-evo-keep-the-theme-of-two-explain-cases-ali) · [#1646](https://github.com/SMB-M87/Kinetra-Lab/pull/1646)
