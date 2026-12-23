@@ -5,11 +5,13 @@
 
 ## [2026-12-23](Design-2026-12-23)
 
+- [feat(skatepark): riders to watch, a park you did not save is kept, and a DETAIL setting](2026-12-23-kinetra-lab-1648-feat-skatepark-riders-to-watch-a-park-you-did-no) · [#1648](https://github.com/SMB-M87/Kinetra-Lab/pull/1648)
 - [ci: give the coverage job a compiler cache that holds a full build](2026-12-23-kinetra-lab-1643-ci-give-the-coverage-job-a-compiler-cache-that-h) · [#1643](https://github.com/SMB-M87/Kinetra-Lab/pull/1643)
 - [fix(verify): keep each ctest regex under CTest's group limit (#1583)](2026-12-23-kinetra-lab-1623-fix-verify-keep-each-ctest-regex-under-ctest-s-g) · [#1623](https://github.com/SMB-M87/Kinetra-Lab/pull/1623)
 - [feat(skatepark): a rider on the board is not in the air](2026-12-23-kinetra-lab-1617-feat-skatepark-a-rider-on-the-board-is-not-in-th) · [#1617](https://github.com/SMB-M87/Kinetra-Lab/pull/1617)
 - [feat(i4sim): keep your own floors and edit them from a run (blueprint editor, part 2)](2026-12-23-kinetra-lab-1613-feat-i4sim-keep-your-own-floors-and-edit-them-fr) · [#1613](https://github.com/SMB-M87/Kinetra-Lab/pull/1613)
 - [feat(i4sim): the start screen uses the engine's panel, long names and pixel canvas](2026-12-23-kinetra-lab-1612-feat-i4sim-the-start-screen-uses-the-engine-s-pa) · [#1612](https://github.com/SMB-M87/Kinetra-Lab/pull/1612)
+- [feat(skatepark): a DETAIL row that lowers itself on a slow device](2026-12-23-kinetra-lab-1609-feat-skatepark-a-detail-row-that-lowers-itself-o) · [#1609](https://github.com/SMB-M87/Kinetra-Lab/pull/1609)
 - [feat(dotio): a hunter that comes for the player](2026-12-23-kinetra-lab-1608-feat-dotio-a-hunter-that-comes-for-the-player) · [#1608](https://github.com/SMB-M87/Kinetra-Lab/pull/1608)
 - [refactor(evo): remove SchoolRun, used only by its own tests](2026-12-23-kinetra-lab-1607-refactor-evo-remove-schoolrun-used-only-by-its-o) · [#1607](https://github.com/SMB-M87/Kinetra-Lab/pull/1607)
 - [feat(evo): the dead lie as carcasses and children grow, off by default (#637, step 1)](2026-12-23-kinetra-lab-1606-feat-evo-the-dead-lie-as-carcasses-and-children) · [#1606](https://github.com/SMB-M87/Kinetra-Lab/pull/1606)
