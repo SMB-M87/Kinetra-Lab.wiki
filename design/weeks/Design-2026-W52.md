@@ -5,6 +5,7 @@
 
 ## [2026-12-23](Design-2026-12-23)
 
+- [feat(skatepark): share your park as a file, and save the ride as a GIF](2026-12-23-kinetra-lab-1604-feat-skatepark-share-your-park-as-a-file-and-sav) · [#1604](https://github.com/SMB-M87/Kinetra-Lab/pull/1604)
 - [feat(demo): waves of agents in a scene file](2026-12-23-kinetra-lab-1595-feat-demo-waves-of-agents-in-a-scene-file) · [#1595](https://github.com/SMB-M87/Kinetra-Lab/pull/1595)
 - [feat(demo): waves in a scene file, version 2 (#911, step 2)](2026-12-23-kinetra-lab-1588-feat-demo-waves-in-a-scene-file-version-2-911-st) · [#1588](https://github.com/SMB-M87/Kinetra-Lab/pull/1588)
 - [feat(i4sim): draw a factory floor on the start screen and run it](2026-12-23-kinetra-lab-1586-feat-i4sim-draw-a-factory-floor-on-the-start-scr) · [#1586](https://github.com/SMB-M87/Kinetra-Lab/pull/1586)
