@@ -190,11 +190,12 @@
 </details>
 
 <details open>
-<summary><b>Way of working</b> (9)</summary>
+<summary><b>Way of working</b> (10)</summary>
 
 - [How Kinetra-Lab is made](Work)
 - [Agent guide for Kinetra-Lab](Work-agent-guide)
 - [Running Lab's checks by hand](Work-agent-guide-verification)
+- [The quick tests: which of Lab's tests Kinetra runs](Work-agent-guide-verification-quick)
 
 <details>
 <summary>Continuous integration (6)</summary>
