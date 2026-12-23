@@ -211,10 +211,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (663)</summary>
+<summary><b>Design documents</b> (665)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (546)
+- [December 2026](Design-2026-12) (548)
 - [November 2026](Design-2026-11) (117)
 
 </details>
@@ -490,14 +490,17 @@
 </details>
 
 <details open>
-<summary><b>Skatepark</b> (7)</summary>
+<summary><b>Skatepark</b> (10)</summary>
 
 - [Skatepark: a park of ramps, rails and stairs](Skatepark)
 - [Riding the skatepark](Skatepark-riding)
+- [Staying on the skateboard, falling and getting up](Skatepark-riding-falling)
 - [Tricks and grinding on the skateboard](Skatepark-tricks)
 - [The skater's body: poses and drawing](Skatepark-rider)
 - [Look and sound of the skatepark](Skatepark-look)
-- [Building a skatepark](Skatepark-building)
+- [The BUILD screen of Skatepark](Skatepark-build)
+- [The rules of building a skatepark](Skatepark-building)
+- [Keeping the parks you build in Skatepark](Skatepark-parks)
 - [The park file of Skatepark](Skatepark-park-file)
 
 </details>
