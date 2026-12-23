@@ -22,6 +22,7 @@
 - [feat(evo): choose 2D, 2.5D or 3D in Evo, and point at what you see (#481)](2026-12-23-kinetra-lab-1562-feat-evo-choose-2d-2-5d-or-3d-in-evo-and-point-a) · [#1562](https://github.com/SMB-M87/Kinetra-Lab/pull/1562)
 - [feat(demo): look ahead along a flow field and leave it at the own goal; fields stay off](2026-12-23-kinetra-lab-1560-feat-demo-look-ahead-along-a-flow-field-and-leav) · [#1560](https://github.com/SMB-M87/Kinetra-Lab/pull/1560)
 - [fix(dotio): the speed gate limits the search, not a ratio that a faster game breaks](2026-12-23-kinetra-lab-1559-fix-dotio-the-speed-gate-limits-the-search-not-a) · [#1559](https://github.com/SMB-M87/Kinetra-Lab/pull/1559)
+- [feat(skatepark): keep the park you did not save and offer it at the next start](2026-12-23-kinetra-lab-1558-feat-skatepark-keep-the-park-you-did-not-save-an) · [#1558](https://github.com/SMB-M87/Kinetra-Lab/pull/1558)
 - [feat(skatepark): a rider on the board is not in the air](2026-12-23-kinetra-lab-1556-feat-skatepark-a-rider-on-the-board-is-not-in-th) · [#1556](https://github.com/SMB-M87/Kinetra-Lab/pull/1556)
 - [docs(media): point to the page on making a version's video](2026-12-23-kinetra-lab-1555-docs-media-point-to-the-page-on-making-a-version) · [#1555](https://github.com/SMB-M87/Kinetra-Lab/pull/1555)
 - [build: record Kinetra 3228e312 and repair Demo's mutation smoke on it](2026-12-23-kinetra-lab-1554-build-record-kinetra-3228e312-and-repair-demo-s) · [#1554](https://github.com/SMB-M87/Kinetra-Lab/pull/1554)

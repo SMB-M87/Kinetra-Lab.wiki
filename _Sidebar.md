@@ -211,16 +211,16 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (674)</summary>
+<summary><b>Design documents</b> (675)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (557)
+- [December 2026](Design-2026-12) (558)
 - [November 2026](Design-2026-11) (117)
 
 </details>
 
 <details>
-<summary><b>History</b> (12)</summary>
+<summary><b>History</b> (13)</summary>
 
 - [Old measurements and decisions of the labs](History)
 - [Bench comparison history](History-bench-comparison)
@@ -229,6 +229,7 @@
 - [Evo decision log](History-evo-decision-log)
 - [Evo decision log, v0.2](History-evo-decision-log-v0_2)
 - [Evo decision log, v0.3](History-evo-decision-log-v0_3)
+- [Evo's measurements of worn ground and seasons](History-evo-ground)
 - [Evo speed history](History-evo-speed)
 - [i4sim measurement history](History-i4sim-measurements)
 - [i4sim motion benchmark baselines](History-i4sim-motion-baselines)
@@ -321,7 +322,7 @@
 </details>
 
 <details open>
-<summary><b>Evo</b> (54)</summary>
+<summary><b>Evo</b> (56)</summary>
 
 - [Evo: a small world of artificial life](Evo)
 - [Where Evo is going](Evo-redesign)
@@ -340,7 +341,7 @@
 </details>
 
 <details>
-<summary>Creatures and their world (9)</summary>
+<summary>Creatures and their world (10)</summary>
 
 - [The life of a creature in Evo](Evo-creature)
 - [Bodies and genes of Evo's creatures](Evo-bodies-and-ecology)
@@ -349,6 +350,7 @@
 - [Hunters, night and calls in Evo](Evo-habitats-night)
 - [Evo's river between a tribe and its stone](Evo-habitats-river)
 - [Evo's one large world and its four starts](Evo-habitats-regions)
+- [Evo's ground that wears, and its seasons](Evo-ground)
 - [How Evo's creatures build a village](Evo-settling)
 - [The crafts a tribe in Evo can learn](Evo-settling-crafts)
 
@@ -386,11 +388,12 @@
 </details>
 
 <details>
-<summary>Decisions (8)</summary>
+<summary>Decisions (9)</summary>
 
 - [Why Evo is built the way it is](Evo-decisions)
 - [Why Evo's brains and schools work this way](Evo-decisions-minds)
 - [Why Evo's world and its bodies work this way](Evo-decisions-world)
+- [Why Evo's ground and seasons work this way](Evo-decisions-world-ground)
 - [Why Evo's camps, crafts and river work this way](Evo-decisions-settling)
 - [Why Evo's files and codes look as they do](Evo-decisions-formats)
 - [Why Evo has one large world, and an end to a run](Evo-decisions-line)
