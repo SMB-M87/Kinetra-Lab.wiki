@@ -5,6 +5,7 @@
 
 ## [2026-12-23](Design-2026-12-23)
 
+- [test(i4sim): the pressure tests find their fixtures under CTest with CCACHE_BASEDIR set](2026-12-23-kinetra-lab-1672-test-i4sim-the-pressure-tests-find-their-fixture) · [#1672](https://github.com/SMB-M87/Kinetra-Lab/pull/1672)
 - [fix(tests): give every temporary folder of a test a name of its own](2026-12-23-kinetra-lab-1666-fix-tests-give-every-temporary-folder-of-a-test) · [#1666](https://github.com/SMB-M87/Kinetra-Lab/pull/1666)
 - [fix(i4sim): paint the shipped floors' pictures only when the blueprint screen is drawn](2026-12-23-kinetra-lab-1665-fix-i4sim-paint-the-shipped-floors-pictures-only) · [#1665](https://github.com/SMB-M87/Kinetra-Lab/pull/1665)
 - [test(skatepark): riders and WATCH in ten parks made with the builder](2026-12-23-kinetra-lab-1661-test-skatepark-riders-and-watch-in-ten-parks-mad) · [#1661](https://github.com/SMB-M87/Kinetra-Lab/pull/1661)
