@@ -5,6 +5,7 @@
 
 ## [2026-12-23](Design-2026-12-23)
 
+- [fix(dotio): the speed gate limits the search, not a ratio that a faster game breaks](2026-12-23-kinetra-lab-1559-fix-dotio-the-speed-gate-limits-the-search-not-a) · [#1559](https://github.com/SMB-M87/Kinetra-Lab/pull/1559)
 - [feat(dotio): the pursuit search's weights can be tuned; level 2 stays off by default](2026-12-23-kinetra-lab-1524-feat-dotio-the-pursuit-search-s-weights-can-be-t) · [#1524](https://github.com/SMB-M87/Kinetra-Lab/pull/1524)
 - [Skatepark: a rider who rolls into an edge stays on the board](2026-12-23-kinetra-lab-1518-skatepark-a-rider-who-rolls-into-an-edge-stays-o) · [#1518](https://github.com/SMB-M87/Kinetra-Lab/pull/1518)
 - [feat(skatepark): keep your parks, open, rename, copy and remove them (L10b)](2026-12-23-kinetra-lab-1516-feat-skatepark-keep-your-parks-open-rename-copy) · [#1516](https://github.com/SMB-M87/Kinetra-Lab/pull/1516)
