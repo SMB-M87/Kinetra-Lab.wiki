@@ -3,7 +3,7 @@
 
 *Published from [`docs/media/README.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/main/docs/media/README.md). Edit it there: this page is rewritten after every merge to `main`.*
 
-The project's README shows real application captures. `kinetra_capture` renders the Demo, Dotio, i4sim, Reversi, launcher and shared UI captures, plus the tour video, from offscreen sessions with a fixed seed and scripted input. Evo records its own clips. [Lab gallery](Project-overview#the-labs) · [Capture tool](https://github.com/SMB-M87/Kinetra-Lab/wiki/Tools-capture) · [Kinetra media guide](https://github.com/SMB-M87/Kinetra/wiki/Engine-media)
+The project's README shows real application captures. `kinetra_capture` renders the Demo, Dotio, i4sim, Reversi, launcher and shared UI captures from offscreen sessions with a fixed seed and scripted input. Evo records its own clips. [Lab gallery](Project-overview#the-labs) · [Capture tool](https://github.com/SMB-M87/Kinetra-Lab/wiki/Tools-capture) · [Kinetra media guide](https://github.com/SMB-M87/Kinetra/wiki/Engine-media)
 
 ## Table of contents
 
@@ -119,4 +119,4 @@ cmake --build --preset release --target kinetra_evo
 )
 ```
 
-The tour video has its own script, because it renders for some forty minutes, and its own home: [the tour video](https://github.com/SMB-M87/Kinetra-Lab/wiki/Tools-capture#the-tour-video) in the capture tool's guide says how to render, check, publish and upload it.
+A version's video, the only video there is, has its own script and its own home: [Making a version's video](https://github.com/SMB-M87/Kinetra-Lab/wiki/Tools-capture-video) says how to render, check, publish and upload it.
