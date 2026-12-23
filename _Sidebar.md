@@ -323,7 +323,7 @@
 </details>
 
 <details open>
-<summary><b>Evo</b> (59)</summary>
+<summary><b>Evo</b> (60)</summary>
 
 - [Evo: a small world of artificial life](Evo)
 - [Where Evo is going](Evo-redesign)
@@ -381,11 +381,12 @@
 </details>
 
 <details>
-<summary>The code (3)</summary>
+<summary>The code (4)</summary>
 
 - [How Evo's code is laid out](Evo-structure)
 - [What must stay true in Evo](Evo-contracts)
 - [Changing Evo](Evo-changing)
+- [How Evo finds the moments worth showing](Evo-structure-stories)
 
 </details>
 
