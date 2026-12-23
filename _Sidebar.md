@@ -490,10 +490,13 @@
 </details>
 
 <details open>
-<summary><b>Skatepark</b> (4)</summary>
+<summary><b>Skatepark</b> (7)</summary>
 
 - [Skatepark: a park of ramps, rails and stairs](Skatepark)
 - [Riding the skatepark](Skatepark-riding)
+- [Tricks and grinding on the skateboard](Skatepark-tricks)
+- [The skater's body: poses and drawing](Skatepark-rider)
+- [Look and sound of the skatepark](Skatepark-look)
 - [Building a skatepark](Skatepark-building)
 - [The park file of Skatepark](Skatepark-park-file)
 
