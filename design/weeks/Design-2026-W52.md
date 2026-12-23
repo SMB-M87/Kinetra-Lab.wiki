@@ -5,7 +5,9 @@
 
 ## [2026-12-23](Design-2026-12-23)
 
+- [fix(verify): keep each ctest regex under CTest's group limit (#1583)](2026-12-23-kinetra-lab-1623-fix-verify-keep-each-ctest-regex-under-ctest-s-g) · [#1623](https://github.com/SMB-M87/Kinetra-Lab/pull/1623)
 - [feat(skatepark): a rider on the board is not in the air](2026-12-23-kinetra-lab-1617-feat-skatepark-a-rider-on-the-board-is-not-in-th) · [#1617](https://github.com/SMB-M87/Kinetra-Lab/pull/1617)
+- [feat(i4sim): keep your own floors and edit them from a run (blueprint editor, part 2)](2026-12-23-kinetra-lab-1613-feat-i4sim-keep-your-own-floors-and-edit-them-fr) · [#1613](https://github.com/SMB-M87/Kinetra-Lab/pull/1613)
 - [feat(i4sim): the start screen uses the engine's panel, long names and pixel canvas](2026-12-23-kinetra-lab-1612-feat-i4sim-the-start-screen-uses-the-engine-s-pa) · [#1612](https://github.com/SMB-M87/Kinetra-Lab/pull/1612)
 - [refactor(evo): remove SchoolRun, used only by its own tests](2026-12-23-kinetra-lab-1607-refactor-evo-remove-schoolrun-used-only-by-its-o) · [#1607](https://github.com/SMB-M87/Kinetra-Lab/pull/1607)
 - [feat(skatepark): share your park as a file, and save the ride as a GIF](2026-12-23-kinetra-lab-1604-feat-skatepark-share-your-park-as-a-file-and-sav) · [#1604](https://github.com/SMB-M87/Kinetra-Lab/pull/1604)
