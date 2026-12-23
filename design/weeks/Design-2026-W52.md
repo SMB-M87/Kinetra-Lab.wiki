@@ -6,6 +6,7 @@
 ## [2026-12-23](Design-2026-12-23)
 
 - [feat(dotio): the pursuit search's weights can be tuned; level 2 stays off by default](2026-12-23-kinetra-lab-1524-feat-dotio-the-pursuit-search-s-weights-can-be-t) · [#1524](https://github.com/SMB-M87/Kinetra-Lab/pull/1524)
+- [Skatepark: a rider who rolls into an edge stays on the board](2026-12-23-kinetra-lab-1518-skatepark-a-rider-who-rolls-into-an-edge-stays-o) · [#1518](https://github.com/SMB-M87/Kinetra-Lab/pull/1518)
 - [feat(skatepark): keep your parks, open, rename, copy and remove them (L10b)](2026-12-23-kinetra-lab-1516-feat-skatepark-keep-your-parks-open-rename-copy) · [#1516](https://github.com/SMB-M87/Kinetra-Lab/pull/1516)
 - [perf(skatepark): cast under the board only while it turns](2026-12-23-kinetra-lab-1514-perf-skatepark-cast-under-the-board-only-while-i) · [#1514](https://github.com/SMB-M87/Kinetra-Lab/pull/1514)
 - [feat(evo): draw Evo's world in 2D, 2.5D and 3D](2026-12-23-kinetra-lab-1508-feat-evo-draw-evo-s-world-in-2d-2-5d-and-3d) · [#1508](https://github.com/SMB-M87/Kinetra-Lab/pull/1508)
