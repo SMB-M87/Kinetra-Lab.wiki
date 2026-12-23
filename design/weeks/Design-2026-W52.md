@@ -3,6 +3,11 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-23](Design-2026-12-23)
+
+- [feat(skatepark): tricks and sound, seen and heard](2026-12-23-kinetra-lab-1468-feat-skatepark-tricks-and-sound-seen-and-heard) · [#1468](https://github.com/SMB-M87/Kinetra-Lab/pull/1468)
+- [feat(lab): save the last ten seconds as a GIF](2026-12-23-kinetra-lab-1388-feat-lab-save-the-last-ten-seconds-as-a-gif) · [#1388](https://github.com/SMB-M87/Kinetra-Lab/pull/1388)
+
 ## [2026-12-22](Design-2026-12-22)
 
 - [feat(evo): the family in one bar, and a line that learns its ford](2026-12-22-kinetra-lab-1477-feat-evo-the-family-in-one-bar-and-a-line-that-l) · [#1477](https://github.com/SMB-M87/Kinetra-Lab/pull/1477)
