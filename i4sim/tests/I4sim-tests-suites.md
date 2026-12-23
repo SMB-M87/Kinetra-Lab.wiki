@@ -3,7 +3,7 @@
 
 *Published from [`i4sim/tests/I4sim-tests-suites.md`](https://github.com/SMB-M87/Kinetra-Lab/blob/wiki/i4sim/tests/I4sim-tests-suites.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
-You changed something, and a test fails, or you wonder whether one exists for your case. This page goes through the factory by subject and tells which behavior is guarded, so that you know where to look and where to add yours.
+A test fails, or you wonder whether one exists for your case. This page goes through the factory by subject and tells which behavior is guarded, so that you know where to look and where to add yours.
 
 ## Table of contents
 
@@ -13,6 +13,7 @@ You changed something, and a test fails, or you wonder whether one exists for yo
 - [Breaking things](#breaking-things)
 - [Storing and repeating](#storing-and-repeating)
 - [The controller](#the-controller)
+- [Your own floors](#your-own-floors)
 - [Drawing](#drawing)
 - [Demonstrations](#demonstrations)
 
@@ -77,6 +78,13 @@ The checks on the program itself, such as an option that is refused with the rig
 `picking_tests.cpp` does the same for pointing, in 2D, 2.5D and 3D: a click selects what is [seen there](Shared-views#what-a-click-means), and a drag keeps the floor under the pointer.
 
 A replay that fails cannot happen with a valid file, so that case plants a goal for a mover that does not exist. What the session itself does after such a failure is not covered.
+
+## Your own floors
+
+- **Editing.** `floor_edit_tests.cpp`, `floor_draft_tests.cpp` and `floor_rules_tests.cpp` try every edit and refusal, undo, and long rows of random edits. The simulation must still take the floor. `floor_format_tests.cpp` writes every floor and reads it back.
+- **Problems.** `floor_problems_tests.cpp` requires that the editor calls a stop out of reach exactly when the simulation finds no route to it.
+- **The screens.** `floor_editor_tests.cpp`, `floor_start_tests.cpp` and `floor_running_tests.cpp` press everything on [the editor](I4sim-editor) and [the start screen](I4sim-floors), without a window. `floor_files_tests.cpp` lets saving fail in every way it can.
+- **A run that goes on.** `floor_change_tests.cpp` [changes the floor](I4sim-floor-change#tests) at awkward moments.
 
 ## Drawing
 
