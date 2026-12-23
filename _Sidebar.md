@@ -10,7 +10,7 @@
 </details>
 
 <details open>
-<summary><b>Labs</b> (32)</summary>
+<summary><b>Labs</b> (33)</summary>
 
 - [What the labs have in common](Labs)
 
@@ -87,6 +87,7 @@
 - [Blueprints](I4sim-blueprints)
 - [i4sim cards](I4sim-docs-cards)
 - [Reversi cards](Reversi-docs-cards)
+- [Skatepark cards](Skatepark-docs-cards)
 
 </details>
 
@@ -210,10 +211,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (628)</summary>
+<summary><b>Design documents</b> (629)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (511)
+- [December 2026](Design-2026-12) (512)
 - [November 2026](Design-2026-11) (117)
 
 </details>
