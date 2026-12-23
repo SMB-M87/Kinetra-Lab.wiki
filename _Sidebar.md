@@ -490,10 +490,12 @@
 </details>
 
 <details open>
-<summary><b>Skatepark</b> (2)</summary>
+<summary><b>Skatepark</b> (4)</summary>
 
 - [Skatepark: a park of ramps, rails and stairs](Skatepark)
 - [Riding the skatepark](Skatepark-riding)
+- [Building a skatepark](Skatepark-building)
+- [The park file of Skatepark](Skatepark-park-file)
 
 </details>
 
