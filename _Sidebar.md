@@ -91,7 +91,7 @@
 </details>
 
 <details>
-<summary><b>Tools</b> (34)</summary>
+<summary><b>Tools</b> (37)</summary>
 
 - [The tools around the labs](Tools)
 
@@ -119,7 +119,7 @@
 </details>
 
 <details>
-<summary>Pictures and videos (9)</summary>
+<summary>Pictures and videos (12)</summary>
 
 - [How the pictures and clips of the labs are made](Tools-capture)
 - [How a scene of a lab is filmed](Tools-capture-scenes)
@@ -127,6 +127,9 @@
 - [Making a version's video](Tools-capture-video)
 - [The v0.2.0 video](Tools-capture-releases-v0_2_0)
 - [The v0.3.0 video](Tools-capture-releases-v0_3_0)
+- [Writing a script for the ear](Tools-capture-script)
+- [Kinetra, the narrator of the videos](Tools-capture-script-narrator)
+- [The benchmark script: ninety seconds](Tools-capture-script-benchmark)
 - [Shorts: upright videos of one idea](Tools-capture-shorts)
 - [Writing a short](Tools-capture-shorts-script)
 - [Shorts of v0.2.0](Tools-capture-shorts-v0_2_0)
