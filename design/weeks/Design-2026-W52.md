@@ -5,6 +5,7 @@
 
 ## [2026-12-23](Design-2026-12-23)
 
+- [feat(skatepark): a rider on the board is not in the air](2026-12-23-kinetra-lab-1617-feat-skatepark-a-rider-on-the-board-is-not-in-th) · [#1617](https://github.com/SMB-M87/Kinetra-Lab/pull/1617)
 - [feat(i4sim): the start screen uses the engine's panel, long names and pixel canvas](2026-12-23-kinetra-lab-1612-feat-i4sim-the-start-screen-uses-the-engine-s-pa) · [#1612](https://github.com/SMB-M87/Kinetra-Lab/pull/1612)
 - [feat(skatepark): share your park as a file, and save the ride as a GIF](2026-12-23-kinetra-lab-1604-feat-skatepark-share-your-park-as-a-file-and-sav) · [#1604](https://github.com/SMB-M87/Kinetra-Lab/pull/1604)
 - [build: the graphics preset builds with CI's warnings as errors](2026-12-23-kinetra-lab-1603-build-the-graphics-preset-builds-with-ci-s-warni) · [#1603](https://github.com/SMB-M87/Kinetra-Lab/pull/1603)
