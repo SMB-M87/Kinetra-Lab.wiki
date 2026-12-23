@@ -5,7 +5,9 @@
 
 ## [2026-12-23](Design-2026-12-23)
 
+- [feat(i4sim): the start screen uses the engine's panel, long names and pixel canvas](2026-12-23-kinetra-lab-1612-feat-i4sim-the-start-screen-uses-the-engine-s-pa) · [#1612](https://github.com/SMB-M87/Kinetra-Lab/pull/1612)
 - [feat(skatepark): share your park as a file, and save the ride as a GIF](2026-12-23-kinetra-lab-1604-feat-skatepark-share-your-park-as-a-file-and-sav) · [#1604](https://github.com/SMB-M87/Kinetra-Lab/pull/1604)
+- [build: the graphics preset builds with CI's warnings as errors](2026-12-23-kinetra-lab-1603-build-the-graphics-preset-builds-with-ci-s-warni) · [#1603](https://github.com/SMB-M87/Kinetra-Lab/pull/1603)
 - [feat(evo): a ground that wears and seasons, off by default (#632, steps 1 to 3)](2026-12-23-kinetra-lab-1601-feat-evo-a-ground-that-wears-and-seasons-off-by) · [#1601](https://github.com/SMB-M87/Kinetra-Lab/pull/1601)
 - [feat(demo): waves of agents in a scene file](2026-12-23-kinetra-lab-1595-feat-demo-waves-of-agents-in-a-scene-file) · [#1595](https://github.com/SMB-M87/Kinetra-Lab/pull/1595)
 - [feat(demo): waves in a scene file, version 2 (#911, step 2)](2026-12-23-kinetra-lab-1588-feat-demo-waves-in-a-scene-file-version-2-911-st) · [#1588](https://github.com/SMB-M87/Kinetra-Lab/pull/1588)
