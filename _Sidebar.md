@@ -494,7 +494,7 @@
 </details>
 
 <details open>
-<summary><b>Launcher</b> (8)</summary>
+<summary><b>Launcher</b> (9)</summary>
 
 - [The launcher: one program that starts every lab](Launcher)
 - [Launcher options](Launcher-options)
@@ -502,12 +502,13 @@
 - [Changing the launcher's code](Launcher-code)
 
 <details>
-<summary>Panels in every lab (4)</summary>
+<summary>Panels in every lab (5)</summary>
 
 - [The panels you find in every lab](Launcher-overlays)
 - [Leaving a lab](Launcher-overlays-navigation)
 - [Pausing a lab and changing its speed](Launcher-overlays-time)
 - [Looking inside a lab with the debug menu](Launcher-overlays-debug)
+- [Saving the last ten seconds of a lab as a GIF](Launcher-overlays-gif)
 
 </details>
 
