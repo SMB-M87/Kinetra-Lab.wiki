@@ -266,7 +266,7 @@
 </details>
 
 <details open>
-<summary><b>Dotio</b> (21)</summary>
+<summary><b>Dotio</b> (24)</summary>
 
 - [Dotio: staying alive in an endless maze](Dotio)
 - [Playing Dotio](Dotio-playing)
@@ -276,28 +276,31 @@
 - [Changing Dotio](Dotio-code)
 
 <details>
-<summary>Enemies and combat (3)</summary>
+<summary>Enemies and combat (4)</summary>
 
 - [How an enemy in Dotio decides](Dotio-enemies)
 - [Combat and difficulty in Dotio](Dotio-combat)
 - [How Dotio's enemies hunt as a group](Dotio-pursuit)
+- [Elites and the hunter in Dotio](Dotio-hunter)
 
 </details>
 
 <details>
-<summary>The maze (2)</summary>
+<summary>The maze (3)</summary>
 
 - [How Dotio's endless maze is made](Dotio-maze)
 - [Moving through Dotio's maze](Dotio-movement)
+- [Gifts, cages and allies in Dotio's maze](Dotio-gifts)
 
 </details>
 
 <details>
-<summary>After a round (3)</summary>
+<summary>After a round (4)</summary>
 
 - [When you die in Dotio](Dotio-rounds)
 - [How Dotio's killcam works](Dotio-killcam)
 - [Watching a round of Dotio again](Dotio-replay)
+- [Racing the ghost of your best run in Dotio](Dotio-ghost)
 
 </details>
 
