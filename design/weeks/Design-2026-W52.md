@@ -6,6 +6,7 @@
 ## [2026-12-24](Design-2026-12-24)
 
 - [fix(evo): keep the desktop's pointer out of a recording](2026-12-24-kinetra-lab-1687-fix-evo-keep-the-desktop-s-pointer-out-of-a-reco) · [#1687](https://github.com/SMB-M87/Kinetra-Lab/pull/1687)
+- [test(build): check standard container bounds in the asan preset](2026-12-24-kinetra-lab-1685-test-build-check-standard-container-bounds-in-th) · [#1685](https://github.com/SMB-M87/Kinetra-Lab/pull/1685)
 
 ## [2026-12-23](Design-2026-12-23)
 
