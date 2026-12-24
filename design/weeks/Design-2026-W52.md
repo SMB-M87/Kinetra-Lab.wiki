@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-24](Design-2026-12-24)
+
+- [fix(evo): keep the desktop's pointer out of a recording](2026-12-24-kinetra-lab-1687-fix-evo-keep-the-desktop-s-pointer-out-of-a-reco) · [#1687](https://github.com/SMB-M87/Kinetra-Lab/pull/1687)
+
 ## [2026-12-23](Design-2026-12-23)
 
 - [fix(verify): run the test input check on a code change as CI does](2026-12-23-kinetra-lab-1678-fix-verify-run-the-test-input-check-on-a-code-ch) · [#1678](https://github.com/SMB-M87/Kinetra-Lab/pull/1678)
