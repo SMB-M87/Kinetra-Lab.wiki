@@ -1,0 +1,63 @@
+# fix(skatepark): GIF answers another finger while the thumb steers
+
+*Pull request [SMB-M87/Kinetra-Lab#1709](https://github.com/SMB-M87/Kinetra-Lab/pull/1709), merged 2026-12-25 from `ext/1631-gif-second-finger`.*
+
+## Decisions
+
+| Decision | Choice | Why |
+| --- | --- | --- |
+| Where the fix goes | In `labs/skatepark`; `kinetra_lab::GifToolbar` stays as it is | The other labs keep their behaviour |
+| What counts as a tap | A finger that began on GIF and lifts there without moving away, as for BUILD, WATCH, CAMERA and PAUSE since #1534 | A finger that slides over GIF, the steering thumb among them, asks for nothing |
+| The edge between GIF and the button beside it | A tap that GIF takes presses no other button | One finger already works that way |
+| Two fingers in one frame | GIF drops only the press of the finger it took; a finger that taps another button in the same frame, such as PAUSE, keeps its press, in RIDE and in WATCH | Each finger has its own tap; the tester found that PAUSE was lost |
+| BUILD and YOUR PARKS | GIF answers another finger there too | They share the same top bar; a separate rule would only add code |
+
+## What and why
+
+GIF did nothing in RIDE and WATCH while a finger held the stick. The settings bar only takes a tap from a finger that is alone on the screen. Skatepark now also asks for a GIF when another finger taps the button, once per tap and with the usual click. The thumb steers on.
+
+Closes #1631
+
+**Try it on a phone:** open Skatepark, hold the stick, and tap GIF with your other hand, in the ride and in WATCH.
+
+**Where it goes:** this pull request goes into the train `integration/262-skatepark-parks`. Its base is `main` only while the full CI runs, and is set to the train before the merge. The branch therefore also carries the train's merged steps #1702 and #1699.
+
+## Verification
+
+Risk level: Full (`verify_impact.py --base origin/integration/262-skatepark-parks`). Run locally on `4960286a`, with the train at `ac8ef1af` merged in.
+
+Then run again in full on `608b3534`, the merge of the train at `e02f17af` (#1717, #1718, #1720): `dev-fast` 905 of 905, `graphics` 835 of 835, its `soak` and `slow` tests 25 of 25, `kinetra_graphics` on GIF 9 of 9, and the smoke tests `skatepark` and `skatepark-watch`; clang-format, clang-tidy, `check_math.py` and the checks of `verify_impact.py` are clean.
+
+
+| Check | Result |
+| --- | --- |
+| dev: the build line of `verify_impact.py`, and its `ctest` line with `dev-fast` (without `soak` and `slow`) | 866 of 866 pass |
+| graphics: the build and `ctest` line of `verify_impact.py` | 58 of 58 pass |
+| release: the `soak` and `slow` tests of the same `ctest` line | 25 of 25 pass |
+| `check_docs`, `check_copies`, `check_comments`, `check_logic_io`, `check_math`, `check_test_input`, clang-format, `tidy_changed.py` | clean |
+
+**CI:** the full run is green on 4960286a, with the base still `main`: Linux with the quick budget, both Windows builds, web, clang-tidy.
+
+**Not run:** a real phone.
+
+## Review notes
+
+- The tests failed before the fix: 0 GIFs asked for in RIDE, in WATCH with the drone and in WATCH with the free camera. The two tests about sliding and dragging already passed and guard what must stay.
+- The rule for two fingers sits in `pressed_by` in `screen_parts.cpp`: a tap at GIF's place presses no button, and every other finger is still looked at. Both sessions used to drop every press of the frame. Two new tests guard it, one at the edge beside GIF; they fail without the fix, and the edge test also fails without the check on GIF's place.
+- Outside `labs/skatepark`: 13 lines under Skatepark's heading in `tools/quick/over_budget.txt`, five from the worker and eight from the tester. The two tests of the last fix take 0.21 and 0.29 s in Release and are not in it.
+- **Other labs**, by reading only: Demo, Dotio, Evo, i4sim and Reversi call `SettingsOverlay::update` and `GifToolbar::follow` in the same way and have no path for another finger, so they have the same fault. SETTINGS and ? also miss a second finger, in Skatepark too. Not fixed here; filed as #1696.
+
+### For the next worker
+
+- A `Player` in the watch tests takes about two seconds to build in the dev preset. Use one for many taps.
+- doctest splits a `-tc` filter at a comma, so a title with a comma needs a part without one.
+
+Sessions: [worker](https://claude.ai/code/session_01X7aQDGTyvAE9K4jcKVBE4w) · [manager](https://claude.ai/code/session_01X7aQDEsPGbXoERtgVmvRuZ) · [tester](https://claude.ai/code/session_01PNJvEmFAc9n1afJL9Ppzcp) · [manager](https://claude.ai/code/session_01PNJvEpSCTPv9ANZV2MFdJg)
+
+Effort: 30.0k tokens written (≈ 46 pages) · 7.7M read · $4.46 at 2026-12 prices, 20:31 UTC
+<!-- kinetra-usage {"kind":"post","session":"session_01PNJvEmEgq4KSvkKSi7rj9c","role":"manager","written":30026,"read":7707587,"usd":4.4568221,"model":"opus","at":"2026-12-25T20:31:50Z"} -->
+
+https://claude.ai/code/session_01X7aQDGTyvAE9K4jcKVBE4w
+
+---
+_Generated by [Claude Code](https://claude.ai/code)_
