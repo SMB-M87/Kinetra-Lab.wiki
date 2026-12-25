@@ -5,7 +5,9 @@
 
 ## [2026-12-25](Design-2026-12-25)
 
+- [feat(skatepark): refused park files tell why, and a warning-free asan build](2026-12-25-kinetra-lab-1726-feat-skatepark-refused-park-files-tell-why-and-a) · [#1726](https://github.com/SMB-M87/Kinetra-Lab/pull/1726)
 - [fix(demo): pursuit keeps clear of walls and assigned slots are followed; the default stays](2026-12-25-kinetra-lab-1679-fix-demo-pursuit-keeps-clear-of-walls-and-assign) · [#1679](https://github.com/SMB-M87/Kinetra-Lab/pull/1679)
+- [feat(i4sim): what may change on the floor of a paused run](2026-12-25-kinetra-lab-1650-feat-i4sim-what-may-change-on-the-floor-of-a-pau) · [#1650](https://github.com/SMB-M87/Kinetra-Lab/pull/1650)
 
 ## [2026-12-24](Design-2026-12-24)
 
