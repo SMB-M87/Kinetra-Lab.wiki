@@ -5,14 +5,20 @@
 
 ## [2026-12-25](Design-2026-12-25)
 
+- [test(dotio): time the search over the whole run, not in one short window](2026-12-25-kinetra-lab-1739-test-dotio-time-the-search-over-the-whole-run-no) · [#1739](https://github.com/SMB-M87/Kinetra-Lab/pull/1739)
+- [feat(dotio): merge main into the optimisation train, with gifts, elites, a hunter and an ally](2026-12-25-kinetra-lab-1738-feat-dotio-merge-main-into-the-optimisation-trai) · [#1738](https://github.com/SMB-M87/Kinetra-Lab/pull/1738)
 - [chore(external): record Kinetra main at de0c3f6](2026-12-25-kinetra-lab-1736-chore-external-record-kinetra-main-at-de0c3f6) · [#1736](https://github.com/SMB-M87/Kinetra-Lab/pull/1736)
 - [perf(i4sim): work assigned together skips movers and stations with no way between them](2026-12-25-kinetra-lab-1734-perf-i4sim-work-assigned-together-skips-movers-a) · [#1734](https://github.com/SMB-M87/Kinetra-Lab/pull/1734)
+- [feat(demo): walls that open and close by the rules of a scene (#911, step 3)](2026-12-25-kinetra-lab-1733-feat-demo-walls-that-open-and-close-by-the-rules) · [#1733](https://github.com/SMB-M87/Kinetra-Lab/pull/1733)
 - [fix(i4sim): return the corner test's flag by value](2026-12-25-kinetra-lab-1729-fix-i4sim-return-the-corner-test-s-flag-by-value) · [#1729](https://github.com/SMB-M87/Kinetra-Lab/pull/1729)
 - [feat(skatepark): refused park files tell why, and a warning-free asan build](2026-12-25-kinetra-lab-1726-feat-skatepark-refused-park-files-tell-why-and-a) · [#1726](https://github.com/SMB-M87/Kinetra-Lab/pull/1726)
+- [fix(skatepark): the unsaved-park question survives a store that fails for a moment](2026-12-25-kinetra-lab-1717-fix-skatepark-the-unsaved-park-question-survives) · [#1717](https://github.com/SMB-M87/Kinetra-Lab/pull/1717)
 - [fix(skatepark): a computer rider tries a line whatever way it points](2026-12-25-kinetra-lab-1708-fix-skatepark-a-computer-rider-tries-a-line-what) · [#1708](https://github.com/SMB-M87/Kinetra-Lab/pull/1708)
 - [fix(skatepark): what the builder allows can be opened afterwards](2026-12-25-kinetra-lab-1702-fix-skatepark-what-the-builder-allows-can-be-ope) · [#1702](https://github.com/SMB-M87/Kinetra-Lab/pull/1702)
+- [test(web): open Skatepark's WATCH in the browser check](2026-12-25-kinetra-lab-1699-test-web-open-skatepark-s-watch-in-the-browser-c) · [#1699](https://github.com/SMB-M87/Kinetra-Lab/pull/1699)
 - [fix(demo): pursuit keeps clear of walls and assigned slots are followed; the default stays](2026-12-25-kinetra-lab-1679-fix-demo-pursuit-keeps-clear-of-walls-and-assign) · [#1679](https://github.com/SMB-M87/Kinetra-Lab/pull/1679)
 - [feat(i4sim): what may change on the floor of a paused run](2026-12-25-kinetra-lab-1650-feat-i4sim-what-may-change-on-the-floor-of-a-pau) · [#1650](https://github.com/SMB-M87/Kinetra-Lab/pull/1650)
+- [feat(evo): a world of layers that act on each other (plan)](2026-12-25-kinetra-lab-1519-feat-evo-a-world-of-layers-that-act-on-each-othe) · [#1519](https://github.com/SMB-M87/Kinetra-Lab/pull/1519)
 
 ## [2026-12-24](Design-2026-12-24)
 
