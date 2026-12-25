@@ -5,9 +5,12 @@
 
 ## [2026-12-25](Design-2026-12-25)
 
+- [chore(external): record Kinetra main at de0c3f6](2026-12-25-kinetra-lab-1736-chore-external-record-kinetra-main-at-de0c3f6) · [#1736](https://github.com/SMB-M87/Kinetra-Lab/pull/1736)
+- [perf(i4sim): work assigned together skips movers and stations with no way between them](2026-12-25-kinetra-lab-1734-perf-i4sim-work-assigned-together-skips-movers-a) · [#1734](https://github.com/SMB-M87/Kinetra-Lab/pull/1734)
 - [fix(i4sim): return the corner test's flag by value](2026-12-25-kinetra-lab-1729-fix-i4sim-return-the-corner-test-s-flag-by-value) · [#1729](https://github.com/SMB-M87/Kinetra-Lab/pull/1729)
 - [feat(skatepark): refused park files tell why, and a warning-free asan build](2026-12-25-kinetra-lab-1726-feat-skatepark-refused-park-files-tell-why-and-a) · [#1726](https://github.com/SMB-M87/Kinetra-Lab/pull/1726)
 - [fix(skatepark): a computer rider tries a line whatever way it points](2026-12-25-kinetra-lab-1708-fix-skatepark-a-computer-rider-tries-a-line-what) · [#1708](https://github.com/SMB-M87/Kinetra-Lab/pull/1708)
+- [fix(skatepark): what the builder allows can be opened afterwards](2026-12-25-kinetra-lab-1702-fix-skatepark-what-the-builder-allows-can-be-ope) · [#1702](https://github.com/SMB-M87/Kinetra-Lab/pull/1702)
 - [fix(demo): pursuit keeps clear of walls and assigned slots are followed; the default stays](2026-12-25-kinetra-lab-1679-fix-demo-pursuit-keeps-clear-of-walls-and-assign) · [#1679](https://github.com/SMB-M87/Kinetra-Lab/pull/1679)
 - [feat(i4sim): what may change on the floor of a paused run](2026-12-25-kinetra-lab-1650-feat-i4sim-what-may-change-on-the-floor-of-a-pau) · [#1650](https://github.com/SMB-M87/Kinetra-Lab/pull/1650)
 
