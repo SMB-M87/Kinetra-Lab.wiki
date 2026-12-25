@@ -19,6 +19,7 @@
 - [fix(skatepark): the unsaved-park question survives a store that fails for a moment](2026-12-25-kinetra-lab-1717-fix-skatepark-the-unsaved-park-question-survives) · [#1717](https://github.com/SMB-M87/Kinetra-Lab/pull/1717)
 - [fix(skatepark): GIF answers another finger while the thumb steers](2026-12-25-kinetra-lab-1709-fix-skatepark-gif-answers-another-finger-while-t) · [#1709](https://github.com/SMB-M87/Kinetra-Lab/pull/1709)
 - [fix(skatepark): a computer rider tries a line whatever way it points](2026-12-25-kinetra-lab-1708-fix-skatepark-a-computer-rider-tries-a-line-what) · [#1708](https://github.com/SMB-M87/Kinetra-Lab/pull/1708)
+- [perf(skatepark): text and panels on the screen in two draws](2026-12-25-kinetra-lab-1704-perf-skatepark-text-and-panels-on-the-screen-in) · [#1704](https://github.com/SMB-M87/Kinetra-Lab/pull/1704)
 - [fix(skatepark): what the builder allows can be opened afterwards](2026-12-25-kinetra-lab-1702-fix-skatepark-what-the-builder-allows-can-be-ope) · [#1702](https://github.com/SMB-M87/Kinetra-Lab/pull/1702)
 - [test(web): open Skatepark's WATCH in the browser check](2026-12-25-kinetra-lab-1699-test-web-open-skatepark-s-watch-in-the-browser-c) · [#1699](https://github.com/SMB-M87/Kinetra-Lab/pull/1699)
 - [fix(demo): pursuit keeps clear of walls and assigned slots are followed; the default stays](2026-12-25-kinetra-lab-1679-fix-demo-pursuit-keeps-clear-of-walls-and-assign) · [#1679](https://github.com/SMB-M87/Kinetra-Lab/pull/1679)

@@ -212,10 +212,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (732)</summary>
+<summary><b>Design documents</b> (733)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (615)
+- [December 2026](Design-2026-12) (616)
 - [November 2026](Design-2026-11) (117)
 
 </details>
@@ -326,17 +326,18 @@
 </details>
 
 <details open>
-<summary><b>Evo</b> (60)</summary>
+<summary><b>Evo</b> (61)</summary>
 
 - [Evo: a small world of artificial life](Evo)
 - [Where Evo is going](Evo-redesign)
 - [What is still open in Evo](Evo-open)
 
 <details>
-<summary>Playing and watching (6)</summary>
+<summary>Playing and watching (7)</summary>
 
 - [Playing Evo](Evo-playing)
 - [How a run of Evo ends](Evo-playing-end)
+- [Sending a creature into Evo's open world](Evo-playing-newcomer)
 - [Helping Evo's creatures with the hand](Evo-hand)
 - [Reading what you see in Evo's world](Evo-window)
 - [Evo's statistics and map](Evo-panels)
