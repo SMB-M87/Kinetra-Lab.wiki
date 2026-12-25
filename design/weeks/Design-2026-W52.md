@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-25](Design-2026-12-25)
+
+- [fix(demo): pursuit keeps clear of walls and assigned slots are followed; the default stays](2026-12-25-kinetra-lab-1679-fix-demo-pursuit-keeps-clear-of-walls-and-assign) · [#1679](https://github.com/SMB-M87/Kinetra-Lab/pull/1679)
+
 ## [2026-12-24](Design-2026-12-24)
 
 - [test(skatepark): count the parts built anew without comparing with an empty optional](2026-12-24-kinetra-lab-1706-test-skatepark-count-the-parts-built-anew-withou) · [#1706](https://github.com/SMB-M87/Kinetra-Lab/pull/1706)
