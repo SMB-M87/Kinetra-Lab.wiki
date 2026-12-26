@@ -443,7 +443,7 @@
 </details>
 
 <details open>
-<summary><b>i4sim</b> (28)</summary>
+<summary><b>i4sim</b> (29)</summary>
 
 - [i4sim: a factory full of moving vehicles](I4sim)
 - [From order to product in i4sim](I4sim-production)
@@ -473,7 +473,7 @@
 </details>
 
 <details>
-<summary>How movers get around (6)</summary>
+<summary>How movers get around (7)</summary>
 
 - [How a mover in i4sim moves](I4sim-motion)
 - [Keeping i4sim's movers from touching](I4sim-safety)
@@ -481,6 +481,7 @@
 - [How i4sim's movers pass head-on](I4sim-passing)
 - [Parking and leaving in i4sim](I4sim-parking)
 - [When a mover in i4sim gets stuck](I4sim-stalls)
+- [How i4sim's movers plan together](I4sim-planning)
 
 </details>
 
