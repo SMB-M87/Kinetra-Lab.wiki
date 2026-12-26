@@ -326,20 +326,21 @@
 </details>
 
 <details open>
-<summary><b>Evo</b> (61)</summary>
+<summary><b>Evo</b> (62)</summary>
 
 - [Evo: a small world of artificial life](Evo)
 - [Where Evo is going](Evo-redesign)
 - [What is still open in Evo](Evo-open)
 
 <details>
-<summary>Playing and watching (7)</summary>
+<summary>Playing and watching (8)</summary>
 
 - [Playing Evo](Evo-playing)
 - [How a run of Evo ends](Evo-playing-end)
 - [Sending a creature into Evo's open world](Evo-playing-newcomer)
 - [Helping Evo's creatures with the hand](Evo-hand)
 - [Reading what you see in Evo's world](Evo-window)
+- [How Evo shows births, deaths and worn soil](Evo-window-traces)
 - [Evo's statistics and map](Evo-panels)
 - [Changing Evo's rules while it runs](Evo-rules)
 
