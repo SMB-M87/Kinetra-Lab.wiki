@@ -5,6 +5,7 @@
 
 ## [2026-12-26](Design-2026-12-26)
 
+- [fix(ci): repair the red main: the tests' allocation counter, and time for coverage and the sanitizers](2026-12-26-kinetra-lab-1767-fix-ci-repair-the-red-main-the-tests-allocation) · [#1767](https://github.com/SMB-M87/Kinetra-Lab/pull/1767)
 - [chore(external): record Kinetra main at 88f3cee](2026-12-26-kinetra-lab-1758-chore-external-record-kinetra-main-at-88f3cee) · [#1758](https://github.com/SMB-M87/Kinetra-Lab/pull/1758)
 - [feat(demo): doors, and RUSH HOUR, a scene that runs on a timetable (train of #911)](2026-12-26-kinetra-lab-1756-feat-demo-doors-and-rush-hour-a-scene-that-runs) · [#1756](https://github.com/SMB-M87/Kinetra-Lab/pull/1756)
 - [feat(evo): births, deaths and the ground are seen, and the dead lie in the launcher's worlds (#632, #637)](2026-12-26-kinetra-lab-1753-feat-evo-births-deaths-and-the-ground-are-seen-a) · [#1753](https://github.com/SMB-M87/Kinetra-Lab/pull/1753)
