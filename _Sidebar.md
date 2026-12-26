@@ -441,7 +441,7 @@
 </details>
 
 <details open>
-<summary><b>i4sim</b> (27)</summary>
+<summary><b>i4sim</b> (28)</summary>
 
 - [i4sim: a factory full of moving vehicles](I4sim)
 - [From order to product in i4sim](I4sim-production)
@@ -450,11 +450,12 @@
 - [How i4sim differs from its original, and open points](I4sim-differences)
 
 <details>
-<summary>Your own floor (3)</summary>
+<summary>Your own floor (4)</summary>
 
 - [Drawing a factory floor in i4sim](I4sim-editor)
 - [Keeping the floors you draw in i4sim](I4sim-floors)
 - [Changing the floor under a running factory in i4sim](I4sim-floor-change)
+- [What orders do when the floor of an i4sim run changes](I4sim-floor-change-orders)
 
 </details>
 
