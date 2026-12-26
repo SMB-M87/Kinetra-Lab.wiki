@@ -3,11 +3,16 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-26](Design-2026-12-26)
+
+- [feat(i4sim): share a floor as a file, and change the floor of a run (train of #492)](2026-12-26-kinetra-lab-1719-feat-i4sim-share-a-floor-as-a-file-and-change-th) · [#1719](https://github.com/SMB-M87/Kinetra-Lab/pull/1719)
+
 ## [2026-12-25](Design-2026-12-25)
 
 - [fix(demo): raise the snapshot to version 3, and merge main into the train](2026-12-25-kinetra-lab-1747-fix-demo-raise-the-snapshot-to-version-3-and-mer) · [#1747](https://github.com/SMB-M87/Kinetra-Lab/pull/1747)
 - [feat(evo): roads grow where loads are carried home (#580, step 1)](2026-12-25-kinetra-lab-1746-feat-evo-roads-grow-where-loads-are-carried-home) · [#1746](https://github.com/SMB-M87/Kinetra-Lab/pull/1746)
 - [fix(capture): film v0.3.0's stream where the group stays at its rock](2026-12-25-kinetra-lab-1745-fix-capture-film-v0-3-0-s-stream-where-the-group) · [#1745](https://github.com/SMB-M87/Kinetra-Lab/pull/1745)
+- [feat(demo): RUSH HOUR, with a ring at each entrance, a color per group and doors you can see (#911, step 4)](2026-12-25-kinetra-lab-1744-feat-demo-rush-hour-with-a-ring-at-each-entrance) · [#1744](https://github.com/SMB-M87/Kinetra-Lab/pull/1744)
 - [test(dotio): time the search over the whole run, not in one short window](2026-12-25-kinetra-lab-1739-test-dotio-time-the-search-over-the-whole-run-no) · [#1739](https://github.com/SMB-M87/Kinetra-Lab/pull/1739)
 - [feat(dotio): merge main into the optimisation train, with gifts, elites, a hunter and an ally](2026-12-25-kinetra-lab-1738-feat-dotio-merge-main-into-the-optimisation-trai) · [#1738](https://github.com/SMB-M87/Kinetra-Lab/pull/1738)
 - [chore(external): record Kinetra main at de0c3f6](2026-12-25-kinetra-lab-1736-chore-external-record-kinetra-main-at-de0c3f6) · [#1736](https://github.com/SMB-M87/Kinetra-Lab/pull/1736)
@@ -25,6 +30,7 @@
 - [test(web): open Skatepark's WATCH in the browser check](2026-12-25-kinetra-lab-1699-test-web-open-skatepark-s-watch-in-the-browser-c) · [#1699](https://github.com/SMB-M87/Kinetra-Lab/pull/1699)
 - [fix(demo): pursuit keeps clear of walls and assigned slots are followed; the default stays](2026-12-25-kinetra-lab-1679-fix-demo-pursuit-keeps-clear-of-walls-and-assign) · [#1679](https://github.com/SMB-M87/Kinetra-Lab/pull/1679)
 - [feat(i4sim): what may change on the floor of a paused run](2026-12-25-kinetra-lab-1650-feat-i4sim-what-may-change-on-the-floor-of-a-pau) · [#1650](https://github.com/SMB-M87/Kinetra-Lab/pull/1650)
+- [feat(evo): births and deaths in plain sight, and bodies that return to the ground (plan)](2026-12-25-kinetra-lab-1577-feat-evo-births-and-deaths-in-plain-sight-and-bo) · [#1577](https://github.com/SMB-M87/Kinetra-Lab/pull/1577)
 - [feat(evo): send your own creature into the open world](2026-12-25-kinetra-lab-1539-feat-evo-send-your-own-creature-into-the-open-wo) · [#1539](https://github.com/SMB-M87/Kinetra-Lab/pull/1539)
 - [feat(evo): a world of layers that act on each other (plan)](2026-12-25-kinetra-lab-1519-feat-evo-a-world-of-layers-that-act-on-each-othe) · [#1519](https://github.com/SMB-M87/Kinetra-Lab/pull/1519)
 
