@@ -513,7 +513,7 @@
 </details>
 
 <details open>
-<summary><b>Skatepark</b> (13)</summary>
+<summary><b>Skatepark</b> (14)</summary>
 
 - [Skatepark: a park of ramps, rails and stairs](Skatepark)
 - [Riding the skatepark](Skatepark-riding)
@@ -523,6 +523,7 @@
 - [Other riders in the skatepark](Skatepark-riders)
 - [Watching the riders in Skatepark](Skatepark-watch)
 - [Look and sound of the skatepark](Skatepark-look)
+- [Keeping the skatepark fast enough for a phone](Skatepark-look-speed)
 - [The BUILD screen of Skatepark](Skatepark-build)
 - [The rules of building a skatepark](Skatepark-building)
 - [Keeping the parks you build in Skatepark](Skatepark-parks)
